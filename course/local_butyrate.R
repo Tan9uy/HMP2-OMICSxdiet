@@ -1,0 +1,16 @@
+# Optional, explicitly local export. Never called by notebook rendering.
+for(f in c("01_sources","02_cohort","03_metabolomics","04_longitudinal","05_butyrate"))
+  source(paste0("R/",f,".R"))
+source("course/R/associations.R")
+source("course/R/paired.R")
+target <- "data/processed/butyrate_by_person.csv"
+if(file.exists(target)||nzchar(Sys.readlink(target)) && !is.na(Sys.readlink(target))) stop("Existing file or link")
+for(p in c("data","data/processed")) if(dir.exists(p)&&nzchar(Sys.readlink(p))) stop("Symlink in local path")
+paths <- study_inputs("course/local_butyrate.R")
+m <- build_butyrate_cohort(paths[1],paths[3],analysis=TRUE)
+z <- butyrate_states(m)
+check_states(z$public,butyrate(m))
+stopifnot(nrow(z$detail)==62L,sum(z$detail$visits)==164L)
+Sys.umask("0077")
+write_output(target,function(f) write.csv(z$detail,f,row.names=FALSE))
+cat("Local butyrate table created. Keep in ignored data/processed/.\n")

@@ -152,6 +152,42 @@ The larger offset changes how zero values enter the calculation. The
 three-day definition and the antibiotic restriction can also change the
 contributing observations.
 
+## Can a second earlier profile help?
+
+We asked two follow-up questions after examining the original results.
+First we retained all five recall categories at both visits. We then
+used two prior profiles to estimate a third. Each triplet joins two
+eligible intervals at the same middle sample. We kept each participant
+in a single fold.
+
+![](results/additional_prediction.png)<!-- -->
+
+Among **49 participants with 353 triplets**, the normalised average of
+the two earlier square-root profiles reduced mean squared Hellinger loss
+by **+6.03%** relative to the original baseline ridge, scored on the
+same third samples. Loss fell from 0.10205 to 0.09589. The rule improved
+estimates for 35 people. Smoothing measurement noise or recovering a
+stable personal profile could each explain the gain.
+
+Retaining five dietary answers changed the loss by a relative gain of
+-0.17% on all 497 intervals. In a separate check, training both ridge
+models on triplets gave +6.72% for the two-profile starting point.
+Adding the updated dietary report to that model gave -0.32%. This
+retrospective comparison cannot establish a dietary effect.
+
+The figure uses 5,000 paired participant resamples within the original
+folds, holding fitted predictions and the observed denominator fixed.
+The 97.5% intervals cover two follow-up comparisons with a Bonferroni
+allocation. They do not address selection across the earlier analyses.
+All 25 splits reuse participants. In [2,000 additional participant
+resamples](results/refit_check.csv) we refitted the baseline including
+penalty selection. Training sets then contained fewer distinct
+participants, which may favour the fixed averaging rule. Independent
+replication remains necessary.
+
+[All comparisons](results/prediction_summary.csv) and [all
+partitions](results/prediction_splits.csv)
+
 ## What else changed at the same time?
 
 ``` r

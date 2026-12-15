@@ -17,3 +17,5 @@
 /renv/library/
 /renv/staging/
 *.[pP][dD][fF]
+
+/course/local/

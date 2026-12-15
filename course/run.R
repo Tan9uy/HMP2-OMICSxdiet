@@ -17,6 +17,8 @@ source("course/R/supplement.R",local=TRUE)
 source("course/R/context.R",local=TRUE)
 source("course/R/descriptive.R",local=TRUE)
 source("course/R/prediction.R",local=TRUE)
+source("course/R/history.R",local=TRUE)
+source("course/R/paired.R",local=TRUE)
 source("course/R/figures.R",local=TRUE)
 sha <- function(x) digest::digest(x,algo="sha256",serialize=FALSE)
 inputs <- read.csv("data/sources.csv")
@@ -83,12 +85,18 @@ if (length(bad)) {
 }
 stopifnot(!any(vapply(tables,function(d)
         any(grepl("(^|_)(id|date|person_id|participant_id)$",names(d))),logical(1))))
+message("Rebuilding the exploratory history and recall comparisons")
+history <- history_analysis(s,pred$splits,as.integer(Sys.getenv("HMP2_WORKERS","1")))
+check_history(history)
+state <- butyrate_states(m)$public
+check_states(state,tables$butyrate)
 if (!dir.create(out,recursive=TRUE)) stop("Could not create new output directory.")
-tables <- c(tables,extra,descriptive(s,paths[1]))
+tables <- c(tables,extra,descriptive(s,paths[1]),history,list(butyrate_states=state))
 for (name in names(tables)) write.csv(tables[[name]],file.path(out,paste0(name,".csv")),
                                      row.names=FALSE, na="")
 course_plots(tables,out)
 plot_description(tables$genus_qc,out)
+history_plot(history$prediction_splits,file.path(out,"additional_prediction.png"))
 report <- c(paste(length(error),"aggregate checks passed."),
             paste(n_extra,"extra numerical checks passed in five protocol tables."),
             paste("Largest absolute difference in original check set", format(max(error),scientific=TRUE)),

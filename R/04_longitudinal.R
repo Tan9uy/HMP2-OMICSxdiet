@@ -151,7 +151,7 @@ build_mgx_cohorts <- function(metadata_path, taxon_path, analysis = FALSE) {
   if (analysis) {
     stopifnot(all(has_profile), identical(rownames(abundance), id))
     return(list(intervals = intervals, panel = panel, flow = flow, abundance = abundance,
-                all_people = person, detected = detected, diet = diet, ids = id, valid_day = valid_day))
+                all_people = person, receipt = receipt, week = week, detected = detected, diet = diet, ids = id, valid_day = valid_day))
   }
   list(intervals = intervals, panel = panel, flow = flow)
 }

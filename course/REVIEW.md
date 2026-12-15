@@ -24,4 +24,8 @@ The two interval sets give identical counts and participant counts by transition
 
 [Transitions](results/transition_qc.csv) · [Diversity](results/shannon_qc.csv) · [Mean genus shares](results/genus_qc.csv) · [Plot](results/genus_qc.png)
 
-Use the participant-averaged butyrate contrast and its interval for the biological context. No participant-level butyrate table or individual trajectories are needed in Git.
+Use the participant-averaged butyrate contrast and its interval for the biological context. The optional local export writes only to the ignored data directory. The shared table reports two state means and their visit counts.
+
+### Additional time-ordered analysis
+
+The follow-up analysis uses the same 187 genera as the primary predictive task. It joins complete intervals by sample ID and independently by person and receipt date. The join must agree and keep both intervals in the same outer fold. The bootstrap replicates draw whole people. [Results by split](results/prediction_splits.csv) include a stricter comparison on matched training triplets, with and without a later dietary update.

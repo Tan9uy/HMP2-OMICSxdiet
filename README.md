@@ -37,3 +37,7 @@ Use a short branch and open a pull request for a change to the analysis. Include
 ## Data citation
 
 Lloyd-Price J, Arze C, Ananthakrishnan AN, et al. Multi-omics of the gut microbial ecosystem in inflammatory bowel diseases. *Nature* (2019). [Publication](https://doi.org/10.1038/s41586-019-1237-9) · [IBDMDB data downloads](https://ibdmdb.org/results)
+
+## Follow-up analysis
+
+A [secondary comparison](course/HMP2_Course.md#can-a-second-earlier-profile-help) asks how the previous two profiles estimate the third in 353 sequences. It is separate from the protocol comparison across 497 intervals. [Reproduction and private export](course/README.md). The linked reference now uses receipt dates, following the chronology issue raised by [Tan9uy in PR 2](https://github.com/pierrebaumierresearch/HMP2-OMICSxdiet/pull/2). Rebuild any saved copy before sorting or linking it to other tables.

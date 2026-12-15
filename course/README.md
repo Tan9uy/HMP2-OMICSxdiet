@@ -2,9 +2,10 @@
 
 [Read the results](HMP2_Course.md) · [Notebook source](HMP2_Course.Rmd) · [Protocol](../docs/HMP2-analysis-plan.md) · [Observed checks](results/validation.txt) · [Coverage of the historical work](REVIEW.md)
 
-Run from the root of the course repository, one level above this folder. The first three commands work offline with base R. The raw-data run requires an empty destination path that does not exist yet, R with Cairo PNG support, digest and jsonlite. The three release filenames and SHA-256 hashes are in the [source manifest](../data/sources.csv). The initial fold assignment is independently checked. See the [lockfile](../renv.lock) for the repository environment.
+Run from the root of the course repository, one level above this folder. The first four commands work offline with base R. The raw-data run requires an empty destination path that does not exist yet, R with Cairo PNG support, digest and jsonlite. The three release filenames and SHA-256 hashes are in the [source manifest](../data/sources.csv). The initial fold assignment is independently checked. See the [lockfile](../renv.lock) for the repository environment.
 
 ```bash
+Rscript --vanilla tests/test_reference.R
 Rscript --vanilla tests/test_study_cohorts.R
 Rscript --vanilla course/checks.R
 Rscript --vanilla course/check.R
@@ -33,3 +34,11 @@ The reference directory contains numerical targets. The first 1,644 checks use t
 - [Dietary turnover](results/extension1_turnover.csv) and [paired butyrate](results/butyrate.csv)
 
 A successful comparison establishes agreement on these inputs. It cannot establish independent replication, a causal effect of diet or clinical usefulness.
+
+## Secondary analysis and local export
+
+[History comparison](results/prediction_summary.csv) and [methods](R/history.R) cover the five-category question and triplets. The complete course run now includes 2,000 additional participant bootstrap refits. Set `HMP2_WORKERS=4` before the run on WSL for parallel fitting. Limit BLAS and OpenMP threads to one per worker.
+
+[Butyrate by state](results/butyrate_states.csv) weighs people equally. To generate the underlying table for local review, run `HMP2_RAW_DIR=data/raw Rscript --vanilla course/local_butyrate.R` from the repository root. It creates `data/processed/butyrate_by_person.csv` with 62 person-state rows. It refuses to overwrite an existing export. This ignored file has study identifiers and stays local. The notebook and the standard course run write only aggregates.
+
+Run `Rscript --vanilla tests/test_reference.R` to test linked chronology. Use `HMP2_RAW_DIR=data/raw Rscript --vanilla R/build_reference.R` to regenerate the separate linked object if needed. The linked object cannot supply the longitudinal analysis calendar.
