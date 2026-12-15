@@ -1,0 +1,8 @@
+1644 aggregate checks passed.
+819 extra numerical checks passed in five protocol tables.
+Largest absolute difference in original check set 2.08007135821253e-12
+All three source hashes and fold hash verified. 6f90a17784c1e79196d55d81998f272e689f48ac3d257c66df32c57cfa8e8a93
+R version 4.5.0 (2025-04-11)
+digest 0.6.37
+jsonlite 1.9.1
+Collation C.UTF-8

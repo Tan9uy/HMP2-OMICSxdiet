@@ -62,7 +62,7 @@ participant_folds <- function(ids) {
   folds[match(ids, people)]
 }
 
-build_mgx_cohorts <- function(metadata_path, taxon_path) {
+build_mgx_cohorts <- function(metadata_path, taxon_path, analysis = FALSE) {
   dictionary <- read.csv("data/diet_items.csv", colClasses = "character")
   stopifnot(nrow(dictionary) == 21L, !anyDuplicated(dictionary$item),
             !anyDuplicated(dictionary$source_field), "whole_grains" %in% dictionary$item)
@@ -147,6 +147,11 @@ build_mgx_cohorts <- function(metadata_path, taxon_path) {
                  whole_recall_antibiotic_negative = intervals$whole_recall & intervals$both_antibiotic_negative)
   for (stage in names(stages)) {
     flow <- rbind(flow, flow_row(stage, "interval", intervals$participant_id[stages[[stage]]]))
+  }
+  if (analysis) {
+    stopifnot(all(has_profile), identical(rownames(abundance), id))
+    return(list(intervals = intervals, panel = panel, flow = flow, abundance = abundance,
+                all_people = person, detected = detected, diet = diet, ids = id, valid_day = valid_day))
   }
   list(intervals = intervals, panel = panel, flow = flow)
 }

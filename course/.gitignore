@@ -1,0 +1,10 @@
+local/
+raw/
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.RData
+*.biom.gz
+taxonomic_profiles_*.tsv.gz
+hmp2_metadata*.csv

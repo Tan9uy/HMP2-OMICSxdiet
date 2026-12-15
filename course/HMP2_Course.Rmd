@@ -1,0 +1,141 @@
+---
+title: "What does a whole-grain recall question add to a gut microbiome model?"
+output:
+  md_document:
+    variant: gfm
+    preserve_yaml: false
+params:
+  raw_dir: ""
+  new_output: ""
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=TRUE, warning=TRUE, message=FALSE)
+options(stringsAsFactors=FALSE)
+where <- "results"
+run_script <- function(script,args) {
+  force(args)
+  back <- setwd("..")
+  on.exit(setwd(back))
+  env <- new.env()
+  env$course_args <- args
+  sys.source(script,envir=env)
+}
+if(nzchar(params$raw_dir)) {
+  stopifnot(nzchar(params$new_output))
+  raw <- normalizePath(params$raw_dir,mustWork=TRUE)
+  dst <- path.expand(params$new_output)
+  if(!startsWith(dst,"/")) dst <- file.path(getwd(),dst)
+  run_script("course/run.R",c(raw,dst))
+  where <- dst
+}
+run_script("course/check.R",normalizePath(where))
+tab <- function(n) read.csv(file.path(where,paste0(n,".csv")))
+fig <- function(n) knitr::include_graphics(file.path(where,paste0(n,".png")))
+table_of <- function(x,digits=3) knitr::kable(x,digits=digits,row.names=FALSE)
+pct <- function(x) sprintf("%+.2f%%",x)
+```
+
+# Does an updated whole-grain report improve the estimate of a gut microbial profile?
+
+**MCXA0046 · AI in Health Environment · HMP2 · Crohn’s disease**
+
+A participant reports eating whole grains yesterday. At the next stool collection, would knowing their new answer help us estimate the microbial profile? We asked this using the [HMP2 data](../docs/DATA.md). Our primary association analysis asks a related question about changes in individual genera. It uses a smaller set of intervals because each participant must have a suitable comparison.
+
+This notebook `r if(nzchar(params$raw_dir)) "rebuilt the analysis from the three local HMP2 files" else "checked the supplied R results against the aggregate reference tables"`. The [protocol](../docs/HMP2-analysis-plan.md) defines eligibility and analysis choices.
+
+## Which observations enter each comparison?
+
+O includes every valid response other than yesterday, including no consumption in the past week. Y includes either yesterday response. A switch records a change in recency. The questionnaire gives no measure of portions.
+
+We form adjacent pairs by receipt date before applying endpoint filters. Pairs must span 7–28 days and advance in study week. Ambiguous days interrupt the sequence. A blank parent medication question cannot establish the absence of antibiotics.
+
+```{r populations}
+flow <- tab("flow")
+chosen <- c("mgx_all_intervals","mgx_primary","mgx_whole_recall","mbx_butyrate_both_states")
+table_of(flow[match(chosen,flow$stage),])
+```
+
+**Descriptive checks.** The 187 genus shares sum to 100% within each valid day. On 722 days, the mean for *Bacteroides* is `r round(tab("genus_qc")$mean_abundance_pct[1],2)`%. The [Shannon summary](results/shannon_qc.csv) pools days within four recall and antibiotic categories. Repeated days belong to the same participants. These descriptive differences cannot establish a dietary effect. [Prevalence and abundance](results/genus_qc.png)
+
+The 341 linked collections in the earlier assay-linkage exercise have separate eligibility criteria. They do not define any of these four populations.
+
+```{r transition, echo=FALSE}
+fig("flow")
+```
+
+## What does the second answer add?
+
+We predict the later profile for participants omitted from fitting. The baseline uses the earlier profile, elapsed time and earlier answer. The update adds the direction of the switch. Because it uses information collected at the later visit, it estimates a concurrent profile. A carry-forward prediction repeats the earlier profile unchanged.
+
+The ridge models predict changes in square-root proportions for 187 genera. Each person stays in one of four outer folds. The other three folds select the penalty by inner validation. Scaling uses training data. We compute squared Hellinger loss per interval, average within each person, then give each person the same weight. Positive gain means lower loss.
+
+```{r prediction}
+b <- tab("benchmark")
+other <- tab("earlier_check")
+display <- rbind(other,b)
+table_of(display[,c("model","comparator","loss","gain","ci_low","ci_high","improved")],6)
+```
+
+Baseline ridge reduced loss by `r sprintf("%.2f%%",b$pct[1])` relative to carry-forward. The model using only the profile and time already achieved `r sprintf("%.2f%%",other$pct[1])`. Adding the later answer changed the gain relative to baseline by `r pct(b$pct[2])` (95% interval `r pct(b$pct_low[2])` to `r pct(b$pct_high[2])`). This interval resamples participants within folds and holds fitted predictions fixed.
+
+```{r gains, echo=FALSE}
+fig("gains")
+```
+
+```{r splits}
+splits <- tab("splits")
+data.frame(partitions=nrow(splits),baseline_better=sum(splits$baseline_pct>0),
+           update_better=sum(splits$update_pct>0))
+```
+
+Changing the partition reuses the same participants. The profile-and-time comparison, expanded penalty grid and 24 alternative splits are additional checks.
+
+## Do individual genera change when the answer changes?
+
+For each starting answer and participant, we compare the mean log-ratio change on switched intervals with the mean on stable intervals. We use 22 common genera, an offset of 10⁻⁶ and centring across the panel. Every contributor has equal weight within a direction.
+
+```{r shifts}
+p <- tab("primary")
+d <- tab("diagnostics")
+table_of(subset(p,genus %in% c("Blautia","Escherichia"),
+    select=c(direction,genus,contributors,estimate,band_low,band_high,F)))
+```
+
+All `r nrow(p)` simultaneous 95% intervals include zero. The bands use 5,000 whole-participant bootstrap resamples and the largest standardised deviation across the 44 estimates. The separate Bayesian bootstrap uses 20,000 shared draws of participant weights. F expresses the 95th percentile of the absolute shift as a fold factor for one coordinate. The median F was `r round(median(p$F),2)`. Wide uncertainty leaves room for substantial effects.
+
+```{r shiftsplot, echo=FALSE}
+fig("forest")
+```
+
+Of `r d$contributors_both` people contributing in both directions, only `r d$matched_signs` had the signs of both average *Blautia* shifts. This limits an interpretation based on individual reversibility. Zeros at either endpoint affected `r d$escherichia_zero_away` of `r d$escherichia_all_away` away-from-yesterday comparisons for *Escherichia*.
+
+```{r sensitivity}
+table_of(tab("sensitivity_agreement")[,c("analysis","correlation","sign_changes","pointwise_excluding_zero")])
+```
+
+The larger offset changes how zero values enter the calculation. The three-day definition and the antibiotic restriction can also change the contributing observations.
+
+## What else changed at the same time?
+
+```{r context}
+cc <- tab("cochange_contrasts")
+table_of(cc[,c("measure","direction","contributors","difference","ci_low","ci_high")])
+```
+
+The symptom summaries use complete pairs for each variable. HBI is the Harvey–Bradshaw Index. The diarrhoea contrasts are percentage points among all complete pairs. These pointwise comparisons describe concurrent changes. Symptoms can influence food choice. [Missingness, medication and the other 20 foods by transition](results/cochange_descriptives.csv)
+
+## Wider diet and stool metabolites
+
+```{r extensions}
+table_of(tab("extension1_turnover")[,c("analysis","intervals","participants","slope_k3","ci_low","ci_high")])
+table_of(tab("butyrate")[,c("participants","visits_y","visits_o","log2_difference","ci_low","ci_high")])
+```
+
+The first estimate is the change in Bray–Curtis dissimilarity per three additional food items changing category, accounting for the interval length. The second compares mean log₂ stool butyrate intensity on Y versus O visits within the same person. Both intervals include zero. Stool intensity alone cannot establish mediation.
+
+## Interpretation
+
+The earlier profile and elapsed time account for most of the predictive improvement over carrying the earlier profile forward. We found no clear added value from the second whole-grain answer in these participants. The available precision and the coarse exposure measure limit what we can conclude about diet itself. A future study could record portions, timing, symptoms and treatment around each collection, then test the fixed model in new participants.
+
+[Study protocol](../docs/HMP2-analysis-plan.md) · [Validation record](results/validation.txt) · [HMP2 study](https://doi.org/10.1038/s41586-019-1237-9)

@@ -1,0 +1,5 @@
+"analysis","correlation","sign_changes","largest_shift_coordinate","largest_shift_primary","largest_shift_here","pointwise_excluding_zero","band_excluding_zero"
+"primary_offset_1e-6",1,0,,,,5,0
+"offset_1e-4",0.904823208742384,4,"away_Escherichia",3.29873889470238,1.25953042014889,5,0
+"recall_window_3_days",0.561395208932617,16,"toward_Escherichia",1.97498177107092,-0.251707227316324,1,
+"antibiotics_negative_both",0.882661988816101,7,"toward_Parabacteroides",-0.0771635113000412,-1.22853865289768,9,

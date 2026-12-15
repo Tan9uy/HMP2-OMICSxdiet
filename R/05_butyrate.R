@@ -28,7 +28,7 @@ butyrate_membership <- function(visits, intensity) {
   list(visits = visits[eligible, , drop = FALSE], flow = flow)
 }
 
-build_butyrate_cohort <- function(metadata_path, biom_path) {
+build_butyrate_cohort <- function(metadata_path, biom_path, analysis = FALSE) {
   grain <- unname(food_fields[["diet_whole_grains"]])
   fields <- c("Participant ID", "External ID", "site_sub_coll", grain)
   cd <- read_study_metadata(metadata_path, fields, "metabolomics")
@@ -43,5 +43,10 @@ build_butyrate_cohort <- function(metadata_path, biom_path) {
   stopifnot(identical(feature$id, peak),
             identical(feature$metadata$Method, "HILIC-neg"),
             identical(feature$metadata$Metabolite, "butyrate"))
-  butyrate_membership(visits, assay$intensity[, peak])
+  answer <- butyrate_membership(visits, assay$intensity[, peak])
+  if (analysis) {
+    idx <- match(answer$visits$sample_id, rownames(assay$intensity))
+    answer$visits$log2_intensity <- log2(assay$intensity[idx, peak])
+  }
+  answer
 }

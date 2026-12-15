@@ -1,9 +1,9 @@
-# Analysis status
+# HMP2 · Course handoff
 
-| Component | Available material |
-| --- | --- |
-| Source data and assay linkage | Public source manifest, checksum verification, native R reconstruction and aggregate collection counts |
-| Analytic cohorts | Native R cohort builder, exact dietary field mapping, participant-disjoint fold assignments, synthetic eligibility tests and aggregate counts for all four analyses |
-| Statistical analyses | The protocol specifies genus-level changes, two within-Crohn’s extensions and a participant-held-out predictive benchmark. The repository documents their design. |
+The course question concerns changes in reported whole-grain recency in Crohn’s disease. Use the [protocol](HMP2-analysis-plan.md) and [input manifest](../data/sources.csv). The [notebook](../course/HMP2_Course.md) contains the results. This branch builds on the cohort work at `c472e69`. It keeps the original cohort interfaces by default and requests additional in-memory variables only during analysis.
 
-The descriptive report presents assay-linkage counts. The cohort builder produces the longitudinal intervals and metabolomics visits for estimation. [Cohort flow](../results/tables/cohort_flow.csv) · [Data sources](DATA.md) · [Statistical analysis plan](HMP2-analysis-plan.md) · [Descriptive report source](../report/report.Rmd)
+The three SHA-256 checks, participant allocation, cohort tests and 2,463 numerical comparisons passed on the supplied data under R 4.5.0 on Linux. See the [reproduction record](../course/results/validation.txt). The additional 819 checks include both co-change tables, turnover with and without the antibiotic restriction, Bayesian simulation stability and sensitivity agreement. They concern the same data. The 341 linked collections belong to a separate reconstruction.
+
+The [exploratory branch](https://github.com/pierrebaumierresearch/HMP2-OMICSxdiet/tree/archive/exploration-2026-12-15/exploratory) keeps the cross-group work, classifiers and other hypotheses separate. Public outputs are limited to aggregate material. Author IDs and course-administration files stay outside this branch.
+
+Before proposing integration, compare any unpublished local analysis, run the checks on the target machine and review the changes against the cohort branch. One prior analysis reports revision `9ae3807` which could not be resolved on the public upstream. Review the separate descriptive-plot proposal for row-level exports and verify chronology in each cohort. No merge is implied by these results.
