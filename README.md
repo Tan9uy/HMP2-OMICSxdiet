@@ -31,3 +31,7 @@ The build verifies the three input files against the SHA-256 hashes in the sourc
 ## Data citation
 
 Lloyd-Price J, Arze C, Ananthakrishnan AN, et al. Multi-omics of the gut microbial ecosystem in inflammatory bowel diseases. *Nature* (2019). [Publication](https://doi.org/10.1038/s41586-019-1237-9) · [IBDMDB data downloads](https://ibdmdb.org/results)
+
+## Reassessment of the historical results
+
+[Read the R reassessment](exploratory/reassessment/README.md) for the conditional path null, the provenance of the 520 initially unresolved values and the other sensitivity checks. The original archive remains available at [bd2045a](https://github.com/pierrebaumierresearch/HMP2-OMICSxdiet/tree/bd2045a1de6aa91957f5fdf7a06851c957aa76af/exploratory). The linked reference uses days between matching receipt dates following [PR 2](https://github.com/pierrebaumierresearch/HMP2-OMICSxdiet/pull/2).

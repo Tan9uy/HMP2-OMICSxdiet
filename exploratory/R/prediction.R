@@ -1,5 +1,5 @@
 # A separate prediction experiment. Keep every person's intervals in one
-# outer fold. No null p-values are computed for reverse classification.
+# outer fold. The optional path-conditional analysis is in R/path_test.R.
 train_changes <- function(d,q,L,tr) {
   ids <- unique(q$id[tr])
   z <- as.matrix(q[,zfields(q[tr,],L),drop=FALSE])
@@ -21,10 +21,11 @@ within_auc <- function(y,p) {
   stopifnot(a>0,b>0)
   (sum(rank(p,ties.method="average")[y])-a*(a+1)/2)/(a*b)
 }
-reverse_model <- function(d,q,g,item,L=2L) {
+reverse_model <- function(d,q,g,item,L=2L,trees=TRUE) {
   id <- q$id; f <- folds_of(d,id)
   Y <- matrix(as.numeric(q$sw),ncol=1)
-  prob <- matrix(NA_real_,nrow(q),3L,dimnames=list(NULL,c("ridge","forest","boosting")))
+  rules <- c("ridge",if(trees)c("forest","boosting"))
+  prob <- matrix(NA_real_,nrow(q),length(rules),dimnames=list(NULL,rules))
   for(h in 1:4) {
     tr <- which(f!=h)
     X <- train_changes(d,q,L,tr)$delta
@@ -34,7 +35,7 @@ reverse_model <- function(d,q,g,item,L=2L) {
       if(!length(b)) next
       stopifnot(!length(intersect(id[a],id[b])))
       prob[b,1] <- estimate_ridge(X,Y,a,b,person_weights(id))
-      for(method in c("forest","boosting"))
+      if(trees)for(method in c("forest","boosting"))
         prob[b,method] <- ensemble(X,Y,id,a,b,20261217+h,method)
     }
   }

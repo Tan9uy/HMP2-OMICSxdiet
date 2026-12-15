@@ -8,6 +8,8 @@ The question behind this branch is whether a change in reported whole-grain inta
 
 ### Two leads for independent replication
 
+In the [new rank analysis with refitting](reassessment/results/rank_refits.csv), the simultaneous bands within each set of 22 genera include 0.5 for both leads. Retain them as hypotheses. Read the [additional checks](reassessment/README.md) before extending these results.
+
 ![Within-person rank AUC for Blautia and simultaneous intervals for Collinsella](results/lead_checks.png)
 
 At adjustment level 2, the within-person rank AUC for *Blautia* in Crohn’s disease (CD) was 0.661. Its 2,000-refit participant bootstrap interval was 0.537 to 0.755. The plotted range on the left shows how the estimate changes when a participant is omitted with adjustment held fixed. The plot on the right shows *Collinsella* after a change away from reporting whole grain yesterday. Across the four adjustment levels and four sets, every simultaneous band for a mean shift included zero. A band covers 44 shifts within one set and level.
@@ -24,7 +26,7 @@ Do symptoms or other foods change at the same time? | [Co-changes](results/cocha
 Do diagnostic groups differ? | [Group statistics](results/group_tests.csv) · [Coordinates](results/group_coordinates.csv) | Check calibration when participant counts and variances differ. Treat the exchange tails as exploratory.
 Can groups share information? | [Hierarchical spreads](results/hierarchical_scales.csv) · [Posterior shifts](results/hierarchical_shifts.csv) · [Holdouts](results/hierarchical_holdout.csv) | Compare partial pooling to a zero contrast and simple group means on new people.
 Are similar profiles associated with similar changes? | [Gaussian process](results/gp_rho.csv) · [Two distance spaces](results/spatial_foods.csv) · [Moran’s I](results/moran_genera.csv) | Estimate baseline positions from earlier samples only. Test whether they predict later contrasts.
-Can a reported switch improve a model? | [Forward comparison](results/forward_gains.csv) · [Reverse AUC](results/reverse_scores.csv) · [Group trials](results/diagnosis_trials.csv) | Use blocked temporal validation. Design a null that respects shared kits before testing reverse classification.
+Can a reported switch improve a model? | [Forward comparison](results/forward_gains.csv) · [Reverse AUC](results/reverse_scores.csv) · [Group trials](results/diagnosis_trials.csv) | Use blocked temporal validation. Read the [constrained path test](reassessment/README.md) and its support limits.
 Which food comparisons are feasible? | [All 21 items](results/food_eligibility.csv) · [One food at a time](results/food_contrasts.csv) · [Joint model](results/joint_foods.csv) · [Turnover](results/turnover.csv) | Start with dairy versus whole grain and require adequate support for both directions in the same participants.
 Do stool metabolites add context? | [Visits](results/acid_visits.csv) · [Six acids](results/acid_whole_grain.csv) · [Joint food model](results/acid_joint.csv) | Look for a dataset with diet, sequencing and metabolomics measured on a shared schedule.
 
@@ -34,6 +36,7 @@ From the `exploratory` directory, check the supplied aggregate results without r
 
 ```bash
 Rscript --vanilla check.R
+Rscript --vanilla check_reassessment.R
 ```
 
 To rebuild the analyses, place the three unchanged files listed in [the source register](data/sources.csv) in a local directory. Run from `exploratory` with a fresh output directory. The last argument is the number of workers on Linux. Omitting it uses one worker.
@@ -41,6 +44,8 @@ To rebuild the analyses, place the three unchanged files listed in [the source r
 ```bash
 Rscript --vanilla run.R ../data/raw local/replay-01 4
 Rscript --vanilla check.R local/replay-01
+Rscript --vanilla reassess.R ../data/raw local/replay-01 local/revised-01 4
+Rscript --vanilla check_reassessment.R local/replay-01 local/revised-01
 ```
 
 The tested environment used R 4.5.0 on Linux, Cairo PNG support, `digest` 0.6.37, `jsonlite` 1.9.1 and the C.UTF-8 locale. No downloads or installations happen during analysis. To render the notebook, use `rmarkdown`, `knitr` and Pandoc.
@@ -50,6 +55,10 @@ rmarkdown::render("HMP2_Explorations.Rmd")
 ```
 
 ### What was reproduced?
+
+The [additional R analysis](reassessment/README.md) resolves the status of the 520 fields from the first review. It adds 90 matches, 36 path tests and a sensitivity analysis with training-only genus selection. The supplementary tables in the notebook use the separate directory named by `revised_dir`.
+
+The [tree reproducibility note](reassessment/PORTABILITY.md) documents a discrepancy between runs and the reanalysis. Compare freshly computed scores to this release with [check_release.R](check_release.R).
 
 The R scripts check 42,655 numerical fields from 41 original tables. [See the comparison results](results/reproduction_checks.csv) and [the scope of each check](reference/targets/fields.csv).
 

@@ -23,4 +23,4 @@ saved <- read.csv("reference/register_audit.csv",colClasses="character")
 stopifnot(nrow(r)==1469L,sum(r$status=="matched")==949L,
           !any(r$status=="mismatch"),identical(saved$status,r$status),
           sum(r$protocol_reproduced=="True")==37L,all(r$status[r$protocol_reproduced=="True"]=="matched"))
-cat("949/1469 directly matched to R, including 37/37 CD protocol anchors. 520 retained for review.\n")
+cat("Initial check matched 949/1469 including 37/37 CD protocol anchors. Run check_reassessment.R for the other 520.\n")

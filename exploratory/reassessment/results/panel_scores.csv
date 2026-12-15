@@ -1,0 +1,37 @@
+"set","learner","direction","participant_directions","auc"
+"CD","ridge","after starting",29,0.437131968774971
+"CD","ridge","after stopping",21,0.559656084656085
+"CD","ridge","both",50,0.488592097445039
+"CD","forest","after starting",29,0.541873604196119
+"CD","forest","after stopping",21,0.572354497354497
+"CD","forest","both",50,0.554675579322638
+"CD","boosting","after starting",29,0.454586944495667
+"CD","boosting","after stopping",21,0.604365079365079
+"CD","boosting","both",50,0.51749376114082
+"UC","ridge","after starting",13,0.605295505776275
+"UC","ridge","after stopping",12,0.913678451178451
+"UC","ridge","both",25,0.75331931956932
+"UC","forest","after starting",13,0.559780924204001
+"UC","forest","after stopping",12,0.703998316498316
+"UC","forest","both",25,0.629005272505272
+"UC","boosting","after starting",13,0.556729008171316
+"UC","boosting","after stopping",12,0.741203703703704
+"UC","boosting","both",25,0.645276862026862
+"nonIBD","ridge","after starting",18,0.511265432098765
+"nonIBD","ridge","after stopping",17,0.539856711915535
+"nonIBD","ridge","both",35,0.525152625152625
+"nonIBD","forest","after starting",18,0.498897707231041
+"nonIBD","forest","after stopping",17,0.476432880844646
+"nonIBD","forest","both",35,0.487986220129077
+"nonIBD","boosting","after starting",18,0.438470017636684
+"nonIBD","boosting","after stopping",17,0.345814479638009
+"nonIBD","boosting","both",35,0.393465899180185
+"All","ridge","after starting",60,0.447689965943642
+"All","ridge","after stopping",50,0.514878399378399
+"All","ridge","both",110,0.478230162959441
+"All","forest","after starting",60,0.465734928878311
+"All","forest","after stopping",50,0.551535742035742
+"All","forest","both",110,0.504735298495325
+"All","boosting","after starting",60,0.453834113870879
+"All","boosting","after stopping",50,0.473698135198135
+"All","boosting","both",110,0.462863214474177

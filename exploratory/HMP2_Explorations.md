@@ -178,13 +178,104 @@ show_table(subset(rev,level==2 & item=="whole grain" & set=="CD" & direction=="b
 | item        | set | level | learner  | direction | participant_directions |    auc |
 |:------------|:----|------:|:---------|:----------|-----------------------:|-------:|
 | whole grain | CD  |     2 | ridge    | both      |                     50 | 0.5104 |
-| whole grain | CD  |     2 | forest   | both      |                     50 | 0.5272 |
+| whole grain | CD  |     2 | forest   | both      |                     50 | 0.5605 |
 | whole grain | CD  |     2 | boosting | both      |                     50 | 0.5338 |
 
-Tree models and classification trials are exploratory R reanalyses. The
-reverse analysis reports no permutation significance. Prediction of
-diagnostic group is an internal comparison of experimental features. It
-has no demonstrated clinical use.
+Tree models and classification trials are exploratory R reanalyses.
+Predicting diagnostic group is an internal comparison of experimental
+features. It has no demonstrated clinical use. In Crohn’s, the sign of
+the [forward gain](reassessment/results/tree_repeats.csv) changed across
+three seeds for both tree methods.
+
+The [tree reproducibility audit](reassessment/PORTABILITY.md) explains
+why we refitted the trees. Two numerical libraries had selected
+different cuts at tied gains. The revised estimates use a common tie
+rule for observed and simulated data.
+
+## How much depends on the order of the visits?
+
+A switch involves two answers. Independently shuffling adjacent switches
+can give the same shared visit incompatible answers. The historical
+permutation procedure also retained adjustments that depended on the
+labels. We retired those 36 probabilities. The replacement redraws whole
+visit sequences, preserving the starting state and all transition counts
+in each uninterrupted run. It then recomputes support and refits the
+adjustments and classifiers from training participants. Only 47 of 76
+people have histories that can change under these constraints.
+
+This section reads a separate run of [the
+reassessment](reassessment/README.md). Set `revised_dir` to a new
+reassessment output directory to review a different run. The path test
+assumes that, conditional on the counts, the remaining order carries no
+association with profiles or other time-varying inputs. Trends,
+co-changing foods and unequal spacing could violate this assumption.
+
+| set    | learner  | participant_directions |    auc | fold_panel_auc | p_path | p_holm_36 |
+|:-------|:---------|-----------------------:|-------:|---------------:|-------:|----------:|
+| CD     | ridge    |                     50 | 0.5104 |         0.4886 |  0.194 |     1.000 |
+| CD     | forest   |                     50 | 0.5605 |         0.5547 |  0.128 |     1.000 |
+| CD     | boosting |                     50 | 0.5338 |         0.5175 |  0.220 |     1.000 |
+| UC     | ridge    |                     25 | 0.7424 |         0.7533 |  0.002 |     0.072 |
+| UC     | forest   |                     25 | 0.5885 |         0.6290 |  0.279 |     1.000 |
+| UC     | boosting |                     25 | 0.5442 |         0.6453 |  0.481 |     1.000 |
+| nonIBD | ridge    |                     35 | 0.5516 |         0.5252 |  0.687 |     1.000 |
+| nonIBD | forest   |                     35 | 0.4561 |         0.4880 |  0.670 |     1.000 |
+| nonIBD | boosting |                     35 | 0.4935 |         0.3935 |  0.380 |     1.000 |
+| All    | ridge    |                    110 | 0.4675 |         0.4782 |  0.949 |     1.000 |
+| All    | forest   |                    110 | 0.5185 |         0.5047 |  0.444 |     1.000 |
+| All    | boosting |                    110 | 0.4917 |         0.4629 |  0.740 |     1.000 |
+
+The table pools directions within each population. Holm adjustment
+covers all 36 comparisons, including those by direction. **0 of 36** had
+an adjusted tail at or below 0.05 after 999 draws. The [full
+results](reassessment/results/reverse_paths.csv) include the simulation
+counts and approximate Monte Carlo errors. This diagnostic is
+conditional on the original 22 genera. The separate sensitivity selected
+21 to 24 genera in training folds. No probability in this table applies
+to that sensitivity.
+
+In ulcerative colitis, ridge ranked switches away from yesterday with an
+AUC of 0.872 on just 12 participant-direction strata. The corresponding
+value with training-only panels was 0.914. Review all directions
+together before proposing a study with new participants.
+
+### How precise is the UC ridge estimate?
+
+In the initial analysis, the lowest adjusted value was 0.072 for ridge
+in ulcerative colitis with both directions combined. The refit of the
+full family gives a Holm value of 0.072 for that comparison. Only one of
+999 draws reached its AUC, giving a raw tail of 0.002. We therefore ran
+a separate precision check with 9,999 new simulated histories for the
+same learner and population. This was chosen after reviewing the first
+results.
+
+| direction      |    auc | draws | at_least_observed | raw_mc | mc_low_95 | mc_high_95 |
+|:---------------|-------:|------:|------------------:|-------:|----------:|-----------:|
+| after starting | 0.6228 |  9999 |              1464 | 0.1465 |    0.1395 |     0.1535 |
+| after stopping | 0.8720 |  9999 |                33 | 0.0034 |    0.0023 |     0.0046 |
+| both           | 0.7424 |  9999 |                35 | 0.0036 |    0.0024 |     0.0049 |
+
+For both directions together, 35 of the 9,999 simulated scores equalled
+or exceeded the observed value. The new raw estimate was 0.0036. The
+bounds describe simulation error in estimating the conditional
+probability of an equal or larger AUC. They do not measure uncertainty
+across people. The additional draws use the same 19 participants, of
+whom 13 have a history that can change. They neither replace the
+original Holm calculation nor provide external validation.
+
+## Do the rank leads persist with uncertainty in the adjustments?
+
+| set | genus       |    auc |    low |   high | sim_low | sim_high | refits |
+|:----|:------------|-------:|-------:|-------:|--------:|---------:|-------:|
+| CD  | Blautia     | 0.6610 | 0.5368 | 0.7545 |  0.4929 |   0.8291 |   2000 |
+| UC  | Collinsella | 0.2916 | 0.1496 | 0.4766 |  0.0303 |   0.5529 |   2000 |
+
+Each of the 2,000 participant draws repeats the batch correction and the
+adjustment for elapsed time and other food changes. The pointwise bounds
+exclude 0.5 for these two rank summaries. The simultaneous bands over 22
+genera include 0.5 in both cases. Treat both as leads. The [decision
+table](reassessment/results/decisions.csv) traces all 520 fields left
+open by the initial comparison.
 
 ## Could another food explain the pattern?
 

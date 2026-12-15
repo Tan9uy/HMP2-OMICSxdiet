@@ -12,7 +12,7 @@ food_answers <- c(
 )
 
 build_reference_cohort <- function(path) {
-  fields <- c("Participant ID", "site_sub_coll", "interval_days", "week_num",
+  fields <- c("Participant ID", "site_sub_coll", "interval_days", "week_num", "date_of_receipt",
               "diagnosis", "External ID", "data_type", "Antibiotics", unname(food_fields))
   headers <- names(read.csv(path, nrows = 0L, check.names = FALSE, fileEncoding = "UTF-8-BOM"))
   if (!all(fields %in% headers) || anyDuplicated(headers[headers %in% fields])) {
@@ -56,11 +56,13 @@ build_reference_cohort <- function(path) {
     }
     week <- as.numeric(data$week_num[c(microbe, mbx)])
     stopifnot(complete_foods[microbe], all(is.finite(week)), week[1L] == week[2L])
+    receipt <- as.Date(data$date_of_receipt[c(microbe,mbx)], format="%Y-%m-%d")
+    if (anyNA(receipt) || receipt[1] != receipt[2]) stop("Inconsistent assay receipt dates")
     record <- data.frame(
       participant_id = data[["Participant ID"]][mbx],
       collection_id = data$site_sub_coll[mbx],
       interval_days = as.numeric(data$interval_days[mbx]),
-      week_num = week[2L],
+      week_num = week[2L], receipt_date = receipt[2L],
       diagnosis = data$diagnosis[mbx],
       mgx_sample_id = ids[microbe], mbx_sample_id = ids[mbx],
       pairing_rule = rule, mgx_candidate_count = length(mgx),
@@ -70,8 +72,7 @@ build_reference_cohort <- function(path) {
     record
   })
   cohort <- do.call(rbind, unname(Filter(Negate(is.null), pairs)))
-  cohort <- cohort[order(cohort$participant_id, cohort$interval_days, cohort$collection_id,
-                         method = "radix"), ]
+  cohort <- order_reference(cohort)
   rownames(cohort) <- NULL
   stopifnot(!anyDuplicated(cohort[c("participant_id", "collection_id", "interval_days")]),
             !anyDuplicated(cohort$mgx_sample_id), !anyDuplicated(cohort$mbx_sample_id),
@@ -90,4 +91,23 @@ read_genus <- function(path, ids) {
   dimnames(matrix) <- list(ids, names)
   stopifnot(all(is.finite(matrix)), all(matrix >= 0))
   matrix
+}
+
+# Following the chronology issue reported by Tan9uy in PR 2.
+# interval_days belongs to the linkage key. Gaps use receipt dates only.
+# These linked collections can omit intervening MGX days. Never treat them
+# as the interval cohort used in the longitudinal models.
+order_reference <- function(cohort) {
+  stopifnot(nrow(cohort)>0L,inherits(cohort$receipt_date,"Date"),
+            !anyNA(cohort[c("participant_id","receipt_date","collection_id","week_num")]))
+  x <- cohort[order(cohort$participant_id,cohort$receipt_date,cohort$collection_id,
+                   method="radix"),,drop=FALSE]
+  j <- which(tail(x$participant_id,-1)==head(x$participant_id,-1))+1L
+  day <- as.integer(x$receipt_date[j]-x$receipt_date[j-1L])
+  if(any(day<=0L | x$week_num[j]<=x$week_num[j-1L]))
+    stop("Ambiguous linked dates or incompatible study weeks")
+  x$linked_gap_days <- rep(NA_integer_,nrow(x))
+  x$linked_gap_days[j] <- day
+  rownames(x) <- NULL
+  x
 }

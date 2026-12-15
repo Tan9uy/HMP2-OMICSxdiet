@@ -11,6 +11,33 @@ person_weights <- function(id) {
 }
 by_id <- function(M,id) rowsum(M,id)/as.numeric(table(id))
 
+# The squared distance of node means is proportional to the quantity
+# below. For a binary/one-hot response, n * left_total - left_n * total
+# is an integer. Form it before division so equal splits remain equal.
+# For continuous responses sum observations by column in the same order.
+split_gain <- function(L,ys,left,n) {
+  den <- left*(n-left)
+  if(ncol(ys)==1L) {
+    y <- ys[,1]
+    d <- n*colSums(L*y)-left*sum(y)
+    return((d/n)^2/den)
+  }
+  z <- numeric(ncol(L))
+  for(k in seq_len(ncol(ys))) {
+    y <- ys[,k]
+    d <- n*colSums(L*y)-left*sum(y)
+    z <- z+(d/n)^2
+  }
+  z/den
+}
+# Preserve the order of the randomly proposed features for numerical ties.
+# The same training threshold applies to both training and held-out rows.
+split_choice <- function(gain) {
+  best <- max(gain)
+  if(best<=1e-18)return(NA_integer_)
+  which(gain >= best*(1-1e-12))[1L]
+}
+
 # Randomised regression tree. Squared-error splits are scored on a random
 # subset of responses in high dimensions. Each leaf predicts all responses.
 tree_predict <- function(X,Y,idx,to,depth,mtry,minleaf=5L) {
@@ -22,15 +49,17 @@ tree_predict <- function(X,Y,idx,to,depth,mtry,minleaf=5L) {
   x <- X[idx,cols,drop=FALSE]
   # Candidate cut points are observed values, sampled in the training node.
   s <- x[cbind(sample.int(n,length(cols),replace=TRUE),seq_along(cols))]
-  L <- sweep(x,2,s,"<=")
+  # Treat roundoff around the sampled predictor cut as equality.
+  s <- s+1e-10*pmax(1,abs(s))
+  L <- x <= rep(s, each=n)
   left <- colSums(L)
   good <- which(left>=minleaf & n-left>=minleaf)
   if(!length(good)) return(leaf())
   ys <- if(ncol(y)>8L) y[,sample.int(ncol(y),8L),drop=FALSE] else y
-  diff <- crossprod(L[,good,drop=FALSE],center(ys))
-  gain <- rowSums(diff^2)/(left[good]*(n-left[good]))
-  if(max(gain)<=1e-18) return(leaf())
-  u <- good[which.max(gain)]
+  gain <- split_gain(L[,good,drop=FALSE],ys,left[good],n)
+  select <- split_choice(gain)
+  if(is.na(select)) return(leaf())
+  u <- good[select]
   tr <- L[,u]; te <- X[to,cols[u]]<=s[u]
   ans <- matrix(0,length(to),ncol(y))
   if(any(te)) ans[te,] <- tree_predict(X,Y,idx[tr],to[te],depth-1L,mtry,minleaf)
@@ -77,7 +106,7 @@ project_loss <- function(start,change,end) {
   x <- x/sqrt(rowSums(x^2))
   .5*rowSums((x-end)^2)
 }
-forward <- function(d,v,g,full,trees=TRUE) {
+forward <- function(d,v,g,full,trees=TRUE,tree_seed=20261210L) {
   q <- subset_set(if(full) v[v$complete,] else v,g)
   id <- q$id; f <- folds_of(d,id); m <- d$m
   a <- sqrt(d$P[q$a,]); b <- sqrt(d$P[q$b,])
@@ -125,7 +154,7 @@ forward <- function(d,v,g,full,trees=TRUE) {
                  model=c("baseline","update")[j],fold=h,lambda=best)
       } else {
         x <- cbind(a,X(tr,j==2,FALSE))
-        y <- ensemble(x,fd$y,id,tr,te,20261210+h,learner)
+        y <- ensemble(x,fd$y,id,tr,te,tree_seed+h,learner)
         pred[te,j+1] <- project_loss(a[te,],y,b[te,])
       }
     }

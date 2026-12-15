@@ -16,3 +16,5 @@
 /renv/library/
 /renv/staging/
 *.[pP][dD][fF]
+
+/exploratory/local/

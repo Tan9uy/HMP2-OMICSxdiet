@@ -1,0 +1,4 @@
+"item","set","level","learner","direction","participant_directions","auc","draws","at_least_observed","raw_mc","mc_low_95","mc_high_95"
+"whole grain","UC",2,"ridge","after starting",13,0.62275112707805,9999,1464,0.1465,0.13953911103881,0.153496792254894
+"whole grain","UC",2,"ridge","after stopping",12,0.872011784511785,9999,33,0.0034,0.00227285127883504,0.00463179659455382
+"whole grain","UC",2,"ridge","both",25,0.742396242646243,9999,35,0.0036,0.00243929649998614,0.00486480899934635

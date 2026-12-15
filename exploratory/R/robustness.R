@@ -1,6 +1,6 @@
 # Refit the technical correction and both nuisance regressions on each
 # cluster bootstrap draw. Paired comparisons receive equal stratum weight.
-rank_intervals <- function(d,fit,g,B=2000L) {
+rank_intervals <- function(d,fit,g,B=2000L,simultaneous=FALSE) {
   q <- fit$q; id <- match(q$id,fit$ids)
   n <- length(fit$ids)
   pool <- unique(d$m$id[d$ok])
@@ -43,6 +43,12 @@ rank_intervals <- function(d,fit,g,B=2000L) {
     .5+total/mass
   },numeric(G)))
   ci <- apply(draws,2,quantile,c(.025,.975))
+  if(simultaneous) {
+    a <- fit$summary$auc_reversible
+    width <- unname(quantile(apply(abs(sweep(draws,2,a)),1,max),.95))
+    return(data.frame(set=g,genus=d$panel,auc=a,low=ci[1,],high=ci[2,],
+      sim_low=pmax(0,a-width),sim_high=pmin(1,a+width),refits=B,row.names=NULL))
+  }
   data.frame(set=g,genus=d$panel,auc_reversible=fit$summary$auc_reversible,low=ci[1,],high=ci[2,],
              refits=B,row.names=NULL)
 }

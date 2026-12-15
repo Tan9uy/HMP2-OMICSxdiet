@@ -1,0 +1,7 @@
+args <- commandArgs(TRUE)
+stopifnot(length(args)%in%c(0L,2L))
+source("R/cohort.R")
+source("reassessment/map.R")
+source("reassessment/check.R")
+if(!length(args))args <- c("results","reassessment/results")
+check_reassessment(args[1],args[2])

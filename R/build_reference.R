@@ -14,6 +14,8 @@ raw_dir <- Sys.getenv("HMP2_RAW_DIR", unset = "data/raw")
 paths <- verified_sources(raw_dir, download = identical(args, "--download"))
 
 cohort <- build_reference_cohort(paths[["hmp2_metadata_2018-08-20.csv"]])
+gap <- cohort$linked_gap_days
+stopifnot(sum(!is.na(gap))==265L,all(gap[!is.na(gap)]>0L),sum(gap>=7 & gap<=28,na.rm=TRUE)==12L)
 mgx <- read_genus(paths[["taxonomic_profiles_3.tsv.gz"]], cohort$mgx_sample_id)
 mbx <- read_metabolomics(paths[["HMP2_metabolomics_w_metadata.biom.gz"]], cohort$mbx_sample_id)
 cohort$microbiome_all_zero <- rowSums(mgx != 0) == 0
