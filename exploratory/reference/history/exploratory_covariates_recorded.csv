@@ -1,0 +1,4 @@
+group,kits,HBI score,SCCAI score,calprotectin,CRP,flare since the last visit,"medication screen (antibiotics, immunosuppressants)","diarrhoea, past 2 weeks","liquid stools, past 24 h",sequencing batch (PDO number),read depth after filtering,body mass index
+CD,465,0.9053763440860215,0.034408602150537634,0.23870967741935484,0.0,0.0,0.956989247311828,0.967741935483871,0.9354838709677419,1.0,1.0,0.0
+UC,239,0.012552301255230125,0.9707112970711297,0.26359832635983266,0.0,0.0,0.9832635983263598,0.9832635983263598,0.012552301255230125,1.0,1.0,0.0
+nonIBD,300,0.0,0.0,0.23,0.0,0.0,0.98,0.9933333333333333,0.0,1.0,1.0,0.0

@@ -1,0 +1,601 @@
+split,features,rule,accuracy,balanced_accuracy
+1,response to whole grain,random forest,0.2608695652173913,0.2222222222222222
+1,composition,random forest,0.34782608695652173,0.29523809523809524
+1,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+2,response to whole grain,random forest,0.21739130434782608,0.16666666666666666
+2,composition,random forest,0.34782608695652173,0.2809523809523809
+2,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+3,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+3,composition,random forest,0.4782608695652174,0.4174603174603175
+3,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+4,response to whole grain,random forest,0.34782608695652173,0.33174603174603173
+4,composition,random forest,0.4782608695652174,0.40952380952380957
+4,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.25555555555555554
+5,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+5,composition,random forest,0.4782608695652174,0.40317460317460313
+5,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3
+6,response to whole grain,random forest,0.391304347826087,0.3
+6,composition,random forest,0.5217391304347826,0.4507936507936508
+6,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+7,response to whole grain,random forest,0.391304347826087,0.3
+7,composition,random forest,0.391304347826087,0.3142857142857143
+7,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+8,response to whole grain,random forest,0.2608695652173913,0.2222222222222222
+8,composition,random forest,0.5217391304347826,0.4507936507936508
+8,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+9,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+9,composition,random forest,0.34782608695652173,0.26666666666666666
+9,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+10,response to whole grain,random forest,0.43478260869565216,0.36984126984126986
+10,composition,random forest,0.391304347826087,0.32857142857142857
+10,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+11,response to whole grain,random forest,0.43478260869565216,0.3841269841269841
+11,composition,random forest,0.5217391304347826,0.44285714285714284
+11,directions available only,most frequent group for the directions the participant has,0.2608695652173913,0.22857142857142856
+12,response to whole grain,random forest,0.391304347826087,0.35873015873015873
+12,composition,random forest,0.5217391304347826,0.46507936507936504
+12,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+13,response to whole grain,random forest,0.34782608695652173,0.30317460317460315
+13,composition,random forest,0.43478260869565216,0.3984126984126984
+13,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+14,response to whole grain,random forest,0.4782608695652174,0.40952380952380957
+14,composition,random forest,0.391304347826087,0.3428571428571428
+14,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+15,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+15,composition,random forest,0.30434782608695654,0.25555555555555554
+15,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.26666666666666666
+16,response to whole grain,random forest,0.34782608695652173,0.28888888888888886
+16,composition,random forest,0.391304347826087,0.35714285714285715
+16,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+17,response to whole grain,random forest,0.2608695652173913,0.21428571428571427
+17,composition,random forest,0.34782608695652173,0.31746031746031744
+17,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3333333333333333
+18,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+18,composition,random forest,0.5217391304347826,0.42857142857142855
+18,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+19,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+19,composition,random forest,0.34782608695652173,0.2809523809523809
+19,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+20,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+20,composition,random forest,0.4782608695652174,0.3952380952380952
+20,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+21,response to whole grain,random forest,0.391304347826087,0.3
+21,composition,random forest,0.4782608695652174,0.3952380952380952
+21,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+22,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+22,composition,random forest,0.391304347826087,0.35714285714285715
+22,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+23,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+23,composition,random forest,0.4782608695652174,0.3952380952380952
+23,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+24,response to whole grain,random forest,0.30434782608695654,0.2333333333333333
+24,composition,random forest,0.34782608695652173,0.26666666666666666
+24,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+25,response to whole grain,random forest,0.5217391304347826,0.42857142857142855
+25,composition,random forest,0.391304347826087,0.32857142857142857
+25,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+26,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+26,composition,random forest,0.30434782608695654,0.2619047619047619
+26,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+27,response to whole grain,random forest,0.30434782608695654,0.2333333333333333
+27,composition,random forest,0.391304347826087,0.3507936507936507
+27,directions available only,most frequent group for the directions the participant has,0.17391304347826086,0.14761904761904762
+28,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+28,composition,random forest,0.4782608695652174,0.3952380952380952
+28,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.26666666666666666
+29,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+29,composition,random forest,0.4782608695652174,0.4396825396825396
+29,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+30,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+30,composition,random forest,0.43478260869565216,0.34761904761904766
+30,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+31,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+31,composition,random forest,0.5652173913043478,0.4841269841269842
+31,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+32,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+32,composition,random forest,0.391304347826087,0.32857142857142857
+32,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+33,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+33,composition,random forest,0.34782608695652173,0.29523809523809524
+33,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+34,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+34,composition,random forest,0.34782608695652173,0.29523809523809524
+34,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+35,response to whole grain,random forest,0.2608695652173913,0.19999999999999998
+35,composition,random forest,0.43478260869565216,0.3841269841269841
+35,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+36,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+36,composition,random forest,0.43478260869565216,0.34761904761904766
+36,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+37,response to whole grain,random forest,0.30434782608695654,0.2920634920634921
+37,composition,random forest,0.4782608695652174,0.40952380952380957
+37,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3333333333333333
+38,response to whole grain,random forest,0.30434782608695654,0.24761904761904763
+38,composition,random forest,0.5217391304347826,0.44285714285714284
+38,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+39,response to whole grain,random forest,0.391304347826087,0.32222222222222224
+39,composition,random forest,0.4782608695652174,0.40952380952380957
+39,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+40,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+40,composition,random forest,0.30434782608695654,0.2619047619047619
+40,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+41,response to whole grain,random forest,0.43478260869565216,0.3841269841269841
+41,composition,random forest,0.4782608695652174,0.3952380952380952
+41,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+42,response to whole grain,random forest,0.30434782608695654,0.2698412698412698
+42,composition,random forest,0.5652173913043478,0.4904761904761905
+42,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.25555555555555554
+43,response to whole grain,random forest,0.391304347826087,0.3
+43,composition,random forest,0.34782608695652173,0.29523809523809524
+43,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+44,response to whole grain,random forest,0.4782608695652174,0.4380952380952381
+44,composition,random forest,0.6086956521739131,0.5317460317460317
+44,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+45,response to whole grain,random forest,0.34782608695652173,0.28888888888888886
+45,composition,random forest,0.43478260869565216,0.36984126984126986
+45,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+46,response to whole grain,random forest,0.30434782608695654,0.24761904761904763
+46,composition,random forest,0.391304347826087,0.32222222222222224
+46,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+47,response to whole grain,random forest,0.391304347826087,0.3365079365079365
+47,composition,random forest,0.43478260869565216,0.35555555555555557
+47,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+48,response to whole grain,random forest,0.30434782608695654,0.24761904761904763
+48,composition,random forest,0.34782608695652173,0.2809523809523809
+48,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+49,response to whole grain,random forest,0.5217391304347826,0.42857142857142855
+49,composition,random forest,0.5652173913043478,0.4904761904761905
+49,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+50,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+50,composition,random forest,0.5217391304347826,0.42857142857142855
+50,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+51,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+51,composition,random forest,0.43478260869565216,0.3333333333333333
+51,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+52,response to whole grain,random forest,0.43478260869565216,0.41269841269841273
+52,composition,random forest,0.30434782608695654,0.2619047619047619
+52,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+53,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+53,composition,random forest,0.2608695652173913,0.2222222222222222
+53,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+54,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+54,composition,random forest,0.6521739130434783,0.6015873015873016
+54,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+55,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+55,composition,random forest,0.34782608695652173,0.30317460317460315
+55,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+56,response to whole grain,random forest,0.2608695652173913,0.2507936507936508
+56,composition,random forest,0.43478260869565216,0.3761904761904762
+56,directions available only,most frequent group for the directions the participant has,0.21739130434782608,0.16666666666666666
+57,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+57,composition,random forest,0.4782608695652174,0.4253968253968254
+57,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+58,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+58,composition,random forest,0.43478260869565216,0.36190476190476195
+58,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+59,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+59,composition,random forest,0.4782608695652174,0.38095238095238093
+59,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+60,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+60,composition,random forest,0.43478260869565216,0.34761904761904766
+60,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+61,response to whole grain,random forest,0.4782608695652174,0.4317460317460317
+61,composition,random forest,0.4782608695652174,0.40952380952380957
+61,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+62,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+62,composition,random forest,0.4782608695652174,0.3952380952380952
+62,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+63,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+63,composition,random forest,0.391304347826087,0.3
+63,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+64,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+64,composition,random forest,0.5217391304347826,0.4873015873015873
+64,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+65,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+65,composition,random forest,0.5217391304347826,0.45714285714285713
+65,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+66,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+66,composition,random forest,0.391304347826087,0.3142857142857143
+66,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+67,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+67,composition,random forest,0.34782608695652173,0.2809523809523809
+67,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+68,response to whole grain,random forest,0.5652173913043478,0.4984126984126984
+68,composition,random forest,0.5652173913043478,0.5285714285714286
+68,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+69,response to whole grain,random forest,0.4782608695652174,0.4238095238095238
+69,composition,random forest,0.43478260869565216,0.36190476190476195
+69,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+70,response to whole grain,random forest,0.391304347826087,0.32222222222222224
+70,composition,random forest,0.391304347826087,0.3
+70,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2619047619047619
+71,response to whole grain,random forest,0.43478260869565216,0.35555555555555557
+71,composition,random forest,0.4782608695652174,0.3952380952380952
+71,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+72,response to whole grain,random forest,0.34782608695652173,0.30317460317460315
+72,composition,random forest,0.34782608695652173,0.2809523809523809
+72,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+73,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+73,composition,random forest,0.4782608695652174,0.4682539682539682
+73,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+74,response to whole grain,random forest,0.34782608695652173,0.28888888888888886
+74,composition,random forest,0.391304347826087,0.3142857142857143
+74,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+75,response to whole grain,random forest,0.17391304347826086,0.13333333333333333
+75,composition,random forest,0.391304347826087,0.3142857142857143
+75,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+76,response to whole grain,random forest,0.34782608695652173,0.30317460317460315
+76,composition,random forest,0.43478260869565216,0.3761904761904762
+76,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+77,response to whole grain,random forest,0.391304347826087,0.32222222222222224
+77,composition,random forest,0.34782608695652173,0.2809523809523809
+77,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+78,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+78,composition,random forest,0.5652173913043478,0.5206349206349207
+78,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+79,response to whole grain,random forest,0.391304347826087,0.3507936507936507
+79,composition,random forest,0.43478260869565216,0.3841269841269841
+79,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+80,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+80,composition,random forest,0.391304347826087,0.3142857142857143
+80,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+81,response to whole grain,random forest,0.4782608695652174,0.38095238095238093
+81,composition,random forest,0.4782608695652174,0.4396825396825396
+81,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+82,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+82,composition,random forest,0.43478260869565216,0.3841269841269841
+82,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+83,response to whole grain,random forest,0.43478260869565216,0.3904761904761904
+83,composition,random forest,0.5217391304347826,0.4507936507936508
+83,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2904761904761905
+84,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+84,composition,random forest,0.4782608695652174,0.4253968253968254
+84,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+85,response to whole grain,random forest,0.30434782608695654,0.24761904761904763
+85,composition,random forest,0.391304347826087,0.32857142857142857
+85,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+86,response to whole grain,random forest,0.34782608695652173,0.28888888888888886
+86,composition,random forest,0.2608695652173913,0.22857142857142856
+86,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+87,response to whole grain,random forest,0.391304347826087,0.3
+87,composition,random forest,0.5652173913043478,0.4761904761904762
+87,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+88,response to whole grain,random forest,0.391304347826087,0.3507936507936507
+88,composition,random forest,0.43478260869565216,0.3333333333333333
+88,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+89,response to whole grain,random forest,0.30434782608695654,0.2698412698412698
+89,composition,random forest,0.4782608695652174,0.40317460317460313
+89,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+90,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+90,composition,random forest,0.5652173913043478,0.4984126984126984
+90,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+91,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+91,composition,random forest,0.5217391304347826,0.46507936507936504
+91,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+92,response to whole grain,random forest,0.17391304347826086,0.14761904761904762
+92,composition,random forest,0.5217391304347826,0.44285714285714284
+92,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+93,response to whole grain,random forest,0.4782608695652174,0.4317460317460317
+93,composition,random forest,0.391304347826087,0.3365079365079365
+93,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+94,response to whole grain,random forest,0.43478260869565216,0.3841269841269841
+94,composition,random forest,0.391304347826087,0.3
+94,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+95,response to whole grain,random forest,0.391304347826087,0.32222222222222224
+95,composition,random forest,0.21739130434782608,0.16666666666666666
+95,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+96,response to whole grain,random forest,0.34782608695652173,0.3111111111111111
+96,composition,random forest,0.43478260869565216,0.34761904761904766
+96,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+97,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+97,composition,random forest,0.43478260869565216,0.3841269841269841
+97,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.26666666666666666
+98,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+98,composition,random forest,0.2608695652173913,0.2507936507936508
+98,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+99,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+99,composition,random forest,0.30434782608695654,0.24761904761904763
+99,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+100,response to whole grain,random forest,0.43478260869565216,0.36984126984126986
+100,composition,random forest,0.391304347826087,0.3365079365079365
+100,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+101,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+101,composition,random forest,0.43478260869565216,0.3841269841269841
+101,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+102,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+102,composition,random forest,0.30434782608695654,0.2333333333333333
+102,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+103,response to whole grain,random forest,0.391304347826087,0.3
+103,composition,random forest,0.4782608695652174,0.38095238095238093
+103,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+104,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+104,composition,random forest,0.4782608695652174,0.4174603174603175
+104,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+105,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+105,composition,random forest,0.43478260869565216,0.41269841269841273
+105,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+106,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+106,composition,random forest,0.391304347826087,0.3142857142857143
+106,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+107,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+107,composition,random forest,0.391304347826087,0.3507936507936507
+107,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+108,response to whole grain,random forest,0.5217391304347826,0.4507936507936508
+108,composition,random forest,0.43478260869565216,0.3761904761904762
+108,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+109,response to whole grain,random forest,0.391304347826087,0.3
+109,composition,random forest,0.5652173913043478,0.5206349206349207
+109,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+110,response to whole grain,random forest,0.4782608695652174,0.446031746031746
+110,composition,random forest,0.4782608695652174,0.3952380952380952
+110,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+111,response to whole grain,random forest,0.43478260869565216,0.36984126984126986
+111,composition,random forest,0.30434782608695654,0.2619047619047619
+111,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+112,response to whole grain,random forest,0.4782608695652174,0.4253968253968254
+112,composition,random forest,0.5217391304347826,0.46507936507936504
+112,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+113,response to whole grain,random forest,0.43478260869565216,0.4063492063492064
+113,composition,random forest,0.34782608695652173,0.30952380952380953
+113,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+114,response to whole grain,random forest,0.4782608695652174,0.40952380952380957
+114,composition,random forest,0.5217391304347826,0.45714285714285713
+114,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+115,response to whole grain,random forest,0.391304347826087,0.3365079365079365
+115,composition,random forest,0.391304347826087,0.36507936507936506
+115,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+116,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+116,composition,random forest,0.43478260869565216,0.36190476190476195
+116,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+117,response to whole grain,random forest,0.391304347826087,0.3
+117,composition,random forest,0.34782608695652173,0.26666666666666666
+117,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+118,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+118,composition,random forest,0.4782608695652174,0.38095238095238093
+118,directions available only,most frequent group for the directions the participant has,0.2608695652173913,0.22857142857142856
+119,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+119,composition,random forest,0.43478260869565216,0.36190476190476195
+119,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+120,response to whole grain,random forest,0.34782608695652173,0.30952380952380953
+120,composition,random forest,0.391304347826087,0.3365079365079365
+120,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+121,response to whole grain,random forest,0.4782608695652174,0.38095238095238093
+121,composition,random forest,0.391304347826087,0.3142857142857143
+121,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+122,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+122,composition,random forest,0.4782608695652174,0.40952380952380957
+122,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+123,response to whole grain,random forest,0.4782608695652174,0.3888888888888889
+123,composition,random forest,0.4782608695652174,0.3952380952380952
+123,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+124,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+124,composition,random forest,0.43478260869565216,0.36190476190476195
+124,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+125,response to whole grain,random forest,0.30434782608695654,0.2841269841269841
+125,composition,random forest,0.5217391304347826,0.42857142857142855
+125,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2904761904761905
+126,response to whole grain,random forest,0.391304347826087,0.3
+126,composition,random forest,0.5217391304347826,0.46507936507936504
+126,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+127,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+127,composition,random forest,0.5652173913043478,0.4761904761904762
+127,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+128,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+128,composition,random forest,0.34782608695652173,0.2809523809523809
+128,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+129,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+129,composition,random forest,0.43478260869565216,0.36984126984126986
+129,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+130,response to whole grain,random forest,0.30434782608695654,0.2841269841269841
+130,composition,random forest,0.5217391304347826,0.46507936507936504
+130,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+131,response to whole grain,random forest,0.43478260869565216,0.3841269841269841
+131,composition,random forest,0.30434782608695654,0.2698412698412698
+131,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+132,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+132,composition,random forest,0.391304347826087,0.3142857142857143
+132,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+133,response to whole grain,random forest,0.2608695652173913,0.23650793650793647
+133,composition,random forest,0.4782608695652174,0.446031746031746
+133,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+134,response to whole grain,random forest,0.5217391304347826,0.45714285714285713
+134,composition,random forest,0.391304347826087,0.3142857142857143
+134,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+135,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+135,composition,random forest,0.391304347826087,0.3142857142857143
+135,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+136,response to whole grain,random forest,0.4782608695652174,0.3952380952380952
+136,composition,random forest,0.4782608695652174,0.446031746031746
+136,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+137,response to whole grain,random forest,0.391304347826087,0.3428571428571428
+137,composition,random forest,0.391304347826087,0.32857142857142857
+137,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+138,response to whole grain,random forest,0.34782608695652173,0.3111111111111111
+138,composition,random forest,0.391304347826087,0.3365079365079365
+138,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+139,response to whole grain,random forest,0.5217391304347826,0.4365079365079365
+139,composition,random forest,0.391304347826087,0.3142857142857143
+139,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+140,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+140,composition,random forest,0.391304347826087,0.3
+140,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.26666666666666666
+141,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+141,composition,random forest,0.4782608695652174,0.4317460317460317
+141,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.26666666666666666
+142,response to whole grain,random forest,0.30434782608695654,0.2333333333333333
+142,composition,random forest,0.391304347826087,0.3507936507936507
+142,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+143,response to whole grain,random forest,0.4782608695652174,0.40952380952380957
+143,composition,random forest,0.5217391304347826,0.46507936507936504
+143,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+144,response to whole grain,random forest,0.30434782608695654,0.24761904761904763
+144,composition,random forest,0.5217391304347826,0.47936507936507927
+144,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+145,response to whole grain,random forest,0.2608695652173913,0.2222222222222222
+145,composition,random forest,0.4782608695652174,0.40952380952380957
+145,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.25555555555555554
+146,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+146,composition,random forest,0.5652173913043478,0.4984126984126984
+146,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+147,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+147,composition,random forest,0.5217391304347826,0.47936507936507927
+147,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+148,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+148,composition,random forest,0.43478260869565216,0.36190476190476195
+148,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+149,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+149,composition,random forest,0.5217391304347826,0.4507936507936508
+149,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+150,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+150,composition,random forest,0.391304347826087,0.3142857142857143
+150,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+151,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+151,composition,random forest,0.5217391304347826,0.45714285714285713
+151,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+152,response to whole grain,random forest,0.391304347826087,0.32222222222222224
+152,composition,random forest,0.391304347826087,0.3142857142857143
+152,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+153,response to whole grain,random forest,0.34782608695652173,0.28888888888888886
+153,composition,random forest,0.43478260869565216,0.3841269841269841
+153,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+154,response to whole grain,random forest,0.391304347826087,0.3365079365079365
+154,composition,random forest,0.391304347826087,0.32857142857142857
+154,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+155,response to whole grain,random forest,0.43478260869565216,0.392063492063492
+155,composition,random forest,0.4782608695652174,0.40317460317460313
+155,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+156,response to whole grain,random forest,0.43478260869565216,0.3333333333333333
+156,composition,random forest,0.4782608695652174,0.3952380952380952
+156,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+157,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+157,composition,random forest,0.43478260869565216,0.3984126984126984
+157,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2904761904761905
+158,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+158,composition,random forest,0.4782608695652174,0.3952380952380952
+158,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+159,response to whole grain,random forest,0.34782608695652173,0.29523809523809524
+159,composition,random forest,0.34782608695652173,0.28888888888888886
+159,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.27619047619047615
+160,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+160,composition,random forest,0.4782608695652174,0.3952380952380952
+160,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+161,response to whole grain,random forest,0.34782608695652173,0.3111111111111111
+161,composition,random forest,0.34782608695652173,0.3111111111111111
+161,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+162,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+162,composition,random forest,0.4782608695652174,0.41111111111111115
+162,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+163,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+163,composition,random forest,0.43478260869565216,0.35555555555555557
+163,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2904761904761905
+164,response to whole grain,random forest,0.391304347826087,0.3365079365079365
+164,composition,random forest,0.391304347826087,0.32857142857142857
+164,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+165,response to whole grain,random forest,0.34782608695652173,0.30317460317460315
+165,composition,random forest,0.391304347826087,0.32857142857142857
+165,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.25555555555555554
+166,response to whole grain,random forest,0.43478260869565216,0.3761904761904762
+166,composition,random forest,0.4782608695652174,0.3952380952380952
+166,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2333333333333333
+167,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+167,composition,random forest,0.43478260869565216,0.3761904761904762
+167,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+168,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+168,composition,random forest,0.391304347826087,0.3507936507936507
+168,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+169,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+169,composition,random forest,0.391304347826087,0.3507936507936507
+169,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+170,response to whole grain,random forest,0.43478260869565216,0.35555555555555557
+170,composition,random forest,0.391304347826087,0.3142857142857143
+170,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+171,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+171,composition,random forest,0.4782608695652174,0.4317460317460317
+171,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+172,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+172,composition,random forest,0.4782608695652174,0.38095238095238093
+172,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+173,response to whole grain,random forest,0.30434782608695654,0.25555555555555554
+173,composition,random forest,0.391304347826087,0.3142857142857143
+173,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.3111111111111111
+174,response to whole grain,random forest,0.4782608695652174,0.38095238095238093
+174,composition,random forest,0.4782608695652174,0.40952380952380957
+174,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+175,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+175,composition,random forest,0.4782608695652174,0.4174603174603175
+175,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+176,response to whole grain,random forest,0.43478260869565216,0.36190476190476195
+176,composition,random forest,0.391304347826087,0.32857142857142857
+176,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+177,response to whole grain,random forest,0.34782608695652173,0.26666666666666666
+177,composition,random forest,0.5217391304347826,0.42857142857142855
+177,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+178,response to whole grain,random forest,0.391304347826087,0.3
+178,composition,random forest,0.30434782608695654,0.24761904761904763
+178,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3
+179,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+179,composition,random forest,0.5217391304347826,0.42857142857142855
+179,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+180,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+180,composition,random forest,0.43478260869565216,0.34761904761904766
+180,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+181,response to whole grain,random forest,0.34782608695652173,0.2809523809523809
+181,composition,random forest,0.5652173913043478,0.4761904761904762
+181,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+182,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+182,composition,random forest,0.5652173913043478,0.4841269841269842
+182,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+183,response to whole grain,random forest,0.4782608695652174,0.40952380952380957
+183,composition,random forest,0.5217391304347826,0.4365079365079365
+183,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+184,response to whole grain,random forest,0.4782608695652174,0.40952380952380957
+184,composition,random forest,0.5217391304347826,0.46507936507936504
+184,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+185,response to whole grain,random forest,0.30434782608695654,0.2333333333333333
+185,composition,random forest,0.391304347826087,0.3428571428571428
+185,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+186,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+186,composition,random forest,0.5217391304347826,0.46507936507936504
+186,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+187,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+187,composition,random forest,0.30434782608695654,0.2920634920634921
+187,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+188,response to whole grain,random forest,0.391304347826087,0.3142857142857143
+188,composition,random forest,0.43478260869565216,0.34761904761904766
+188,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.32222222222222224
+189,response to whole grain,random forest,0.30434782608695654,0.2698412698412698
+189,composition,random forest,0.4782608695652174,0.3952380952380952
+189,directions available only,most frequent group for the directions the participant has,0.34782608695652173,0.28888888888888886
+190,response to whole grain,random forest,0.4782608695652174,0.38095238095238093
+190,composition,random forest,0.34782608695652173,0.2809523809523809
+190,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+191,response to whole grain,random forest,0.4782608695652174,0.40317460317460313
+191,composition,random forest,0.5217391304347826,0.42857142857142855
+191,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+192,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+192,composition,random forest,0.391304347826087,0.3
+192,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+193,response to whole grain,random forest,0.5217391304347826,0.44285714285714284
+193,composition,random forest,0.5217391304347826,0.46507936507936504
+193,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+194,response to whole grain,random forest,0.43478260869565216,0.3841269841269841
+194,composition,random forest,0.4782608695652174,0.3952380952380952
+194,directions available only,most frequent group for the directions the participant has,0.391304347826087,0.3444444444444444
+195,response to whole grain,random forest,0.4782608695652174,0.3888888888888889
+195,composition,random forest,0.5217391304347826,0.44285714285714284
+195,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+196,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+196,composition,random forest,0.5652173913043478,0.4984126984126984
+196,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+197,response to whole grain,random forest,0.391304347826087,0.32857142857142857
+197,composition,random forest,0.43478260869565216,0.36190476190476195
+197,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2619047619047619
+198,response to whole grain,random forest,0.4782608695652174,0.4238095238095238
+198,composition,random forest,0.43478260869565216,0.34761904761904766
+198,directions available only,most frequent group for the directions the participant has,0.30434782608695654,0.2904761904761905
+199,response to whole grain,random forest,0.4782608695652174,0.4174603174603175
+199,composition,random forest,0.4782608695652174,0.3952380952380952
+199,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333
+200,response to whole grain,random forest,0.43478260869565216,0.34761904761904766
+200,composition,random forest,0.5217391304347826,0.45714285714285713
+200,directions available only,most frequent group for the directions the participant has,0.43478260869565216,0.3333333333333333

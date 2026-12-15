@@ -1,0 +1,64 @@
+group,item,participants,visits_y,visits_o
+CD,sugared drinks,27,67,79
+CD,diet drinks,12,18,47
+CD,fruit juice,29,65,95
+CD,water,11,42,17
+CD,alcohol,15,37,45
+CD,yogurt,23,44,81
+CD,dairy,30,89,74
+CD,probiotic,10,19,37
+CD,fruits,38,96,100
+CD,vegetables,32,94,68
+CD,beans,20,33,71
+CD,whole grain,31,63,101
+CD,starch,32,100,74
+CD,eggs,31,61,100
+CD,processed meat,34,58,122
+CD,red meat,32,68,100
+CD,white meat,36,94,99
+CD,shellfish,7,11,24
+CD,fish,12,14,57
+CD,sweets,33,96,81
+CD,tea or coffee,13,23,46
+UC,sugared drinks,9,18,31
+UC,diet drinks,7,9,26
+UC,fruit juice,13,29,39
+UC,water,3,12,5
+UC,alcohol,9,17,30
+UC,yogurt,16,25,62
+UC,dairy,18,54,43
+UC,probiotic,10,30,26
+UC,fruits,14,37,41
+UC,vegetables,14,33,37
+UC,beans,17,31,58
+UC,whole grain,17,41,47
+UC,starch,20,51,52
+UC,eggs,17,43,44
+UC,processed meat,14,24,51
+UC,red meat,15,28,51
+UC,white meat,22,53,61
+UC,shellfish,8,9,34
+UC,fish,8,16,31
+UC,sweets,18,48,38
+UC,tea or coffee,8,21,24
+nonIBD,sugared drinks,14,34,40
+nonIBD,diet drinks,8,17,26
+nonIBD,fruit juice,13,24,44
+nonIBD,water,3,15,3
+nonIBD,alcohol,7,18,21
+nonIBD,yogurt,11,23,35
+nonIBD,dairy,14,46,31
+nonIBD,probiotic,2,3,9
+nonIBD,fruits,13,35,36
+nonIBD,vegetables,12,39,28
+nonIBD,beans,16,22,60
+nonIBD,whole grain,15,41,39
+nonIBD,starch,18,47,45
+nonIBD,eggs,13,28,42
+nonIBD,processed meat,18,40,54
+nonIBD,red meat,21,44,66
+nonIBD,white meat,18,37,58
+nonIBD,shellfish,5,5,20
+nonIBD,fish,7,8,30
+nonIBD,sweets,13,37,31
+nonIBD,tea or coffee,6,14,13

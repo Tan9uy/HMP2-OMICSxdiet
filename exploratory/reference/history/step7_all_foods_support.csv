@@ -1,0 +1,85 @@
+set,item,switches,starts,stops,participants_switching,included
+CD,sugared drinks,104,49,55,38,True
+CD,diet drinks,33,17,16,13,True
+CD,fruit juice,107,56,51,35,True
+CD,water,28,11,17,13,True
+CD,alcohol,63,34,29,19,True
+CD,yogurt,71,38,33,30,True
+CD,dairy,99,51,48,35,True
+CD,probiotic,27,12,15,16,True
+CD,fruits,128,67,61,43,True
+CD,vegetables,121,63,58,39,True
+CD,beans,73,34,39,31,True
+CD,whole grain,121,57,64,35,True
+CD,starch,118,57,61,38,True
+CD,eggs,145,71,74,43,True
+CD,processed meat,116,58,58,39,True
+CD,red meat,124,64,60,39,True
+CD,white meat,148,80,68,45,True
+CD,shellfish,56,31,25,23,True
+CD,fish,64,36,28,25,True
+CD,sweets,111,57,54,37,True
+CD,tea or coffee,59,27,32,24,True
+UC,sugared drinks,37,21,16,13,True
+UC,diet drinks,25,13,12,9,True
+UC,fruit juice,50,21,29,15,True
+UC,water,23,12,11,6,True
+UC,alcohol,40,19,21,11,True
+UC,yogurt,45,23,22,18,True
+UC,dairy,77,45,32,22,True
+UC,probiotic,24,11,13,11,True
+UC,fruits,64,30,34,20,True
+UC,vegetables,49,29,20,19,True
+UC,beans,45,23,22,17,True
+UC,whole grain,58,29,29,22,True
+UC,starch,83,43,40,25,True
+UC,eggs,62,32,30,21,True
+UC,processed meat,51,25,26,17,True
+UC,red meat,55,29,26,19,True
+UC,white meat,62,31,31,22,True
+UC,shellfish,24,13,11,7,True
+UC,fish,36,19,17,12,True
+UC,sweets,82,37,45,25,True
+UC,tea or coffee,20,10,10,12,True
+nonIBD,sugared drinks,46,27,19,13,True
+nonIBD,diet drinks,33,16,17,10,True
+nonIBD,fruit juice,54,24,30,21,True
+nonIBD,water,6,3,3,4,False
+nonIBD,alcohol,20,11,9,9,True
+nonIBD,yogurt,49,25,24,15,True
+nonIBD,dairy,59,32,27,17,True
+nonIBD,probiotic,6,3,3,5,False
+nonIBD,fruits,55,24,31,17,True
+nonIBD,vegetables,63,33,30,18,True
+nonIBD,beans,48,26,22,18,True
+nonIBD,whole grain,70,35,35,22,True
+nonIBD,starch,59,30,29,21,True
+nonIBD,eggs,79,38,41,20,True
+nonIBD,processed meat,70,29,41,18,True
+nonIBD,red meat,78,37,41,20,True
+nonIBD,white meat,92,45,47,25,True
+nonIBD,shellfish,13,7,6,9,True
+nonIBD,fish,28,15,13,13,True
+nonIBD,sweets,52,25,27,20,True
+nonIBD,tea or coffee,19,10,9,8,True
+All,sugared drinks,187,97,90,64,True
+All,diet drinks,91,46,45,32,True
+All,fruit juice,211,101,110,71,True
+All,water,57,26,31,23,True
+All,alcohol,123,64,59,39,True
+All,yogurt,165,86,79,63,True
+All,dairy,235,128,107,74,True
+All,probiotic,57,26,31,32,True
+All,fruits,247,121,126,80,True
+All,vegetables,233,125,108,76,True
+All,beans,166,83,83,66,True
+All,whole grain,249,121,128,79,True
+All,starch,260,130,130,84,True
+All,eggs,286,141,145,84,True
+All,processed meat,237,112,125,74,True
+All,red meat,257,130,127,78,True
+All,white meat,302,156,146,92,True
+All,shellfish,93,51,42,39,True
+All,fish,128,70,58,50,True
+All,sweets,245,119,126,82,True
+All,tea or coffee,98,47,51,44,True

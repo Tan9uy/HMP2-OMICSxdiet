@@ -1,0 +1,5 @@
+variant,rho_median,rho_low,rho_high,rho_bound_95,probability_rho_above_0_1,neighbour_correlation_median,neighbour_correlation_low,neighbour_correlation_high,length_median,likelihood_ratio_rho_0,shuffled_rho_median_mean,shuffled_rho_median_95,shuffled_at_least_as_large_rho_median,shuffled_likelihood_ratio_at_most,shuffled_data_sets
+reference,0.03,0.0,0.28,0.2,0.14899356944414044,0.005280824476282228,0.0,0.060852210296508766,12.599210498948732,18.227067299680883,0.11699999999999999,0.3,192.0,183.0,200.0
+normal scores of ranks,0.03,0.0,0.28,0.21,0.16148143031542544,0.006477316515810789,0.0,0.0708441847797563,12.599210498948732,15.877722704880876,,,,,
+"no removal of group, age class and sex",0.04,0.0,0.31,0.23,0.17897929729813597,0.006197134922066994,0.0,0.06438542203106931,12.599210498948732,15.98205293193512,,,,,
+coefficients of each group,0.03,0.0,0.33,0.24,0.1812830435130106,0.005603520538177903,0.0,0.057859242155789484,10.0,16.953196674837123,,,,,

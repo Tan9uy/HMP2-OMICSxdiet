@@ -1,0 +1,145 @@
+features,rule,true_group,predicted_group,held_out_participants,share_of_true_group
+"genera of at least 10% of the kits, age class and sex removed",random forest,CD,CD,1994,0.5247368421052632
+"genera of at least 10% of the kits, age class and sex removed",random forest,CD,UC,857,0.22552631578947369
+"genera of at least 10% of the kits, age class and sex removed",random forest,CD,non-IBD,949,0.24973684210526315
+"genera of at least 10% of the kits, age class and sex removed",random forest,UC,CD,859,0.39045454545454544
+"genera of at least 10% of the kits, age class and sex removed",random forest,UC,UC,878,0.3990909090909091
+"genera of at least 10% of the kits, age class and sex removed",random forest,UC,non-IBD,463,0.21045454545454545
+"genera of at least 10% of the kits, age class and sex removed",random forest,non-IBD,CD,501,0.313125
+"genera of at least 10% of the kits, age class and sex removed",random forest,non-IBD,UC,245,0.153125
+"genera of at least 10% of the kits, age class and sex removed",random forest,non-IBD,non-IBD,854,0.53375
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,CD,CD,1702,0.4478947368421053
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,CD,UC,1114,0.2931578947368421
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,CD,non-IBD,984,0.25894736842105265
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,UC,CD,961,0.4368181818181818
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,UC,UC,824,0.37454545454545457
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,UC,non-IBD,415,0.18863636363636363
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,non-IBD,CD,738,0.46125
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,non-IBD,UC,324,0.2025
+"genera of at least 10% of the kits, age class and sex removed",logistic regression,non-IBD,non-IBD,538,0.33625
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,CD,CD,1572,0.41368421052631577
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,CD,UC,1159,0.305
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,CD,non-IBD,1069,0.2813157894736842
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,UC,CD,851,0.38681818181818184
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,UC,UC,739,0.33590909090909093
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,UC,non-IBD,610,0.2772727272727273
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,non-IBD,CD,398,0.24875
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,non-IBD,UC,289,0.180625
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the most specific genera,non-IBD,non-IBD,913,0.570625
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,CD,CD,1859,0.4892105263157895
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,CD,UC,1052,0.2768421052631579
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,CD,non-IBD,889,0.23394736842105263
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,UC,CD,788,0.35818181818181816
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,UC,UC,898,0.4081818181818182
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,UC,non-IBD,514,0.23363636363636364
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,non-IBD,CD,495,0.309375
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,non-IBD,UC,319,0.199375
+"genera of at least 10% of the kits, age class and sex removed",random forest on the selected genera,non-IBD,non-IBD,786,0.49125
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,CD,CD,1616,0.42526315789473684
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,CD,UC,1114,0.2931578947368421
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,CD,non-IBD,1070,0.28157894736842104
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,UC,CD,822,0.37363636363636366
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,UC,UC,752,0.3418181818181818
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,UC,non-IBD,626,0.28454545454545455
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,non-IBD,CD,379,0.236875
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,non-IBD,UC,260,0.1625
+"genera of at least 10% of the kits, age class and sex removed",nearest profile on the selected genera,non-IBD,non-IBD,961,0.600625
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,CD,CD,3164,0.8326315789473684
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,CD,UC,189,0.049736842105263156
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,CD,non-IBD,447,0.11763157894736842
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,UC,CD,1881,0.855
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,UC,UC,26,0.011818181818181818
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,UC,non-IBD,293,0.13318181818181818
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,non-IBD,CD,1204,0.7525
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,non-IBD,UC,83,0.051875
+"genera of at least 10% of the kits, age class and sex removed",centre and age class only,non-IBD,non-IBD,313,0.195625
+"genera of at least 10% of the kits, age class and sex kept",random forest,CD,CD,2075,0.5460526315789473
+"genera of at least 10% of the kits, age class and sex kept",random forest,CD,UC,906,0.23842105263157895
+"genera of at least 10% of the kits, age class and sex kept",random forest,CD,non-IBD,819,0.21552631578947368
+"genera of at least 10% of the kits, age class and sex kept",random forest,UC,CD,858,0.39
+"genera of at least 10% of the kits, age class and sex kept",random forest,UC,UC,826,0.37545454545454543
+"genera of at least 10% of the kits, age class and sex kept",random forest,UC,non-IBD,516,0.23454545454545456
+"genera of at least 10% of the kits, age class and sex kept",random forest,non-IBD,CD,492,0.3075
+"genera of at least 10% of the kits, age class and sex kept",random forest,non-IBD,UC,241,0.150625
+"genera of at least 10% of the kits, age class and sex kept",random forest,non-IBD,non-IBD,867,0.541875
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,CD,CD,1723,0.45342105263157895
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,CD,UC,1064,0.28
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,CD,non-IBD,1013,0.266578947368421
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,UC,CD,953,0.43318181818181817
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,UC,UC,811,0.36863636363636365
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,UC,non-IBD,436,0.19818181818181818
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,non-IBD,CD,741,0.463125
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,non-IBD,UC,343,0.214375
+"genera of at least 10% of the kits, age class and sex kept",logistic regression,non-IBD,non-IBD,516,0.3225
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,CD,CD,1620,0.4263157894736842
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,CD,UC,1114,0.2931578947368421
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,CD,non-IBD,1066,0.2805263157894737
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,UC,CD,827,0.3759090909090909
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,UC,UC,752,0.3418181818181818
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,UC,non-IBD,621,0.2822727272727273
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,non-IBD,CD,402,0.25125
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,non-IBD,UC,263,0.164375
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the most specific genera,non-IBD,non-IBD,935,0.584375
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,CD,CD,1952,0.5136842105263157
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,CD,UC,1031,0.27131578947368423
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,CD,non-IBD,817,0.215
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,UC,CD,780,0.35454545454545455
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,UC,UC,897,0.4077272727272727
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,UC,non-IBD,523,0.23772727272727273
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,non-IBD,CD,477,0.298125
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,non-IBD,UC,303,0.189375
+"genera of at least 10% of the kits, age class and sex kept",random forest on the selected genera,non-IBD,non-IBD,820,0.5125
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,CD,CD,1628,0.4284210526315789
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,CD,UC,1078,0.2836842105263158
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,CD,non-IBD,1094,0.28789473684210526
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,UC,CD,828,0.37636363636363634
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,UC,UC,762,0.3463636363636364
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,UC,non-IBD,610,0.2772727272727273
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,non-IBD,CD,392,0.245
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,non-IBD,UC,232,0.145
+"genera of at least 10% of the kits, age class and sex kept",nearest profile on the selected genera,non-IBD,non-IBD,976,0.61
+"22-genus panel, age class and sex removed",random forest,CD,CD,2054,0.5405263157894736
+"22-genus panel, age class and sex removed",random forest,CD,UC,850,0.2236842105263158
+"22-genus panel, age class and sex removed",random forest,CD,non-IBD,896,0.23578947368421052
+"22-genus panel, age class and sex removed",random forest,UC,CD,739,0.33590909090909093
+"22-genus panel, age class and sex removed",random forest,UC,UC,1035,0.47045454545454546
+"22-genus panel, age class and sex removed",random forest,UC,non-IBD,426,0.19363636363636363
+"22-genus panel, age class and sex removed",random forest,non-IBD,CD,479,0.299375
+"22-genus panel, age class and sex removed",random forest,non-IBD,UC,320,0.2
+"22-genus panel, age class and sex removed",random forest,non-IBD,non-IBD,801,0.500625
+"22-genus panel, age class and sex removed",logistic regression,CD,CD,1531,0.40289473684210525
+"22-genus panel, age class and sex removed",logistic regression,CD,UC,1142,0.3005263157894737
+"22-genus panel, age class and sex removed",logistic regression,CD,non-IBD,1127,0.29657894736842105
+"22-genus panel, age class and sex removed",logistic regression,UC,CD,671,0.305
+"22-genus panel, age class and sex removed",logistic regression,UC,UC,989,0.4495454545454545
+"22-genus panel, age class and sex removed",logistic regression,UC,non-IBD,540,0.24545454545454545
+"22-genus panel, age class and sex removed",logistic regression,non-IBD,CD,531,0.331875
+"22-genus panel, age class and sex removed",logistic regression,non-IBD,UC,399,0.249375
+"22-genus panel, age class and sex removed",logistic regression,non-IBD,non-IBD,670,0.41875
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,CD,CD,1738,0.4573684210526316
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,CD,UC,852,0.22421052631578947
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,CD,non-IBD,1210,0.31842105263157894
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,UC,CD,679,0.30863636363636365
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,UC,UC,897,0.4077272727272727
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,UC,non-IBD,624,0.28363636363636363
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,non-IBD,CD,350,0.21875
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,non-IBD,UC,264,0.165
+"22-genus panel, age class and sex removed",nearest profile on the most specific genera,non-IBD,non-IBD,986,0.61625
+"22-genus panel, age class and sex removed",random forest on the selected genera,CD,CD,1988,0.5231578947368422
+"22-genus panel, age class and sex removed",random forest on the selected genera,CD,UC,924,0.2431578947368421
+"22-genus panel, age class and sex removed",random forest on the selected genera,CD,non-IBD,888,0.2336842105263158
+"22-genus panel, age class and sex removed",random forest on the selected genera,UC,CD,740,0.33636363636363636
+"22-genus panel, age class and sex removed",random forest on the selected genera,UC,UC,1001,0.455
+"22-genus panel, age class and sex removed",random forest on the selected genera,UC,non-IBD,459,0.20863636363636365
+"22-genus panel, age class and sex removed",random forest on the selected genera,non-IBD,CD,494,0.30875
+"22-genus panel, age class and sex removed",random forest on the selected genera,non-IBD,UC,367,0.229375
+"22-genus panel, age class and sex removed",random forest on the selected genera,non-IBD,non-IBD,739,0.461875
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,CD,CD,1742,0.45842105263157895
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,CD,UC,842,0.22157894736842104
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,CD,non-IBD,1216,0.32
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,UC,CD,672,0.3054545454545455
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,UC,UC,928,0.4218181818181818
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,UC,non-IBD,600,0.2727272727272727
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,non-IBD,CD,340,0.2125
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,non-IBD,UC,237,0.148125
+"22-genus panel, age class and sex removed",nearest profile on the selected genera,non-IBD,non-IBD,1023,0.639375

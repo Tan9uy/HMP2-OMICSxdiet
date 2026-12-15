@@ -1,0 +1,9 @@
+"variant","neighbours","moran_mean"
+"reference",5,-0.0285291100610734
+"no removal of group, age class and sex",5,-0.0243411932173684
+"random signs",5,-0.0285291100610734
+"shuffles inside groups",5,-0.0285291100610734
+"normal scores of ranks",5,-0.0294785293733032
+"three neighbours",3,-0.0267553405323016
+"ten neighbours",10,-0.0257086713383469
+"coefficients of each group",5,-0.0236030432124085

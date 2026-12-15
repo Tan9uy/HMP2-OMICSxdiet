@@ -1,0 +1,65 @@
+set,learner,fold,model,penalty
+CD,"ridge, protocol inputs",1,baseline,1.0
+CD,"ridge, protocol inputs",2,baseline,1.0
+CD,"ridge, protocol inputs",3,baseline,1.0
+CD,"ridge, protocol inputs",4,baseline,1.0
+CD,"ridge, protocol inputs",1,update,1.0
+CD,"ridge, protocol inputs",2,update,1.0
+CD,"ridge, protocol inputs",3,update,1.0
+CD,"ridge, protocol inputs",4,update,1.0
+CD,ridge,1,baseline,1.0
+CD,ridge,2,baseline,1.0
+CD,ridge,3,baseline,1.0
+CD,ridge,4,baseline,1.0
+CD,ridge,1,update,1.0
+CD,ridge,2,update,1.0
+CD,ridge,3,update,1.0
+CD,ridge,4,update,1.0
+UC,"ridge, protocol inputs",1,baseline,1.0
+UC,"ridge, protocol inputs",2,baseline,0.1
+UC,"ridge, protocol inputs",3,baseline,1.0
+UC,"ridge, protocol inputs",4,baseline,0.1
+UC,"ridge, protocol inputs",1,update,1.0
+UC,"ridge, protocol inputs",2,update,0.1
+UC,"ridge, protocol inputs",3,update,1.0
+UC,"ridge, protocol inputs",4,update,1.0
+UC,ridge,1,baseline,1.0
+UC,ridge,2,baseline,1.0
+UC,ridge,3,baseline,1.0
+UC,ridge,4,baseline,1.0
+UC,ridge,1,update,1.0
+UC,ridge,2,update,1.0
+UC,ridge,3,update,1.0
+UC,ridge,4,update,1.0
+nonIBD,"ridge, protocol inputs",1,baseline,1.0
+nonIBD,"ridge, protocol inputs",2,baseline,0.1
+nonIBD,"ridge, protocol inputs",3,baseline,1.0
+nonIBD,"ridge, protocol inputs",4,baseline,1.0
+nonIBD,"ridge, protocol inputs",1,update,1.0
+nonIBD,"ridge, protocol inputs",2,update,0.1
+nonIBD,"ridge, protocol inputs",3,update,1.0
+nonIBD,"ridge, protocol inputs",4,update,1.0
+nonIBD,ridge,1,baseline,1.0
+nonIBD,ridge,2,baseline,1.0
+nonIBD,ridge,3,baseline,1.0
+nonIBD,ridge,4,baseline,1.0
+nonIBD,ridge,1,update,1.0
+nonIBD,ridge,2,update,1.0
+nonIBD,ridge,3,update,1.0
+nonIBD,ridge,4,update,1.0
+All,"ridge, protocol inputs",1,baseline,0.1
+All,"ridge, protocol inputs",2,baseline,0.1
+All,"ridge, protocol inputs",3,baseline,0.1
+All,"ridge, protocol inputs",4,baseline,0.1
+All,"ridge, protocol inputs",1,update,0.1
+All,"ridge, protocol inputs",2,update,0.1
+All,"ridge, protocol inputs",3,update,1.0
+All,"ridge, protocol inputs",4,update,0.1
+All,ridge,1,baseline,1.0
+All,ridge,2,baseline,1.0
+All,ridge,3,baseline,1.0
+All,ridge,4,baseline,1.0
+All,ridge,1,update,1.0
+All,ridge,2,update,1.0
+All,ridge,3,update,1.0
+All,ridge,4,update,1.0

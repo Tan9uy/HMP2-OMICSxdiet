@@ -1,0 +1,25 @@
+design,comparison,version,test,participants_first,participants_second,observed_sum_of_squares,exchanges_median,exchanges_95th_percentile,p,without_difference_share_p_at_0p05,without_difference_share_p_at_observed,smallest_p_allowing_for_all
+pair,CD against non-IBD,reference: every estimate on the three groups,44 shifts,35,22,59.59505858706015,45.015742884651615,69.55202014650088,0.1456,0.063,0.1795,0.0796
+pair,CD against non-IBD,reference: every estimate on the three groups,22 starting-minus-stopping differences,35,22,22.96787045193262,21.733027393439286,39.22061672751841,0.4426,0.05,0.456,0.6732
+pair,CD against non-IBD,coefficients and removal of age class and sex without UC,44 shifts,35,22,60.38823765693917,44.8975942510751,70.23444417755796,0.1376,0.063,0.1665,0.119
+pair,CD against non-IBD,coefficients and removal of age class and sex without UC,22 starting-minus-stopping differences,35,22,24.02949630830478,21.620702668952603,39.016343191405944,0.3918,0.054,0.4,0.5886
+pair,CD against non-IBD,"correction of the profiles, coefficients and removal of age class and sex without UC",44 shifts,35,22,56.820117089320036,44.90887080005699,69.8436103169099,0.1916,0.064,0.216,0.309
+pair,CD against non-IBD,"correction of the profiles, coefficients and removal of age class and sex without UC",22 starting-minus-stopping differences,35,22,24.098476541264866,21.601414766280286,39.27580233995817,0.389,0.056,0.412,0.622
+pair,CD against UC,reference: every estimate on the three groups,44 shifts,35,19,70.8927362383904,45.730811363963554,68.69110510796231,0.036,0.131,0.1065,0.435
+pair,CD against UC,reference: every estimate on the three groups,22 starting-minus-stopping differences,35,19,32.61195938042327,21.896073585515108,38.46518094330217,0.1262,0.0685,0.164,0.5158
+pair,CD against UC,coefficients and removal of age class and sex without non-IBD,44 shifts,35,19,72.38583135643303,45.80971336406924,68.54954566872014,0.0298,0.1335,0.0995,0.5652
+pair,CD against UC,coefficients and removal of age class and sex without non-IBD,22 starting-minus-stopping differences,35,19,38.4890054231325,21.943476592677193,38.56470313138667,0.0504,0.0745,0.078,0.5322
+pair,CD against UC,"correction of the profiles, coefficients and removal of age class and sex without non-IBD",44 shifts,35,19,72.40773246805806,45.880349439051066,69.09585149941068,0.0288,0.132,0.1035,0.557
+pair,CD against UC,"correction of the profiles, coefficients and removal of age class and sex without non-IBD",22 starting-minus-stopping differences,35,19,37.94783820784921,21.977543776084477,38.47235051371715,0.0554,0.0745,0.0815,0.5438
+pair,UC against non-IBD,reference: every estimate on the three groups,44 shifts,19,22,59.46394455957252,45.610899463049705,70.14322214479013,0.1568,0.1255,0.2845,0.4664
+pair,UC against non-IBD,reference: every estimate on the three groups,22 starting-minus-stopping differences,19,22,45.34487672065874,21.604955436171977,38.11334290894992,0.0166,0.089,0.041,0.1338
+pair,UC against non-IBD,coefficients and removal of age class and sex without CD,44 shifts,19,22,59.21345364125648,45.60106115623034,70.88570764960708,0.1706,0.117,0.259,0.3718
+pair,UC against non-IBD,coefficients and removal of age class and sex without CD,22 starting-minus-stopping differences,19,22,43.58850856035085,21.57897992997304,38.1934187585354,0.023,0.088,0.0535,0.1804
+pair,UC against non-IBD,"correction of the profiles, coefficients and removal of age class and sex without CD",44 shifts,19,22,60.30080770042133,45.74852144024241,70.56442847378464,0.1536,0.114,0.2405,0.208
+pair,UC against non-IBD,"correction of the profiles, coefficients and removal of age class and sex without CD",22 starting-minus-stopping differences,19,22,43.45436686677637,21.509012309610995,38.358956982950446,0.0246,0.079,0.0545,0.1964
+one group against the two others,CD against UC and non-IBD together,contrasts of the reference,44 shifts,35,41,68.7967824577024,44.51998606742235,67.33779355008055,0.0408,0.0595,0.052,0.0714
+one group against the two others,CD against UC and non-IBD together,contrasts of the reference,22 starting-minus-stopping differences,35,41,18.047123867984297,21.41289262682353,38.60371098203722,0.6844,0.047,0.6865,0.3318
+one group against the two others,UC against CD and non-IBD together,contrasts of the reference,44 shifts,19,57,67.59229133559938,46.13007232230625,69.51551377681193,0.0634,0.183,0.2035,0.7192
+one group against the two others,UC against CD and non-IBD together,contrasts of the reference,22 starting-minus-stopping differences,19,57,42.05977562756812,22.18898555405905,39.627487297140966,0.0372,0.109,0.0855,0.3538
+one group against the two others,non-IBD against CD and UC together,contrasts of the reference,44 shifts,22,54,53.954685495066,45.1334052660215,69.04607625331579,0.2462,0.0755,0.279,0.6036
+one group against the two others,non-IBD against CD and UC together,contrasts of the reference,22 starting-minus-stopping differences,22,54,33.593894070379996,21.547714325015733,39.34532152541058,0.1118,0.054,0.1125,0.3896

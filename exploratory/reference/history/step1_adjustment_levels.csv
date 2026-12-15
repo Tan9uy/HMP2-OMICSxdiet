@@ -1,0 +1,17 @@
+group,level,covariates,intervals,participants,starting_participants,starting_switched,starting_stable,stopping_participants,stopping_switched,stopping_stable
+CD,0,none (protocol),351,35,29,57,181,21,55,58
+CD,1,"batch, depth, elapsed time",351,35,29,57,181,21,55,58
+CD,2,level 1 and the other foods,350,35,29,57,180,21,55,58
+CD,3,"level 2 and: antibiotics, immunosuppressive treatment, procedure, hospital stay, diarrhoea, activity CD",286,32,26,50,155,17,39,42
+UC,0,none (protocol),183,19,13,27,88,12,24,44
+UC,1,"batch, depth, elapsed time",183,19,13,27,88,12,24,44
+UC,2,level 1 and the other foods,183,19,13,27,88,12,24,44
+UC,3,"level 2 and: immunosuppressive treatment, procedure, hospital stay, diarrhoea, activity UC",171,18,13,27,83,11,23,38
+non-IBD,0,none (protocol),236,22,18,36,87,17,42,71
+non-IBD,1,"batch, depth, elapsed time",236,22,18,36,87,17,42,71
+non-IBD,2,level 1 and the other foods,233,22,18,36,84,17,42,71
+non-IBD,3,"level 2 and: procedure, diarrhoea",222,21,16,31,79,17,41,71
+All,0,none (protocol),770,76,60,120,356,50,121,173
+All,1,"batch, depth, elapsed time",770,76,60,120,356,50,121,173
+All,2,level 1 and the other foods,766,76,60,120,352,50,121,173
+All,3,"level 2 and: antibiotics, immunosuppressive treatment, procedure, hospital stay, diarrhoea, activity CD, activity UC",679,71,55,108,317,45,103,151

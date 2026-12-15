@@ -1,0 +1,67 @@
+features,genus,coordinate,mean_importance
+response to whole grain,Alistipes,after starting,0.021826710599670156
+response to whole grain,Anaerostipes,after starting,0.021840662762964206
+response to whole grain,Bacteroides,after starting,0.021454597562731333
+response to whole grain,Bifidobacterium,after starting,0.022764931643245726
+response to whole grain,Blautia,after starting,0.0279134788929552
+response to whole grain,Clostridium,after starting,0.021061325784153262
+response to whole grain,Collinsella,after starting,0.026329519671091484
+response to whole grain,Dialister,after starting,0.046376267599134234
+response to whole grain,Dorea,after starting,0.020848772471120866
+response to whole grain,Escherichia,after starting,0.03773671311789763
+response to whole grain,Eubacterium,after starting,0.02295759935128994
+response to whole grain,Faecalibacterium,after starting,0.021678887843097832
+response to whole grain,Flavonifractor,after starting,0.023485221532203848
+response to whole grain,Fusicatenibacter,after starting,0.023868543336285568
+response to whole grain,Lachnoclostridium,after starting,0.02383972024322258
+response to whole grain,Lachnospiraceae_unclassified,after starting,0.017768535115305795
+response to whole grain,Odoribacter,after starting,0.026676261683553245
+response to whole grain,Parabacteroides,after starting,0.017141535580437423
+response to whole grain,Roseburia,after starting,0.020334252644395368
+response to whole grain,Ruminococcaceae_unclassified,after starting,0.03383578822584055
+response to whole grain,Ruminococcus,after starting,0.02150361128306011
+response to whole grain,Ruthenibacterium,after starting,0.02071679729209706
+response to whole grain,Alistipes,after stopping,0.01686478351121621
+response to whole grain,Anaerostipes,after stopping,0.024119972763273302
+response to whole grain,Bacteroides,after stopping,0.017630932205103735
+response to whole grain,Bifidobacterium,after stopping,0.017310194534144417
+response to whole grain,Blautia,after stopping,0.026196442164564238
+response to whole grain,Clostridium,after stopping,0.012345179213628339
+response to whole grain,Collinsella,after stopping,0.02508955692657198
+response to whole grain,Dialister,after stopping,0.0326919522343743
+response to whole grain,Dorea,after stopping,0.028135103680327442
+response to whole grain,Escherichia,after stopping,0.018566203148944402
+response to whole grain,Eubacterium,after stopping,0.014736483984442376
+response to whole grain,Faecalibacterium,after stopping,0.02533806239799049
+response to whole grain,Flavonifractor,after stopping,0.016501773339501404
+response to whole grain,Fusicatenibacter,after stopping,0.017379636289463728
+response to whole grain,Lachnoclostridium,after stopping,0.014422811602794556
+response to whole grain,Lachnospiraceae_unclassified,after stopping,0.022020982618230343
+response to whole grain,Odoribacter,after stopping,0.015629170093986115
+response to whole grain,Parabacteroides,after stopping,0.022586955169023596
+response to whole grain,Roseburia,after stopping,0.01554058971812363
+response to whole grain,Ruminococcaceae_unclassified,after stopping,0.025756619586036315
+response to whole grain,Ruminococcus,after stopping,0.019903819514809663
+response to whole grain,Ruthenibacterium,after stopping,0.029273041067696032
+composition,Alistipes,mean abundance,0.06381502720854336
+composition,Anaerostipes,mean abundance,0.027253879682104458
+composition,Bacteroides,mean abundance,0.07134886726974396
+composition,Bifidobacterium,mean abundance,0.05709836271997792
+composition,Blautia,mean abundance,0.05688867581842004
+composition,Clostridium,mean abundance,0.03118091356894319
+composition,Collinsella,mean abundance,0.030700524024846153
+composition,Dialister,mean abundance,0.04466189895568425
+composition,Dorea,mean abundance,0.04464580440136498
+composition,Escherichia,mean abundance,0.03622106864016133
+composition,Eubacterium,mean abundance,0.03126176123276252
+composition,Faecalibacterium,mean abundance,0.038999047842245414
+composition,Flavonifractor,mean abundance,0.06663020500623532
+composition,Fusicatenibacter,mean abundance,0.054371830078366795
+composition,Lachnoclostridium,mean abundance,0.05877427585582637
+composition,Lachnospiraceae_unclassified,mean abundance,0.03434133238812876
+composition,Odoribacter,mean abundance,0.05220317558543074
+composition,Parabacteroides,mean abundance,0.05054371506017749
+composition,Roseburia,mean abundance,0.03193297095070167
+composition,Ruminococcaceae_unclassified,mean abundance,0.04208651662490438
+composition,Ruminococcus,mean abundance,0.04383251617473015
+composition,Ruthenibacterium,mean abundance,0.031207630910700713

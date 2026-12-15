@@ -1,0 +1,129 @@
+"set","scope","learner","model","fold","lambda"
+"CD","whole grain","ridge, protocol inputs","baseline",1,1
+"CD","whole grain","ridge, protocol inputs","update",1,1
+"CD","whole grain","ridge, protocol inputs","baseline",2,1
+"CD","whole grain","ridge, protocol inputs","update",2,1
+"CD","whole grain","ridge, protocol inputs","baseline",3,1
+"CD","whole grain","ridge, protocol inputs","update",3,1
+"CD","whole grain","ridge, protocol inputs","baseline",4,1
+"CD","whole grain","ridge, protocol inputs","update",4,1
+"CD","whole grain","ridge","baseline",1,1
+"CD","whole grain","ridge","update",1,1
+"CD","whole grain","ridge","baseline",2,1
+"CD","whole grain","ridge","update",2,1
+"CD","whole grain","ridge","baseline",3,1
+"CD","whole grain","ridge","update",3,1
+"CD","whole grain","ridge","baseline",4,1
+"CD","whole grain","ridge","update",4,1
+"UC","whole grain","ridge, protocol inputs","baseline",1,1
+"UC","whole grain","ridge, protocol inputs","update",1,1
+"UC","whole grain","ridge, protocol inputs","baseline",2,0.1
+"UC","whole grain","ridge, protocol inputs","update",2,0.1
+"UC","whole grain","ridge, protocol inputs","baseline",3,1
+"UC","whole grain","ridge, protocol inputs","update",3,1
+"UC","whole grain","ridge, protocol inputs","baseline",4,0.1
+"UC","whole grain","ridge, protocol inputs","update",4,1
+"UC","whole grain","ridge","baseline",1,1
+"UC","whole grain","ridge","update",1,1
+"UC","whole grain","ridge","baseline",2,1
+"UC","whole grain","ridge","update",2,1
+"UC","whole grain","ridge","baseline",3,1
+"UC","whole grain","ridge","update",3,1
+"UC","whole grain","ridge","baseline",4,1
+"UC","whole grain","ridge","update",4,1
+"nonIBD","whole grain","ridge, protocol inputs","baseline",1,1
+"nonIBD","whole grain","ridge, protocol inputs","update",1,1
+"nonIBD","whole grain","ridge, protocol inputs","baseline",2,0.1
+"nonIBD","whole grain","ridge, protocol inputs","update",2,0.1
+"nonIBD","whole grain","ridge, protocol inputs","baseline",3,1
+"nonIBD","whole grain","ridge, protocol inputs","update",3,1
+"nonIBD","whole grain","ridge, protocol inputs","baseline",4,1
+"nonIBD","whole grain","ridge, protocol inputs","update",4,1
+"nonIBD","whole grain","ridge","baseline",1,1
+"nonIBD","whole grain","ridge","update",1,1
+"nonIBD","whole grain","ridge","baseline",2,1
+"nonIBD","whole grain","ridge","update",2,1
+"nonIBD","whole grain","ridge","baseline",3,1
+"nonIBD","whole grain","ridge","update",3,1
+"nonIBD","whole grain","ridge","baseline",4,1
+"nonIBD","whole grain","ridge","update",4,1
+"All","whole grain","ridge, protocol inputs","baseline",1,0.1
+"All","whole grain","ridge, protocol inputs","update",1,0.1
+"All","whole grain","ridge, protocol inputs","baseline",2,0.1
+"All","whole grain","ridge, protocol inputs","update",2,0.1
+"All","whole grain","ridge, protocol inputs","baseline",3,0.1
+"All","whole grain","ridge, protocol inputs","update",3,1
+"All","whole grain","ridge, protocol inputs","baseline",4,0.1
+"All","whole grain","ridge, protocol inputs","update",4,0.1
+"All","whole grain","ridge","baseline",1,1
+"All","whole grain","ridge","update",1,1
+"All","whole grain","ridge","baseline",2,1
+"All","whole grain","ridge","update",2,1
+"All","whole grain","ridge","baseline",3,1
+"All","whole grain","ridge","update",3,1
+"All","whole grain","ridge","baseline",4,1
+"All","whole grain","ridge","update",4,1
+"CD","all foods","ridge, protocol inputs","baseline",1,1
+"CD","all foods","ridge, protocol inputs","update",1,1
+"CD","all foods","ridge, protocol inputs","baseline",2,1
+"CD","all foods","ridge, protocol inputs","update",2,1
+"CD","all foods","ridge, protocol inputs","baseline",3,1
+"CD","all foods","ridge, protocol inputs","update",3,1
+"CD","all foods","ridge, protocol inputs","baseline",4,1
+"CD","all foods","ridge, protocol inputs","update",4,1
+"CD","all foods","ridge","baseline",1,1
+"CD","all foods","ridge","update",1,1
+"CD","all foods","ridge","baseline",2,1
+"CD","all foods","ridge","update",2,1
+"CD","all foods","ridge","baseline",3,1
+"CD","all foods","ridge","update",3,1
+"CD","all foods","ridge","baseline",4,1
+"CD","all foods","ridge","update",4,1
+"UC","all foods","ridge, protocol inputs","baseline",1,1
+"UC","all foods","ridge, protocol inputs","update",1,1
+"UC","all foods","ridge, protocol inputs","baseline",2,0.1
+"UC","all foods","ridge, protocol inputs","update",2,1
+"UC","all foods","ridge, protocol inputs","baseline",3,1
+"UC","all foods","ridge, protocol inputs","update",3,1
+"UC","all foods","ridge, protocol inputs","baseline",4,1
+"UC","all foods","ridge, protocol inputs","update",4,1
+"UC","all foods","ridge","baseline",1,1
+"UC","all foods","ridge","update",1,1
+"UC","all foods","ridge","baseline",2,1
+"UC","all foods","ridge","update",2,1
+"UC","all foods","ridge","baseline",3,1
+"UC","all foods","ridge","update",3,1
+"UC","all foods","ridge","baseline",4,1
+"UC","all foods","ridge","update",4,1
+"nonIBD","all foods","ridge, protocol inputs","baseline",1,1
+"nonIBD","all foods","ridge, protocol inputs","update",1,1
+"nonIBD","all foods","ridge, protocol inputs","baseline",2,0.1
+"nonIBD","all foods","ridge, protocol inputs","update",2,1
+"nonIBD","all foods","ridge, protocol inputs","baseline",3,1
+"nonIBD","all foods","ridge, protocol inputs","update",3,1
+"nonIBD","all foods","ridge, protocol inputs","baseline",4,1
+"nonIBD","all foods","ridge, protocol inputs","update",4,1
+"nonIBD","all foods","ridge","baseline",1,1
+"nonIBD","all foods","ridge","update",1,1
+"nonIBD","all foods","ridge","baseline",2,1
+"nonIBD","all foods","ridge","update",2,1
+"nonIBD","all foods","ridge","baseline",3,1
+"nonIBD","all foods","ridge","update",3,1
+"nonIBD","all foods","ridge","baseline",4,1
+"nonIBD","all foods","ridge","update",4,1
+"All","all foods","ridge, protocol inputs","baseline",1,0.1
+"All","all foods","ridge, protocol inputs","update",1,1
+"All","all foods","ridge, protocol inputs","baseline",2,0.1
+"All","all foods","ridge, protocol inputs","update",2,1
+"All","all foods","ridge, protocol inputs","baseline",3,0.1
+"All","all foods","ridge, protocol inputs","update",3,1
+"All","all foods","ridge, protocol inputs","baseline",4,0.1
+"All","all foods","ridge, protocol inputs","update",4,1
+"All","all foods","ridge","baseline",1,1
+"All","all foods","ridge","update",1,1
+"All","all foods","ridge","baseline",2,1
+"All","all foods","ridge","update",2,1
+"All","all foods","ridge","baseline",3,1
+"All","all foods","ridge","update",3,1
+"All","all foods","ridge","baseline",4,1
+"All","all foods","ridge","update",4,1

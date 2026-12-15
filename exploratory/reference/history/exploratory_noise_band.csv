@@ -1,0 +1,5 @@
+set,participants,participants_toward,participants_away,band_critical,shifts_beyond_band,pointwise_intervals_excluding_zero,largest_abs_shift_over_se
+all_participants,76,60,50,3.26236806921435,0,3,2.4792936993986845
+cd,35,29,21,3.296438639295315,0,5,2.6645391139108
+uc,19,13,12,3.279597806387363,0,5,2.4186644299187128
+nonibd,22,18,17,3.269482103559646,0,5,2.67463675770339

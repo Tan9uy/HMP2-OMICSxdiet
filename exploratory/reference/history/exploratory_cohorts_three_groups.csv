@@ -1,0 +1,4 @@
+group,source_participants,assays,participant_days,valid_profile_days,days_with_whole_grain_answer,participants_with_answer,eligible_intervals,eligible_participants,panel_positive_intervals,primary_intervals,primary_participants,all_21_items_intervals,all_21_items_participants,starting_participants,starting_switched,starting_stable,stopping_participants,stopping_switched,stopping_stable,both_directions,antibiotic_free_intervals,antibiotic_free_participants,three_day_window_intervals,three_day_window_participants
+CD,65,750,736,722,710,64,497,52,492,351,35,412,52,29,57,181,21,55,58,15,228,29,328,35
+UC,38,459,444,423,415,37,288,31,287,183,19,256,31,13,27,88,12,24,44,6,164,18,205,21
+nonIBD,27,429,413,395,391,27,274,27,274,236,22,224,26,18,36,87,17,42,71,13,196,20,178,17

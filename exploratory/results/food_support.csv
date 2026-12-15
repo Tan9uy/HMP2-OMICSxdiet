@@ -1,0 +1,85 @@
+"set","item","switches","starts","stops","participants_switching","included"
+"CD","sugared drinks",104,49,55,38,TRUE
+"CD","diet drinks",33,17,16,13,TRUE
+"CD","fruit juice",107,56,51,35,TRUE
+"CD","water",28,11,17,13,TRUE
+"CD","alcohol",63,34,29,19,TRUE
+"CD","yogurt",71,38,33,30,TRUE
+"CD","dairy",99,51,48,35,TRUE
+"CD","probiotic",27,12,15,16,TRUE
+"CD","fruits",128,67,61,43,TRUE
+"CD","vegetables",121,63,58,39,TRUE
+"CD","beans",73,34,39,31,TRUE
+"CD","whole grain",121,57,64,35,TRUE
+"CD","starch",118,57,61,38,TRUE
+"CD","eggs",145,71,74,43,TRUE
+"CD","processed meat",116,58,58,39,TRUE
+"CD","red meat",124,64,60,39,TRUE
+"CD","white meat",148,80,68,45,TRUE
+"CD","shellfish",56,31,25,23,TRUE
+"CD","fish",64,36,28,25,TRUE
+"CD","sweets",111,57,54,37,TRUE
+"CD","tea or coffee",59,27,32,24,TRUE
+"UC","sugared drinks",37,21,16,13,TRUE
+"UC","diet drinks",25,13,12,9,TRUE
+"UC","fruit juice",50,21,29,15,TRUE
+"UC","water",23,12,11,6,TRUE
+"UC","alcohol",40,19,21,11,TRUE
+"UC","yogurt",45,23,22,18,TRUE
+"UC","dairy",77,45,32,22,TRUE
+"UC","probiotic",24,11,13,11,TRUE
+"UC","fruits",64,30,34,20,TRUE
+"UC","vegetables",49,29,20,19,TRUE
+"UC","beans",45,23,22,17,TRUE
+"UC","whole grain",58,29,29,22,TRUE
+"UC","starch",83,43,40,25,TRUE
+"UC","eggs",62,32,30,21,TRUE
+"UC","processed meat",51,25,26,17,TRUE
+"UC","red meat",55,29,26,19,TRUE
+"UC","white meat",62,31,31,22,TRUE
+"UC","shellfish",24,13,11,7,TRUE
+"UC","fish",36,19,17,12,TRUE
+"UC","sweets",82,37,45,25,TRUE
+"UC","tea or coffee",20,10,10,12,TRUE
+"nonIBD","sugared drinks",46,27,19,13,TRUE
+"nonIBD","diet drinks",33,16,17,10,TRUE
+"nonIBD","fruit juice",54,24,30,21,TRUE
+"nonIBD","water",6,3,3,4,FALSE
+"nonIBD","alcohol",20,11,9,9,TRUE
+"nonIBD","yogurt",49,25,24,15,TRUE
+"nonIBD","dairy",59,32,27,17,TRUE
+"nonIBD","probiotic",6,3,3,5,FALSE
+"nonIBD","fruits",55,24,31,17,TRUE
+"nonIBD","vegetables",63,33,30,18,TRUE
+"nonIBD","beans",48,26,22,18,TRUE
+"nonIBD","whole grain",70,35,35,22,TRUE
+"nonIBD","starch",59,30,29,21,TRUE
+"nonIBD","eggs",79,38,41,20,TRUE
+"nonIBD","processed meat",70,29,41,18,TRUE
+"nonIBD","red meat",78,37,41,20,TRUE
+"nonIBD","white meat",92,45,47,25,TRUE
+"nonIBD","shellfish",13,7,6,9,TRUE
+"nonIBD","fish",28,15,13,13,TRUE
+"nonIBD","sweets",52,25,27,20,TRUE
+"nonIBD","tea or coffee",19,10,9,8,TRUE
+"All","sugared drinks",187,97,90,64,TRUE
+"All","diet drinks",91,46,45,32,TRUE
+"All","fruit juice",211,101,110,71,TRUE
+"All","water",57,26,31,23,TRUE
+"All","alcohol",123,64,59,39,TRUE
+"All","yogurt",165,86,79,63,TRUE
+"All","dairy",235,128,107,74,TRUE
+"All","probiotic",57,26,31,32,TRUE
+"All","fruits",247,121,126,80,TRUE
+"All","vegetables",233,125,108,76,TRUE
+"All","beans",166,83,83,66,TRUE
+"All","whole grain",249,121,128,79,TRUE
+"All","starch",260,130,130,84,TRUE
+"All","eggs",286,141,145,84,TRUE
+"All","processed meat",237,112,125,74,TRUE
+"All","red meat",257,130,127,78,TRUE
+"All","white meat",302,156,146,92,TRUE
+"All","shellfish",93,51,42,39,TRUE
+"All","fish",128,70,58,50,TRUE
+"All","sweets",245,119,126,82,TRUE
+"All","tea or coffee",98,47,51,44,TRUE

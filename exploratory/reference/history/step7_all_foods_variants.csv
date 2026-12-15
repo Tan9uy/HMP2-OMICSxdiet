@@ -1,0 +1,9 @@
+set,variant,pairs,participants,failed_draws,items_split,food_genus_pairs,correlation_start_with_minus_stop,share_opposite_signs,sum_interval_excluding_zero,correlation_with_main,correlation_with_same_pairs,largest_change,largest_change_pair,covariates
+CD,"start and stop apart, yesterday at A added",408,52,417,21.0,462,-0.0398826658443028,0.47186147186147187,20.0,0.6171436306169098,,,,
+CD,clinical covariates of level 3 added,356,51,0,,462,,,,,0.9782670951335983,0.6423509076482931,probiotic / Escherichia,"antibiotics_change, immunosuppressive_treatment_change, procedure_change, hospital_stay_change, diarrhoea_change"
+UC,"start and stop apart, yesterday at A added",255,31,765,21.0,462,-0.02039505928051625,0.4935064935064935,16.0,0.7297398281225026,,,,
+UC,clinical covariates of level 3 added,243,30,15,,462,,,,,0.9736142984297451,1.1666081284903829,water / Escherichia,"antibiotics_change, immunosuppressive_treatment_change, procedure_change, hospital_stay_change, diarrhoea_change"
+nonIBD,"start and stop apart, yesterday at A added",224,26,1883,16.0,352,-0.04769707344280137,0.5113636363636364,10.0,0.5387961831287419,,,,
+nonIBD,clinical covariates of level 3 added,217,26,1,,418,,,,,0.9673941959578722,0.8317148262883652,sugared drinks / Alistipes,"antibiotics_change, procedure_change, diarrhoea_change"
+All,"start and stop apart, yesterday at A added",887,109,6,21.0,462,0.012492067940212714,0.49134199134199136,19.0,0.6698019718752927,,,,
+All,clinical covariates of level 3 added,816,107,0,,462,,,,,0.9871348957135265,0.39235303862132465,probiotic / Escherichia,"antibiotics_change, immunosuppressive_treatment_change, procedure_change, hospital_stay_change, diarrhoea_change"

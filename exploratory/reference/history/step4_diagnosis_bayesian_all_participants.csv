@@ -1,0 +1,11 @@
+model,quantity,median,low_95,high_95
+hierarchical,spread of the groups,0.09656679420407605,0.009471212108812849,0.15215959752439928
+hierarchical,spread of the centres,0.13563738002664863,0.05846010216962125,0.1958169521347226
+hierarchical,kit noise relative to the spread between participants,1.0,1.0,1.0
+hierarchical,weight of the covariance prior,40.0,40.0,40.0
+hierarchical,"log Bayes factor, groups differ",-1.080308070792853,,
+hierarchical,"log Bayes factor, centres differ",1.0331336924018615,,
+"hierarchical, prior scale 0.5",spread of the groups,0.09622983216473877,,
+"hierarchical, prior scale 0.5","log Bayes factor, groups differ",-0.506699295562612,,
+spatial,amplitude of the latent functions,1.0,0.25,2.0
+spatial,"range, in median distances between participants",2.8284271247461903,0.7071067811865476,8.0

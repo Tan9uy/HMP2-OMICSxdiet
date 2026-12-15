@@ -1,0 +1,943 @@
+"set","version","acid","item","participants","visits","log2_ratio"
+"CD","unadjusted","butyrate","sugared drinks",50,242,-0.037861329212652
+"CD","unadjusted","butyrate","diet drinks",50,242,0.470610612219811
+"CD","unadjusted","butyrate","fruit juice",50,242,-0.489803658207933
+"CD","unadjusted","butyrate","water",50,242,0.561352102818433
+"CD","unadjusted","butyrate","alcohol",50,242,0.300226298352975
+"CD","unadjusted","butyrate","yogurt",50,242,0.461685171736375
+"CD","unadjusted","butyrate","dairy",50,242,-0.120400218770287
+"CD","unadjusted","butyrate","probiotic",50,242,-0.0657846907630572
+"CD","unadjusted","butyrate","fruits",50,242,-0.294737534424111
+"CD","unadjusted","butyrate","vegetables",50,242,-0.126603035344974
+"CD","unadjusted","butyrate","beans",50,242,0.142699526001907
+"CD","unadjusted","butyrate","whole grain",50,242,-0.0861785084412657
+"CD","unadjusted","butyrate","starch",50,242,0.296422507850858
+"CD","unadjusted","butyrate","eggs",50,242,-0.290584342893779
+"CD","unadjusted","butyrate","processed meat",50,242,-0.439551865771164
+"CD","unadjusted","butyrate","red meat",50,242,0.393258332932258
+"CD","unadjusted","butyrate","white meat",50,242,-0.164426383024816
+"CD","unadjusted","butyrate","shellfish",50,242,-0.0489721929559189
+"CD","unadjusted","butyrate","fish",50,242,-0.356327949563987
+"CD","unadjusted","butyrate","sweets",50,242,0.106257824824926
+"CD","unadjusted","butyrate","tea or coffee",50,242,0.288414402752263
+"CD","unadjusted","propionate","sugared drinks",50,242,-0.077952594988555
+"CD","unadjusted","propionate","diet drinks",50,242,-0.0916633012878913
+"CD","unadjusted","propionate","fruit juice",50,242,-0.0219468751892616
+"CD","unadjusted","propionate","water",50,242,0.228716433932043
+"CD","unadjusted","propionate","alcohol",50,242,-0.0919885703257904
+"CD","unadjusted","propionate","yogurt",50,242,0.348534791821652
+"CD","unadjusted","propionate","dairy",50,242,0.0687979926171556
+"CD","unadjusted","propionate","probiotic",50,242,-0.212541296386083
+"CD","unadjusted","propionate","fruits",50,242,-0.00632563959249156
+"CD","unadjusted","propionate","vegetables",50,242,-0.170013733033231
+"CD","unadjusted","propionate","beans",50,242,0.307887645378381
+"CD","unadjusted","propionate","whole grain",50,242,-0.176996564121417
+"CD","unadjusted","propionate","starch",50,242,0.0892752235776215
+"CD","unadjusted","propionate","eggs",50,242,-0.12051887730475
+"CD","unadjusted","propionate","processed meat",50,242,-0.148466101792104
+"CD","unadjusted","propionate","red meat",50,242,0.108060452419853
+"CD","unadjusted","propionate","white meat",50,242,-0.303009158365039
+"CD","unadjusted","propionate","shellfish",50,242,-0.252122777129039
+"CD","unadjusted","propionate","fish",50,242,-0.311198690904446
+"CD","unadjusted","propionate","sweets",50,242,-0.123361054729087
+"CD","unadjusted","propionate","tea or coffee",50,242,-0.253852074536097
+"CD","unadjusted","valerate/isovalerate","sugared drinks",50,242,0.29920920577476
+"CD","unadjusted","valerate/isovalerate","diet drinks",50,242,0.440965641697244
+"CD","unadjusted","valerate/isovalerate","fruit juice",50,242,-0.510359518812632
+"CD","unadjusted","valerate/isovalerate","water",50,242,0.430999126754187
+"CD","unadjusted","valerate/isovalerate","alcohol",50,242,0.0940375597148407
+"CD","unadjusted","valerate/isovalerate","yogurt",50,242,0.530864936718052
+"CD","unadjusted","valerate/isovalerate","dairy",50,242,0.0607947048475636
+"CD","unadjusted","valerate/isovalerate","probiotic",50,242,-0.110553968078888
+"CD","unadjusted","valerate/isovalerate","fruits",50,242,-0.403213041243345
+"CD","unadjusted","valerate/isovalerate","vegetables",50,242,-0.147744201663011
+"CD","unadjusted","valerate/isovalerate","beans",50,242,-0.101231249226676
+"CD","unadjusted","valerate/isovalerate","whole grain",50,242,-0.353370437591486
+"CD","unadjusted","valerate/isovalerate","starch",50,242,0.156230071285689
+"CD","unadjusted","valerate/isovalerate","eggs",50,242,-0.0886172012741183
+"CD","unadjusted","valerate/isovalerate","processed meat",50,242,-0.14689092075503
+"CD","unadjusted","valerate/isovalerate","red meat",50,242,0.06527822752391
+"CD","unadjusted","valerate/isovalerate","white meat",50,242,-0.0600400636082687
+"CD","unadjusted","valerate/isovalerate","shellfish",50,242,-0.392736006573881
+"CD","unadjusted","valerate/isovalerate","fish",50,242,-0.0282789194912761
+"CD","unadjusted","valerate/isovalerate","sweets",50,242,0.0577222596479703
+"CD","unadjusted","valerate/isovalerate","tea or coffee",50,242,0.134430311057117
+"CD","unadjusted","caproate","sugared drinks",50,242,-0.142235640335856
+"CD","unadjusted","caproate","diet drinks",50,242,-0.148873194176324
+"CD","unadjusted","caproate","fruit juice",50,242,-0.274093526480209
+"CD","unadjusted","caproate","water",50,242,0.848209635708132
+"CD","unadjusted","caproate","alcohol",50,242,-0.142626879960211
+"CD","unadjusted","caproate","yogurt",50,242,0.243694822970873
+"CD","unadjusted","caproate","dairy",50,242,0.0260989073161044
+"CD","unadjusted","caproate","probiotic",50,242,-0.538724069526777
+"CD","unadjusted","caproate","fruits",50,242,0.209968626900115
+"CD","unadjusted","caproate","vegetables",50,242,-0.035656192074859
+"CD","unadjusted","caproate","beans",50,242,-0.151801484717337
+"CD","unadjusted","caproate","whole grain",50,242,-0.489600989606972
+"CD","unadjusted","caproate","starch",50,242,0.0886689831451008
+"CD","unadjusted","caproate","eggs",50,242,0.108222189547894
+"CD","unadjusted","caproate","processed meat",50,242,0.192403555561322
+"CD","unadjusted","caproate","red meat",50,242,-0.558643822491109
+"CD","unadjusted","caproate","white meat",50,242,-0.294249126665862
+"CD","unadjusted","caproate","shellfish",50,242,-1.1961340914281
+"CD","unadjusted","caproate","fish",50,242,0.59496783939159
+"CD","unadjusted","caproate","sweets",50,242,0.261389119868895
+"CD","unadjusted","caproate","tea or coffee",50,242,-0.70055483044189
+"CD","unadjusted","lactate","sugared drinks",50,242,0.0839343509208293
+"CD","unadjusted","lactate","diet drinks",50,242,-0.133731977581022
+"CD","unadjusted","lactate","fruit juice",50,242,0.266561740833637
+"CD","unadjusted","lactate","water",50,242,-0.716743985560055
+"CD","unadjusted","lactate","alcohol",50,242,-0.492596922407436
+"CD","unadjusted","lactate","yogurt",50,242,-0.0881788080127624
+"CD","unadjusted","lactate","dairy",50,242,-0.135687569448268
+"CD","unadjusted","lactate","probiotic",50,242,0.229904791443751
+"CD","unadjusted","lactate","fruits",50,242,0.183756619592809
+"CD","unadjusted","lactate","vegetables",50,242,0.104174381177611
+"CD","unadjusted","lactate","beans",50,242,0.178531697067649
+"CD","unadjusted","lactate","whole grain",50,242,0.482128072003322
+"CD","unadjusted","lactate","starch",50,242,0.170423126032857
+"CD","unadjusted","lactate","eggs",50,242,-0.125832452525275
+"CD","unadjusted","lactate","processed meat",50,242,-0.0184412899462625
+"CD","unadjusted","lactate","red meat",50,242,0.17535241930958
+"CD","unadjusted","lactate","white meat",50,242,0.470730250988571
+"CD","unadjusted","lactate","shellfish",50,242,0.16740068743475
+"CD","unadjusted","lactate","fish",50,242,0.215350416679372
+"CD","unadjusted","lactate","sweets",50,242,-0.226927018335181
+"CD","unadjusted","lactate","tea or coffee",50,242,0.0962210075265137
+"CD","unadjusted","succinate","sugared drinks",50,242,0.0842211728970593
+"CD","unadjusted","succinate","diet drinks",50,242,-0.240144902993388
+"CD","unadjusted","succinate","fruit juice",50,242,0.450721417050797
+"CD","unadjusted","succinate","water",50,242,0.0216381487076841
+"CD","unadjusted","succinate","alcohol",50,242,-0.29414290202716
+"CD","unadjusted","succinate","yogurt",50,242,-0.358587096428813
+"CD","unadjusted","succinate","dairy",50,242,-0.264195298073407
+"CD","unadjusted","succinate","probiotic",50,242,-0.0496223579006815
+"CD","unadjusted","succinate","fruits",50,242,0.272587700773092
+"CD","unadjusted","succinate","vegetables",50,242,0.0907731996067376
+"CD","unadjusted","succinate","beans",50,242,0.446811740507466
+"CD","unadjusted","succinate","whole grain",50,242,0.240032517623719
+"CD","unadjusted","succinate","starch",50,242,0.144255274689826
+"CD","unadjusted","succinate","eggs",50,242,-0.0345185022494378
+"CD","unadjusted","succinate","processed meat",50,242,-0.428117994191006
+"CD","unadjusted","succinate","red meat",50,242,-0.0800338806478088
+"CD","unadjusted","succinate","white meat",50,242,-0.0838267226395618
+"CD","unadjusted","succinate","shellfish",50,242,0.0652662763499034
+"CD","unadjusted","succinate","fish",50,242,-0.386859478499734
+"CD","unadjusted","succinate","sweets",50,242,-0.713873366420575
+"CD","unadjusted","succinate","tea or coffee",50,242,-0.484097123960548
+"CD","adjusted","butyrate","sugared drinks",49,210,-0.00309891162870005
+"CD","adjusted","butyrate","diet drinks",49,210,0.122365325352977
+"CD","adjusted","butyrate","fruit juice",49,210,-0.183287491431216
+"CD","adjusted","butyrate","water",49,210,0.387296117408579
+"CD","adjusted","butyrate","alcohol",49,210,0.174942634332288
+"CD","adjusted","butyrate","yogurt",49,210,0.705331595194199
+"CD","adjusted","butyrate","dairy",49,210,-0.118671049137571
+"CD","adjusted","butyrate","probiotic",49,210,-0.503381586322811
+"CD","adjusted","butyrate","fruits",49,210,-0.497045926874101
+"CD","adjusted","butyrate","vegetables",49,210,0.0263254705045448
+"CD","adjusted","butyrate","beans",49,210,0.285896494123691
+"CD","adjusted","butyrate","whole grain",49,210,0.0511905595987836
+"CD","adjusted","butyrate","starch",49,210,0.134060003449795
+"CD","adjusted","butyrate","eggs",49,210,-0.372274614569216
+"CD","adjusted","butyrate","processed meat",49,210,-0.594461729202404
+"CD","adjusted","butyrate","red meat",49,210,0.245599951274358
+"CD","adjusted","butyrate","white meat",49,210,-0.262359824568571
+"CD","adjusted","butyrate","fish",49,210,-0.174103137961087
+"CD","adjusted","butyrate","sweets",49,210,0.0566583959294026
+"CD","adjusted","butyrate","tea or coffee",49,210,0.65267425916475
+"CD","adjusted","propionate","sugared drinks",49,210,-0.167105940378695
+"CD","adjusted","propionate","diet drinks",49,210,-0.0999646317407701
+"CD","adjusted","propionate","fruit juice",49,210,0.0430207565676368
+"CD","adjusted","propionate","water",49,210,0.0541918678782546
+"CD","adjusted","propionate","alcohol",49,210,-0.293374093128636
+"CD","adjusted","propionate","yogurt",49,210,0.423582987219483
+"CD","adjusted","propionate","dairy",49,210,0.224883284526353
+"CD","adjusted","propionate","probiotic",49,210,-0.479315088011467
+"CD","adjusted","propionate","fruits",49,210,-0.0686151856978161
+"CD","adjusted","propionate","vegetables",49,210,-0.15470754243912
+"CD","adjusted","propionate","beans",49,210,0.467082062357447
+"CD","adjusted","propionate","whole grain",49,210,-0.0956437185945578
+"CD","adjusted","propionate","starch",49,210,0.0829844806170786
+"CD","adjusted","propionate","eggs",49,210,-0.177818593231821
+"CD","adjusted","propionate","processed meat",49,210,-0.173175875723175
+"CD","adjusted","propionate","red meat",49,210,0.0256212027888559
+"CD","adjusted","propionate","white meat",49,210,-0.318054144563511
+"CD","adjusted","propionate","fish",49,210,-0.213948048698422
+"CD","adjusted","propionate","sweets",49,210,-0.103039864328595
+"CD","adjusted","propionate","tea or coffee",49,210,-0.170878388669211
+"CD","adjusted","valerate/isovalerate","sugared drinks",49,210,0.091835824036153
+"CD","adjusted","valerate/isovalerate","diet drinks",49,210,0.264170621432975
+"CD","adjusted","valerate/isovalerate","fruit juice",49,210,-0.166212164910557
+"CD","adjusted","valerate/isovalerate","water",49,210,0.21669747624477
+"CD","adjusted","valerate/isovalerate","alcohol",49,210,-0.124750238638715
+"CD","adjusted","valerate/isovalerate","yogurt",49,210,0.651844055602774
+"CD","adjusted","valerate/isovalerate","dairy",49,210,0.06403662619708
+"CD","adjusted","valerate/isovalerate","probiotic",49,210,-0.374927948873633
+"CD","adjusted","valerate/isovalerate","fruits",49,210,-0.460874030260014
+"CD","adjusted","valerate/isovalerate","vegetables",49,210,0.00166622107571016
+"CD","adjusted","valerate/isovalerate","beans",49,210,-0.0696168793600737
+"CD","adjusted","valerate/isovalerate","whole grain",49,210,-0.157020331015324
+"CD","adjusted","valerate/isovalerate","starch",49,210,0.0770644222577938
+"CD","adjusted","valerate/isovalerate","eggs",49,210,-0.126598875529072
+"CD","adjusted","valerate/isovalerate","processed meat",49,210,-0.303184272800335
+"CD","adjusted","valerate/isovalerate","red meat",49,210,2.55366712048899e-05
+"CD","adjusted","valerate/isovalerate","white meat",49,210,-0.0299428980081948
+"CD","adjusted","valerate/isovalerate","fish",49,210,0.108617609277928
+"CD","adjusted","valerate/isovalerate","sweets",49,210,-0.187452410604402
+"CD","adjusted","valerate/isovalerate","tea or coffee",49,210,0.192339240757262
+"CD","adjusted","caproate","sugared drinks",49,210,-0.331239569752392
+"CD","adjusted","caproate","diet drinks",49,210,-0.0418703636013155
+"CD","adjusted","caproate","fruit juice",49,210,0.0320065925028571
+"CD","adjusted","caproate","water",49,210,0.395952144212189
+"CD","adjusted","caproate","alcohol",49,210,-0.267577757393122
+"CD","adjusted","caproate","yogurt",49,210,0.374044307744489
+"CD","adjusted","caproate","dairy",49,210,0.13940051442776
+"CD","adjusted","caproate","probiotic",49,210,-0.452560222425194
+"CD","adjusted","caproate","fruits",49,210,-0.0260987205129399
+"CD","adjusted","caproate","vegetables",49,210,0.0556743566730679
+"CD","adjusted","caproate","beans",49,210,-0.104773239498263
+"CD","adjusted","caproate","whole grain",49,210,-0.514579021884804
+"CD","adjusted","caproate","starch",49,210,-0.0712251122843769
+"CD","adjusted","caproate","eggs",49,210,0.287021438479301
+"CD","adjusted","caproate","processed meat",49,210,0.147410025352179
+"CD","adjusted","caproate","red meat",49,210,-0.585250484757427
+"CD","adjusted","caproate","white meat",49,210,-0.230929807280799
+"CD","adjusted","caproate","fish",49,210,0.580203023350799
+"CD","adjusted","caproate","sweets",49,210,0.166052988964168
+"CD","adjusted","caproate","tea or coffee",49,210,-0.735774738059083
+"CD","adjusted","lactate","sugared drinks",49,210,0.128647086926911
+"CD","adjusted","lactate","diet drinks",49,210,0.103111632632875
+"CD","adjusted","lactate","fruit juice",49,210,-0.0491904137517456
+"CD","adjusted","lactate","water",49,210,-0.549821483578821
+"CD","adjusted","lactate","alcohol",49,210,-0.0968012506816095
+"CD","adjusted","lactate","yogurt",49,210,-0.140486088181979
+"CD","adjusted","lactate","dairy",49,210,-0.00608566886289327
+"CD","adjusted","lactate","probiotic",49,210,0.361386672301019
+"CD","adjusted","lactate","fruits",49,210,0.301009398829124
+"CD","adjusted","lactate","vegetables",49,210,-0.0319972639224023
+"CD","adjusted","lactate","beans",49,210,0.0252489329340512
+"CD","adjusted","lactate","whole grain",49,210,0.697088198615306
+"CD","adjusted","lactate","starch",49,210,0.26306716484892
+"CD","adjusted","lactate","eggs",49,210,-0.132165724443091
+"CD","adjusted","lactate","processed meat",49,210,-0.0682695841242535
+"CD","adjusted","lactate","red meat",49,210,0.398134395494528
+"CD","adjusted","lactate","white meat",49,210,0.510330671701568
+"CD","adjusted","lactate","fish",49,210,-0.0317554649447872
+"CD","adjusted","lactate","sweets",49,210,-0.205388620866018
+"CD","adjusted","lactate","tea or coffee",49,210,0.42275839053964
+"CD","adjusted","succinate","sugared drinks",49,210,0.338140746676781
+"CD","adjusted","succinate","diet drinks",49,210,-0.165008733510622
+"CD","adjusted","succinate","fruit juice",49,210,0.303300503096564
+"CD","adjusted","succinate","water",49,210,0.469118777863406
+"CD","adjusted","succinate","alcohol",49,210,0.0165256454699497
+"CD","adjusted","succinate","yogurt",49,210,-0.405082999626488
+"CD","adjusted","succinate","dairy",49,210,-0.255365926167107
+"CD","adjusted","succinate","probiotic",49,210,0.146241089937634
+"CD","adjusted","succinate","fruits",49,210,0.0777012732653025
+"CD","adjusted","succinate","vegetables",49,210,0.00662772641370676
+"CD","adjusted","succinate","beans",49,210,0.234921479461416
+"CD","adjusted","succinate","whole grain",49,210,0.187082538628275
+"CD","adjusted","succinate","starch",49,210,-0.0476122806160847
+"CD","adjusted","succinate","eggs",49,210,-0.205541757862172
+"CD","adjusted","succinate","processed meat",49,210,-0.49228869645611
+"CD","adjusted","succinate","red meat",49,210,-0.142455989980648
+"CD","adjusted","succinate","white meat",49,210,-0.326455318124885
+"CD","adjusted","succinate","fish",49,210,-0.733817689106874
+"CD","adjusted","succinate","sweets",49,210,-0.458364285991372
+"CD","adjusted","succinate","tea or coffee",49,210,-0.169703502326164
+"UC","unadjusted","butyrate","sugared drinks",30,138,-0.22211530747592
+"UC","unadjusted","butyrate","diet drinks",30,138,-0.146940681796615
+"UC","unadjusted","butyrate","fruit juice",30,138,0.353770428609778
+"UC","unadjusted","butyrate","water",30,138,0.049659643560642
+"UC","unadjusted","butyrate","alcohol",30,138,-0.927631204421655
+"UC","unadjusted","butyrate","yogurt",30,138,0.134532830466773
+"UC","unadjusted","butyrate","dairy",30,138,0.304048741057602
+"UC","unadjusted","butyrate","probiotic",30,138,-0.518628531954481
+"UC","unadjusted","butyrate","fruits",30,138,0.116412570864843
+"UC","unadjusted","butyrate","vegetables",30,138,-0.0133885011609952
+"UC","unadjusted","butyrate","beans",30,138,0.274608426434686
+"UC","unadjusted","butyrate","whole grain",30,138,-0.184429456491634
+"UC","unadjusted","butyrate","starch",30,138,-0.0331320632527472
+"UC","unadjusted","butyrate","eggs",30,138,-0.118990775214741
+"UC","unadjusted","butyrate","processed meat",30,138,-0.0170999299553219
+"UC","unadjusted","butyrate","red meat",30,138,0.502649104951911
+"UC","unadjusted","butyrate","white meat",30,138,0.0546739792337195
+"UC","unadjusted","butyrate","fish",30,138,0.271887673004052
+"UC","unadjusted","butyrate","sweets",30,138,-0.105310886430028
+"UC","unadjusted","butyrate","tea or coffee",30,138,-0.0286595798759337
+"UC","unadjusted","propionate","sugared drinks",30,138,0.147667823865887
+"UC","unadjusted","propionate","diet drinks",30,138,-0.203193990948424
+"UC","unadjusted","propionate","fruit juice",30,138,0.109602913818933
+"UC","unadjusted","propionate","water",30,138,0.0142818585540184
+"UC","unadjusted","propionate","alcohol",30,138,-0.701949930859674
+"UC","unadjusted","propionate","yogurt",30,138,0.0617818488761621
+"UC","unadjusted","propionate","dairy",30,138,0.171086570064579
+"UC","unadjusted","propionate","probiotic",30,138,-0.712927166203896
+"UC","unadjusted","propionate","fruits",30,138,0.0699960577274315
+"UC","unadjusted","propionate","vegetables",30,138,0.126302488346401
+"UC","unadjusted","propionate","beans",30,138,0.108480448557112
+"UC","unadjusted","propionate","whole grain",30,138,-0.0768038156819717
+"UC","unadjusted","propionate","starch",30,138,-0.113690488128758
+"UC","unadjusted","propionate","eggs",30,138,0.190192716295854
+"UC","unadjusted","propionate","processed meat",30,138,-0.0855257817763876
+"UC","unadjusted","propionate","red meat",30,138,0.27678557827403
+"UC","unadjusted","propionate","white meat",30,138,0.0249734208205091
+"UC","unadjusted","propionate","fish",30,138,0.0891847599581604
+"UC","unadjusted","propionate","sweets",30,138,0.0306570430059634
+"UC","unadjusted","propionate","tea or coffee",30,138,-0.302588115548258
+"UC","unadjusted","valerate/isovalerate","sugared drinks",30,138,-0.0885819632483444
+"UC","unadjusted","valerate/isovalerate","diet drinks",30,138,-0.0500001013807298
+"UC","unadjusted","valerate/isovalerate","fruit juice",30,138,0.0188149885997281
+"UC","unadjusted","valerate/isovalerate","water",30,138,0.375409683053614
+"UC","unadjusted","valerate/isovalerate","alcohol",30,138,-0.472386042129513
+"UC","unadjusted","valerate/isovalerate","yogurt",30,138,-0.0835275176263905
+"UC","unadjusted","valerate/isovalerate","dairy",30,138,0.43007496673747
+"UC","unadjusted","valerate/isovalerate","probiotic",30,138,-1.03551955381357
+"UC","unadjusted","valerate/isovalerate","fruits",30,138,0.466926288603313
+"UC","unadjusted","valerate/isovalerate","vegetables",30,138,-0.182044734380664
+"UC","unadjusted","valerate/isovalerate","beans",30,138,0.242332908667566
+"UC","unadjusted","valerate/isovalerate","whole grain",30,138,-0.244289195347163
+"UC","unadjusted","valerate/isovalerate","starch",30,138,-0.301862476966835
+"UC","unadjusted","valerate/isovalerate","eggs",30,138,0.218406250817874
+"UC","unadjusted","valerate/isovalerate","processed meat",30,138,-0.0173666467219432
+"UC","unadjusted","valerate/isovalerate","red meat",30,138,0.0645389768634794
+"UC","unadjusted","valerate/isovalerate","white meat",30,138,0.169068411025281
+"UC","unadjusted","valerate/isovalerate","fish",30,138,0.23717719411735
+"UC","unadjusted","valerate/isovalerate","sweets",30,138,0.166110138612552
+"UC","unadjusted","valerate/isovalerate","tea or coffee",30,138,-0.102450728912017
+"UC","unadjusted","caproate","sugared drinks",30,138,0.489910487708782
+"UC","unadjusted","caproate","diet drinks",30,138,0.176353515752932
+"UC","unadjusted","caproate","fruit juice",30,138,0.760442914928506
+"UC","unadjusted","caproate","water",30,138,-0.255271377441256
+"UC","unadjusted","caproate","alcohol",30,138,-0.842702556173259
+"UC","unadjusted","caproate","yogurt",30,138,0.362844445197491
+"UC","unadjusted","caproate","dairy",30,138,0.280297571216341
+"UC","unadjusted","caproate","probiotic",30,138,0.0753147047448387
+"UC","unadjusted","caproate","fruits",30,138,0.901063636098088
+"UC","unadjusted","caproate","vegetables",30,138,-0.155736703404612
+"UC","unadjusted","caproate","beans",30,138,0.292412588447668
+"UC","unadjusted","caproate","whole grain",30,138,0.0616732190370642
+"UC","unadjusted","caproate","starch",30,138,-0.0408810693232673
+"UC","unadjusted","caproate","eggs",30,138,0.226144025151894
+"UC","unadjusted","caproate","processed meat",30,138,-0.117870031052994
+"UC","unadjusted","caproate","red meat",30,138,0.701873191285386
+"UC","unadjusted","caproate","white meat",30,138,0.517407215910127
+"UC","unadjusted","caproate","fish",30,138,0.386139107559987
+"UC","unadjusted","caproate","sweets",30,138,0.283647946819205
+"UC","unadjusted","caproate","tea or coffee",30,138,1.43340379960234
+"UC","unadjusted","lactate","sugared drinks",30,138,-0.671705597649972
+"UC","unadjusted","lactate","diet drinks",30,138,-0.286791260699761
+"UC","unadjusted","lactate","fruit juice",30,138,0.390354198102417
+"UC","unadjusted","lactate","water",30,138,-0.240101203698369
+"UC","unadjusted","lactate","alcohol",30,138,-0.672742290437668
+"UC","unadjusted","lactate","yogurt",30,138,0.00527893047629727
+"UC","unadjusted","lactate","dairy",30,138,0.182317609375218
+"UC","unadjusted","lactate","probiotic",30,138,-0.0100524681153827
+"UC","unadjusted","lactate","fruits",30,138,-0.105714927654135
+"UC","unadjusted","lactate","vegetables",30,138,-0.300386416736907
+"UC","unadjusted","lactate","beans",30,138,-0.246571563324004
+"UC","unadjusted","lactate","whole grain",30,138,0.379429529494477
+"UC","unadjusted","lactate","starch",30,138,-0.135170085106817
+"UC","unadjusted","lactate","eggs",30,138,-0.425389984066505
+"UC","unadjusted","lactate","processed meat",30,138,-0.410542871502943
+"UC","unadjusted","lactate","red meat",30,138,-0.203808488325407
+"UC","unadjusted","lactate","white meat",30,138,0.158921815021901
+"UC","unadjusted","lactate","fish",30,138,-0.315733356267163
+"UC","unadjusted","lactate","sweets",30,138,0.00666126408194187
+"UC","unadjusted","lactate","tea or coffee",30,138,-0.0255208295777401
+"UC","unadjusted","succinate","sugared drinks",30,138,0.795497196276596
+"UC","unadjusted","succinate","diet drinks",30,138,-0.370415448463805
+"UC","unadjusted","succinate","fruit juice",30,138,0.328302484238711
+"UC","unadjusted","succinate","water",30,138,0.14035152797837
+"UC","unadjusted","succinate","alcohol",30,138,-0.146543920092383
+"UC","unadjusted","succinate","yogurt",30,138,-0.119080470436843
+"UC","unadjusted","succinate","dairy",30,138,0.0877570807513403
+"UC","unadjusted","succinate","probiotic",30,138,0.00554805303842704
+"UC","unadjusted","succinate","fruits",30,138,-0.684151622176741
+"UC","unadjusted","succinate","vegetables",30,138,0.19960570468987
+"UC","unadjusted","succinate","beans",30,138,-0.118241432410709
+"UC","unadjusted","succinate","whole grain",30,138,0.0692626735580678
+"UC","unadjusted","succinate","starch",30,138,-0.0850603815880862
+"UC","unadjusted","succinate","eggs",30,138,-0.362423774035191
+"UC","unadjusted","succinate","processed meat",30,138,-0.338813062717477
+"UC","unadjusted","succinate","red meat",30,138,0.259536627749921
+"UC","unadjusted","succinate","white meat",30,138,0.0952147670605317
+"UC","unadjusted","succinate","fish",30,138,-0.25778614959695
+"UC","unadjusted","succinate","sweets",30,138,0.322272084693117
+"UC","unadjusted","succinate","tea or coffee",30,138,-0.478820734761964
+"UC","adjusted","butyrate","sugared drinks",30,135,-0.0830438346855641
+"UC","adjusted","butyrate","diet drinks",30,135,-0.172534193896005
+"UC","adjusted","butyrate","fruit juice",30,135,0.395971992962228
+"UC","adjusted","butyrate","water",30,135,-0.121198322620499
+"UC","adjusted","butyrate","alcohol",30,135,-0.851455797029183
+"UC","adjusted","butyrate","yogurt",30,135,0.18131156312968
+"UC","adjusted","butyrate","dairy",30,135,0.259085510926899
+"UC","adjusted","butyrate","probiotic",30,135,-0.702255587533615
+"UC","adjusted","butyrate","fruits",30,135,0.158291161158449
+"UC","adjusted","butyrate","vegetables",30,135,0.0855861352207044
+"UC","adjusted","butyrate","beans",30,135,0.185264986949898
+"UC","adjusted","butyrate","whole grain",30,135,-0.286112338025399
+"UC","adjusted","butyrate","starch",30,135,-0.0592266429465298
+"UC","adjusted","butyrate","eggs",30,135,-0.0912840105578829
+"UC","adjusted","butyrate","processed meat",30,135,-0.0143587660814652
+"UC","adjusted","butyrate","red meat",30,135,0.678251420895537
+"UC","adjusted","butyrate","white meat",30,135,0.13428685686409
+"UC","adjusted","butyrate","fish",30,135,0.451203605834323
+"UC","adjusted","butyrate","sweets",30,135,-0.0611306380631503
+"UC","adjusted","butyrate","tea or coffee",30,135,-0.0745991419774557
+"UC","adjusted","propionate","sugared drinks",30,135,0.2269117580484
+"UC","adjusted","propionate","diet drinks",30,135,-0.155769311571253
+"UC","adjusted","propionate","fruit juice",30,135,0.123538459266572
+"UC","adjusted","propionate","water",30,135,-0.0460245373967832
+"UC","adjusted","propionate","alcohol",30,135,-0.704157208617453
+"UC","adjusted","propionate","yogurt",30,135,0.0200309979886887
+"UC","adjusted","propionate","dairy",30,135,0.150056117509527
+"UC","adjusted","propionate","probiotic",30,135,-0.836460730069862
+"UC","adjusted","propionate","fruits",30,135,0.0778856478448471
+"UC","adjusted","propionate","vegetables",30,135,0.0866325145621595
+"UC","adjusted","propionate","beans",30,135,0.203339558620861
+"UC","adjusted","propionate","whole grain",30,135,-0.083953318280706
+"UC","adjusted","propionate","starch",30,135,-0.0331913248755372
+"UC","adjusted","propionate","eggs",30,135,0.132655187225278
+"UC","adjusted","propionate","processed meat",30,135,-0.028606785222067
+"UC","adjusted","propionate","red meat",30,135,0.331156763886096
+"UC","adjusted","propionate","white meat",30,135,0.0210468589997264
+"UC","adjusted","propionate","fish",30,135,0.111438920235599
+"UC","adjusted","propionate","sweets",30,135,0.224330979553275
+"UC","adjusted","propionate","tea or coffee",30,135,-0.387228353546072
+"UC","adjusted","valerate/isovalerate","sugared drinks",30,135,-0.15844450486946
+"UC","adjusted","valerate/isovalerate","diet drinks",30,135,0.0123007970127807
+"UC","adjusted","valerate/isovalerate","fruit juice",30,135,0.109747256554224
+"UC","adjusted","valerate/isovalerate","water",30,135,0.448428588683885
+"UC","adjusted","valerate/isovalerate","alcohol",30,135,-0.560435345182713
+"UC","adjusted","valerate/isovalerate","yogurt",30,135,-0.113513487357739
+"UC","adjusted","valerate/isovalerate","dairy",30,135,0.46135926422694
+"UC","adjusted","valerate/isovalerate","probiotic",30,135,-0.938227577725309
+"UC","adjusted","valerate/isovalerate","fruits",30,135,0.475457990190697
+"UC","adjusted","valerate/isovalerate","vegetables",30,135,-0.287737360269119
+"UC","adjusted","valerate/isovalerate","beans",30,135,0.321479910418744
+"UC","adjusted","valerate/isovalerate","whole grain",30,135,-0.234895922210312
+"UC","adjusted","valerate/isovalerate","starch",30,135,-0.266778493601619
+"UC","adjusted","valerate/isovalerate","eggs",30,135,0.103776512330847
+"UC","adjusted","valerate/isovalerate","processed meat",30,135,-0.0616152841958703
+"UC","adjusted","valerate/isovalerate","red meat",30,135,0.0625469403582384
+"UC","adjusted","valerate/isovalerate","white meat",30,135,0.0813136706426824
+"UC","adjusted","valerate/isovalerate","fish",30,135,0.0944842062200391
+"UC","adjusted","valerate/isovalerate","sweets",30,135,0.195880506681883
+"UC","adjusted","valerate/isovalerate","tea or coffee",30,135,-0.234620038540086
+"UC","adjusted","caproate","sugared drinks",30,135,0.645009085467141
+"UC","adjusted","caproate","diet drinks",30,135,0.27429841673673
+"UC","adjusted","caproate","fruit juice",30,135,0.704573911024004
+"UC","adjusted","caproate","water",30,135,-0.305751615031991
+"UC","adjusted","caproate","alcohol",30,135,-0.81566739726936
+"UC","adjusted","caproate","yogurt",30,135,0.372623219286909
+"UC","adjusted","caproate","dairy",30,135,0.272497598638853
+"UC","adjusted","caproate","probiotic",30,135,0.051608081732544
+"UC","adjusted","caproate","fruits",30,135,0.856854902496257
+"UC","adjusted","caproate","vegetables",30,135,-0.152734789724631
+"UC","adjusted","caproate","beans",30,135,0.370956793029045
+"UC","adjusted","caproate","whole grain",30,135,-0.0320566633749526
+"UC","adjusted","caproate","starch",30,135,-0.0318022291985432
+"UC","adjusted","caproate","eggs",30,135,0.225306365205315
+"UC","adjusted","caproate","processed meat",30,135,-0.0541009751975046
+"UC","adjusted","caproate","red meat",30,135,0.640658675866618
+"UC","adjusted","caproate","white meat",30,135,0.520474221460065
+"UC","adjusted","caproate","fish",30,135,0.37931888479396
+"UC","adjusted","caproate","sweets",30,135,0.270583653209443
+"UC","adjusted","caproate","tea or coffee",30,135,1.31620003139453
+"UC","adjusted","lactate","sugared drinks",30,135,-0.616763028777347
+"UC","adjusted","lactate","diet drinks",30,135,-0.395293156541442
+"UC","adjusted","lactate","fruit juice",30,135,0.480216669747198
+"UC","adjusted","lactate","water",30,135,-0.423714951998827
+"UC","adjusted","lactate","alcohol",30,135,-0.687202716870931
+"UC","adjusted","lactate","yogurt",30,135,0.0330401447181889
+"UC","adjusted","lactate","dairy",30,135,0.191335587498533
+"UC","adjusted","lactate","probiotic",30,135,-0.279407897006356
+"UC","adjusted","lactate","fruits",30,135,-0.135502015610679
+"UC","adjusted","lactate","vegetables",30,135,-0.329983819037362
+"UC","adjusted","lactate","beans",30,135,-0.134983407214391
+"UC","adjusted","lactate","whole grain",30,135,0.244433985204753
+"UC","adjusted","lactate","starch",30,135,-0.115688501899001
+"UC","adjusted","lactate","eggs",30,135,-0.567097048233715
+"UC","adjusted","lactate","processed meat",30,135,-0.321954909821188
+"UC","adjusted","lactate","red meat",30,135,0.141195956704868
+"UC","adjusted","lactate","white meat",30,135,0.186396704718225
+"UC","adjusted","lactate","fish",30,135,-0.134184110052406
+"UC","adjusted","lactate","sweets",30,135,0.224446099975492
+"UC","adjusted","lactate","tea or coffee",30,135,-0.0651783019832726
+"UC","adjusted","succinate","sugared drinks",30,135,1.03523936859924
+"UC","adjusted","succinate","diet drinks",30,135,-0.412938255795788
+"UC","adjusted","succinate","fruit juice",30,135,0.187944454409536
+"UC","adjusted","succinate","water",30,135,-0.0856800999303537
+"UC","adjusted","succinate","alcohol",30,135,0.0144561719913733
+"UC","adjusted","succinate","yogurt",30,135,-0.0727991062799651
+"UC","adjusted","succinate","dairy",30,135,0.0056142540577907
+"UC","adjusted","succinate","probiotic",30,135,-0.340861483545751
+"UC","adjusted","succinate","fruits",30,135,-0.694580375220122
+"UC","adjusted","succinate","vegetables",30,135,0.335444135966073
+"UC","adjusted","succinate","beans",30,135,-0.165667967663179
+"UC","adjusted","succinate","whole grain",30,135,0.0213320322311049
+"UC","adjusted","succinate","starch",30,135,-0.059655674118828
+"UC","adjusted","succinate","eggs",30,135,-0.278777987471759
+"UC","adjusted","succinate","processed meat",30,135,-0.154341848543894
+"UC","adjusted","succinate","red meat",30,135,0.45592555523377
+"UC","adjusted","succinate","white meat",30,135,0.250649358955887
+"UC","adjusted","succinate","fish",30,135,0.0897302484077806
+"UC","adjusted","succinate","sweets",30,135,0.49401513643829
+"UC","adjusted","succinate","tea or coffee",30,135,-0.327432696588303
+"nonIBD","unadjusted","butyrate","sugared drinks",26,128,-0.21098981486318
+"nonIBD","unadjusted","butyrate","diet drinks",26,128,0.23170996061121
+"nonIBD","unadjusted","butyrate","fruit juice",26,128,0.109597262899665
+"nonIBD","unadjusted","butyrate","alcohol",26,128,-0.0654655851154983
+"nonIBD","unadjusted","butyrate","yogurt",26,128,-0.359820960132265
+"nonIBD","unadjusted","butyrate","dairy",26,128,0.234545288650186
+"nonIBD","unadjusted","butyrate","fruits",26,128,0.152484809845635
+"nonIBD","unadjusted","butyrate","vegetables",26,128,-0.132470421853032
+"nonIBD","unadjusted","butyrate","beans",26,128,0.0619353798174589
+"nonIBD","unadjusted","butyrate","whole grain",26,128,-0.0211177838518357
+"nonIBD","unadjusted","butyrate","starch",26,128,-0.330259076038212
+"nonIBD","unadjusted","butyrate","eggs",26,128,-0.0875436345564737
+"nonIBD","unadjusted","butyrate","processed meat",26,128,-0.130824990625507
+"nonIBD","unadjusted","butyrate","red meat",26,128,0.0661395365405225
+"nonIBD","unadjusted","butyrate","white meat",26,128,-0.371878143976647
+"nonIBD","unadjusted","butyrate","sweets",26,128,0.213127330133473
+"nonIBD","unadjusted","butyrate","tea or coffee",26,128,-0.111748880904652
+"nonIBD","unadjusted","propionate","sugared drinks",26,128,-0.354716755950931
+"nonIBD","unadjusted","propionate","diet drinks",26,128,-0.0355230660761019
+"nonIBD","unadjusted","propionate","fruit juice",26,128,0.157608603252032
+"nonIBD","unadjusted","propionate","alcohol",26,128,-0.511371594136791
+"nonIBD","unadjusted","propionate","yogurt",26,128,-0.161994820445373
+"nonIBD","unadjusted","propionate","dairy",26,128,0.24942730429115
+"nonIBD","unadjusted","propionate","fruits",26,128,0.0735987452113652
+"nonIBD","unadjusted","propionate","vegetables",26,128,-0.162538727767351
+"nonIBD","unadjusted","propionate","beans",26,128,-0.0155885571540929
+"nonIBD","unadjusted","propionate","whole grain",26,128,-0.105301922947048
+"nonIBD","unadjusted","propionate","starch",26,128,-0.162082436832574
+"nonIBD","unadjusted","propionate","eggs",26,128,-0.134423485960935
+"nonIBD","unadjusted","propionate","processed meat",26,128,0.0223265173808418
+"nonIBD","unadjusted","propionate","red meat",26,128,-0.0196943625333086
+"nonIBD","unadjusted","propionate","white meat",26,128,-0.208170207112599
+"nonIBD","unadjusted","propionate","sweets",26,128,0.0652245906120018
+"nonIBD","unadjusted","propionate","tea or coffee",26,128,-0.363968260326312
+"nonIBD","unadjusted","valerate/isovalerate","sugared drinks",26,128,-0.373170541955488
+"nonIBD","unadjusted","valerate/isovalerate","diet drinks",26,128,0.0625457783063294
+"nonIBD","unadjusted","valerate/isovalerate","fruit juice",26,128,-0.481419956722357
+"nonIBD","unadjusted","valerate/isovalerate","alcohol",26,128,-0.102514970723952
+"nonIBD","unadjusted","valerate/isovalerate","yogurt",26,128,0.0119075984783408
+"nonIBD","unadjusted","valerate/isovalerate","dairy",26,128,-0.486101870699154
+"nonIBD","unadjusted","valerate/isovalerate","fruits",26,128,0.504872067332518
+"nonIBD","unadjusted","valerate/isovalerate","vegetables",26,128,0.00662059774664195
+"nonIBD","unadjusted","valerate/isovalerate","beans",26,128,-0.058685678514232
+"nonIBD","unadjusted","valerate/isovalerate","whole grain",26,128,0.448865499298876
+"nonIBD","unadjusted","valerate/isovalerate","starch",26,128,0.168757795006692
+"nonIBD","unadjusted","valerate/isovalerate","eggs",26,128,0.136903998065881
+"nonIBD","unadjusted","valerate/isovalerate","processed meat",26,128,0.0975794357849764
+"nonIBD","unadjusted","valerate/isovalerate","red meat",26,128,0.0170353674692355
+"nonIBD","unadjusted","valerate/isovalerate","white meat",26,128,-0.0291037783161971
+"nonIBD","unadjusted","valerate/isovalerate","sweets",26,128,0.523453221750302
+"nonIBD","unadjusted","valerate/isovalerate","tea or coffee",26,128,-0.304386252133804
+"nonIBD","unadjusted","caproate","sugared drinks",26,128,-1.02017076948334
+"nonIBD","unadjusted","caproate","diet drinks",26,128,0.0164411610039657
+"nonIBD","unadjusted","caproate","fruit juice",26,128,-0.479370704846845
+"nonIBD","unadjusted","caproate","alcohol",26,128,0.57899876325942
+"nonIBD","unadjusted","caproate","yogurt",26,128,-0.344022186171503
+"nonIBD","unadjusted","caproate","dairy",26,128,-0.576112524299072
+"nonIBD","unadjusted","caproate","fruits",26,128,1.29002411616777
+"nonIBD","unadjusted","caproate","vegetables",26,128,0.265347740418202
+"nonIBD","unadjusted","caproate","beans",26,128,0.353156771156898
+"nonIBD","unadjusted","caproate","whole grain",26,128,0.446441466568115
+"nonIBD","unadjusted","caproate","starch",26,128,0.179891890440888
+"nonIBD","unadjusted","caproate","eggs",26,128,-0.635175951043
+"nonIBD","unadjusted","caproate","processed meat",26,128,0.785359446285254
+"nonIBD","unadjusted","caproate","red meat",26,128,-0.429626221641942
+"nonIBD","unadjusted","caproate","white meat",26,128,0.176047283957385
+"nonIBD","unadjusted","caproate","sweets",26,128,0.996844841868711
+"nonIBD","unadjusted","caproate","tea or coffee",26,128,-1.09117051898954
+"nonIBD","unadjusted","lactate","sugared drinks",26,128,0.0228179255078448
+"nonIBD","unadjusted","lactate","diet drinks",26,128,-0.2993537026129
+"nonIBD","unadjusted","lactate","fruit juice",26,128,0.237324396273845
+"nonIBD","unadjusted","lactate","alcohol",26,128,-0.0830148654293621
+"nonIBD","unadjusted","lactate","yogurt",26,128,-0.0682023422239931
+"nonIBD","unadjusted","lactate","dairy",26,128,0.381137731725128
+"nonIBD","unadjusted","lactate","fruits",26,128,-0.249018005338924
+"nonIBD","unadjusted","lactate","vegetables",26,128,-0.09448835545596
+"nonIBD","unadjusted","lactate","beans",26,128,-0.000742950803697974
+"nonIBD","unadjusted","lactate","whole grain",26,128,-0.305843668414
+"nonIBD","unadjusted","lactate","starch",26,128,0.0346455320477064
+"nonIBD","unadjusted","lactate","eggs",26,128,0.0875975797707682
+"nonIBD","unadjusted","lactate","processed meat",26,128,-0.179423329524139
+"nonIBD","unadjusted","lactate","red meat",26,128,0.174930234846446
+"nonIBD","unadjusted","lactate","white meat",26,128,-0.0795580225194323
+"nonIBD","unadjusted","lactate","sweets",26,128,-0.0313693400485465
+"nonIBD","unadjusted","lactate","tea or coffee",26,128,0.124745882063398
+"nonIBD","unadjusted","succinate","sugared drinks",26,128,0.282625064237693
+"nonIBD","unadjusted","succinate","diet drinks",26,128,-0.342448515272935
+"nonIBD","unadjusted","succinate","fruit juice",26,128,0.437731717234949
+"nonIBD","unadjusted","succinate","alcohol",26,128,-0.429243603766321
+"nonIBD","unadjusted","succinate","yogurt",26,128,-0.383013723357114
+"nonIBD","unadjusted","succinate","dairy",26,128,1.08184546808449
+"nonIBD","unadjusted","succinate","fruits",26,128,-0.601127812512427
+"nonIBD","unadjusted","succinate","vegetables",26,128,-0.622026513101275
+"nonIBD","unadjusted","succinate","beans",26,128,0.0568650446340987
+"nonIBD","unadjusted","succinate","whole grain",26,128,-0.667152446705879
+"nonIBD","unadjusted","succinate","starch",26,128,-0.40513105003948
+"nonIBD","unadjusted","succinate","eggs",26,128,0.199079373950837
+"nonIBD","unadjusted","succinate","processed meat",26,128,-0.227052111465038
+"nonIBD","unadjusted","succinate","red meat",26,128,0.126610457289226
+"nonIBD","unadjusted","succinate","white meat",26,128,-0.306736715849901
+"nonIBD","unadjusted","succinate","sweets",26,128,-0.349135845186149
+"nonIBD","unadjusted","succinate","tea or coffee",26,128,0.437800103338124
+"nonIBD","adjusted","butyrate","sugared drinks",26,127,-0.155346952529963
+"nonIBD","adjusted","butyrate","diet drinks",26,127,0.215401546969574
+"nonIBD","adjusted","butyrate","fruit juice",26,127,0.0970276540222191
+"nonIBD","adjusted","butyrate","alcohol",26,127,-0.0911830681607703
+"nonIBD","adjusted","butyrate","yogurt",26,127,-0.363112877102862
+"nonIBD","adjusted","butyrate","dairy",26,127,0.258694958700597
+"nonIBD","adjusted","butyrate","fruits",26,127,0.120736826838334
+"nonIBD","adjusted","butyrate","vegetables",26,127,-0.176865845010619
+"nonIBD","adjusted","butyrate","beans",26,127,0.0494349440430143
+"nonIBD","adjusted","butyrate","whole grain",26,127,-0.0157696597543696
+"nonIBD","adjusted","butyrate","starch",26,127,-0.290858810670523
+"nonIBD","adjusted","butyrate","eggs",26,127,-0.0195470382248049
+"nonIBD","adjusted","butyrate","processed meat",26,127,-0.134238543021463
+"nonIBD","adjusted","butyrate","red meat",26,127,0.0541277370283672
+"nonIBD","adjusted","butyrate","white meat",26,127,-0.370579072500193
+"nonIBD","adjusted","butyrate","sweets",26,127,0.217728963136316
+"nonIBD","adjusted","butyrate","tea or coffee",26,127,-0.286457201384676
+"nonIBD","adjusted","propionate","sugared drinks",26,127,-0.264406454395653
+"nonIBD","adjusted","propionate","diet drinks",26,127,-0.0330925940764202
+"nonIBD","adjusted","propionate","fruit juice",26,127,0.113344314982321
+"nonIBD","adjusted","propionate","alcohol",26,127,-0.515875857480169
+"nonIBD","adjusted","propionate","yogurt",26,127,-0.170014160030729
+"nonIBD","adjusted","propionate","dairy",26,127,0.320340198333788
+"nonIBD","adjusted","propionate","fruits",26,127,-0.00323779192872147
+"nonIBD","adjusted","propionate","vegetables",26,127,-0.287760614970619
+"nonIBD","adjusted","propionate","beans",26,127,-0.019169865662233
+"nonIBD","adjusted","propionate","whole grain",26,127,-0.102269554374973
+"nonIBD","adjusted","propionate","starch",26,127,-0.108357804864087
+"nonIBD","adjusted","propionate","eggs",26,127,-0.00567058964947397
+"nonIBD","adjusted","propionate","processed meat",26,127,0.0408627326442977
+"nonIBD","adjusted","propionate","red meat",26,127,-0.0419291439092509
+"nonIBD","adjusted","propionate","white meat",26,127,-0.19870839831877
+"nonIBD","adjusted","propionate","sweets",26,127,0.0945957835413051
+"nonIBD","adjusted","propionate","tea or coffee",26,127,-0.718196236518906
+"nonIBD","adjusted","valerate/isovalerate","sugared drinks",26,127,-0.321012193664568
+"nonIBD","adjusted","valerate/isovalerate","diet drinks",26,127,0.0760158769400964
+"nonIBD","adjusted","valerate/isovalerate","fruit juice",26,127,-0.516948243876055
+"nonIBD","adjusted","valerate/isovalerate","alcohol",26,127,-0.0895692734863314
+"nonIBD","adjusted","valerate/isovalerate","yogurt",26,127,0.00615857126093459
+"nonIBD","adjusted","valerate/isovalerate","dairy",26,127,-0.43190362335461
+"nonIBD","adjusted","valerate/isovalerate","fruits",26,127,0.449928448492076
+"nonIBD","adjusted","valerate/isovalerate","vegetables",26,127,-0.0878993260393121
+"nonIBD","adjusted","valerate/isovalerate","beans",26,127,-0.0537782694495988
+"nonIBD","adjusted","valerate/isovalerate","whole grain",26,127,0.44825870737882
+"nonIBD","adjusted","valerate/isovalerate","starch",26,127,0.195517695410704
+"nonIBD","adjusted","valerate/isovalerate","eggs",26,127,0.218943908409583
+"nonIBD","adjusted","valerate/isovalerate","processed meat",26,127,0.11833757644184
+"nonIBD","adjusted","valerate/isovalerate","red meat",26,127,0.00305006168731324
+"nonIBD","adjusted","valerate/isovalerate","white meat",26,127,-0.0205689110723734
+"nonIBD","adjusted","valerate/isovalerate","sweets",26,127,0.549561376059706
+"nonIBD","adjusted","valerate/isovalerate","tea or coffee",26,127,-0.538476007517747
+"nonIBD","adjusted","caproate","sugared drinks",26,127,-1.01657807239509
+"nonIBD","adjusted","caproate","diet drinks",26,127,-0.00682476979973889
+"nonIBD","adjusted","caproate","fruit juice",26,127,-0.461840306266273
+"nonIBD","adjusted","caproate","alcohol",26,127,0.548717667022244
+"nonIBD","adjusted","caproate","yogurt",26,127,-0.3421775546487
+"nonIBD","adjusted","caproate","dairy",26,127,-0.598931829326992
+"nonIBD","adjusted","caproate","fruits",26,127,1.30742694771697
+"nonIBD","adjusted","caproate","vegetables",26,127,0.303346400472818
+"nonIBD","adjusted","caproate","beans",26,127,0.339507984141438
+"nonIBD","adjusted","caproate","whole grain",26,127,0.451127835869135
+"nonIBD","adjusted","caproate","starch",26,127,0.190293785508366
+"nonIBD","adjusted","caproate","eggs",26,127,-0.644922198082294
+"nonIBD","adjusted","caproate","processed meat",26,127,0.766633226344874
+"nonIBD","adjusted","caproate","red meat",26,127,-0.428296361630401
+"nonIBD","adjusted","caproate","white meat",26,127,0.170479178482462
+"nonIBD","adjusted","caproate","sweets",26,127,0.980307088619001
+"nonIBD","adjusted","caproate","tea or coffee",26,127,-1.04813198740422
+"nonIBD","adjusted","lactate","sugared drinks",26,127,0.135533774277967
+"nonIBD","adjusted","lactate","diet drinks",26,127,-0.283764480019008
+"nonIBD","adjusted","lactate","fruit juice",26,127,0.171710634214909
+"nonIBD","adjusted","lactate","alcohol",26,127,-0.0724589586828914
+"nonIBD","adjusted","lactate","yogurt",26,127,-0.0793740528975411
+"nonIBD","adjusted","lactate","dairy",26,127,0.483423647407816
+"nonIBD","adjusted","lactate","fruits",26,127,-0.35591286486338
+"nonIBD","adjusted","lactate","vegetables",26,127,-0.273876014655956
+"nonIBD","adjusted","lactate","beans",26,127,0.00204592927463942
+"nonIBD","adjusted","lactate","whole grain",26,127,-0.304512745738589
+"nonIBD","adjusted","lactate","starch",26,127,0.0972573234493906
+"nonIBD","adjusted","lactate","eggs",26,127,0.256284084648023
+"nonIBD","adjusted","lactate","processed meat",26,127,-0.145828043286947
+"nonIBD","adjusted","lactate","red meat",26,127,0.145989029582036
+"nonIBD","adjusted","lactate","white meat",26,127,-0.0645540282440734
+"nonIBD","adjusted","lactate","sweets",26,127,0.014804532794384
+"nonIBD","adjusted","lactate","tea or coffee",26,127,-0.348067858817672
+"nonIBD","adjusted","succinate","sugared drinks",26,127,0.33667662784426
+"nonIBD","adjusted","succinate","diet drinks",26,127,-0.362140220222344
+"nonIBD","adjusted","succinate","fruit juice",26,127,0.428700396136355
+"nonIBD","adjusted","succinate","alcohol",26,127,-0.459185791932916
+"nonIBD","adjusted","succinate","yogurt",26,127,-0.385854970228504
+"nonIBD","adjusted","succinate","dairy",26,127,1.10107948667137
+"nonIBD","adjusted","succinate","fruits",26,127,-0.628596538547201
+"nonIBD","adjusted","succinate","vegetables",26,127,-0.658070030438081
+"nonIBD","adjusted","succinate","beans",26,127,0.0424965343724386
+"nonIBD","adjusted","succinate","whole grain",26,127,-0.66120492968483
+"nonIBD","adjusted","succinate","starch",26,127,-0.365495725623111
+"nonIBD","adjusted","succinate","eggs",26,127,0.262681386722567
+"nonIBD","adjusted","succinate","processed meat",26,127,-0.233575252269406
+"nonIBD","adjusted","succinate","red meat",26,127,0.115307064262559
+"nonIBD","adjusted","succinate","white meat",26,127,-0.306454330997523
+"nonIBD","adjusted","succinate","sweets",26,127,-0.347583433000793
+"nonIBD","adjusted","succinate","tea or coffee",26,127,0.277502087033423
+"All","unadjusted","butyrate","sugared drinks",106,508,-0.130278698021397
+"All","unadjusted","butyrate","diet drinks",106,508,0.223594768619961
+"All","unadjusted","butyrate","fruit juice",106,508,-0.105797199165435
+"All","unadjusted","butyrate","water",106,508,0.253601255928043
+"All","unadjusted","butyrate","alcohol",106,508,-0.21090672372829
+"All","unadjusted","butyrate","yogurt",106,508,0.174328510123494
+"All","unadjusted","butyrate","dairy",106,508,-0.051796906373555
+"All","unadjusted","butyrate","probiotic",106,508,-0.261190337987797
+"All","unadjusted","butyrate","fruits",106,508,-0.180452982769421
+"All","unadjusted","butyrate","vegetables",106,508,-0.072660958684444
+"All","unadjusted","butyrate","beans",106,508,0.117544290471996
+"All","unadjusted","butyrate","whole grain",106,508,-0.0172787146515362
+"All","unadjusted","butyrate","starch",106,508,0.0126662001115981
+"All","unadjusted","butyrate","eggs",106,508,-0.170338408708929
+"All","unadjusted","butyrate","processed meat",106,508,-0.232564176941014
+"All","unadjusted","butyrate","red meat",106,508,0.328852138637252
+"All","unadjusted","butyrate","white meat",106,508,-0.176893915355529
+"All","unadjusted","butyrate","shellfish",106,508,0.17154183751598
+"All","unadjusted","butyrate","fish",106,508,-0.0313655505304182
+"All","unadjusted","butyrate","sweets",106,508,0.116695948970437
+"All","unadjusted","butyrate","tea or coffee",106,508,0.0623797837719081
+"All","unadjusted","propionate","sugared drinks",106,508,-0.138216106734363
+"All","unadjusted","propionate","diet drinks",106,508,-0.120589821421018
+"All","unadjusted","propionate","fruit juice",106,508,0.124659451972991
+"All","unadjusted","propionate","water",106,508,0.163245902772067
+"All","unadjusted","propionate","alcohol",106,508,-0.380309460061382
+"All","unadjusted","propionate","yogurt",106,508,0.189172644779046
+"All","unadjusted","propionate","dairy",106,508,0.0908731183560523
+"All","unadjusted","propionate","probiotic",106,508,-0.379593371975258
+"All","unadjusted","propionate","fruits",106,508,-0.00803578826658057
+"All","unadjusted","propionate","vegetables",106,508,-0.090232038482598
+"All","unadjusted","propionate","beans",106,508,0.106172787713739
+"All","unadjusted","propionate","whole grain",106,508,-0.102723541981551
+"All","unadjusted","propionate","starch",106,508,-0.0672772515694685
+"All","unadjusted","propionate","eggs",106,508,-0.0484566792411448
+"All","unadjusted","propionate","processed meat",106,508,-0.0869734708855179
+"All","unadjusted","propionate","red meat",106,508,0.093077825819958
+"All","unadjusted","propionate","white meat",106,508,-0.23319529984193
+"All","unadjusted","propionate","shellfish",106,508,-0.157894958160453
+"All","unadjusted","propionate","fish",106,508,-0.109324251593276
+"All","unadjusted","propionate","sweets",106,508,-0.0112883109714929
+"All","unadjusted","propionate","tea or coffee",106,508,-0.295878213260427
+"All","unadjusted","valerate/isovalerate","sugared drinks",106,508,0.0366705788646588
+"All","unadjusted","valerate/isovalerate","diet drinks",106,508,0.16552634812933
+"All","unadjusted","valerate/isovalerate","fruit juice",106,508,-0.310858018329842
+"All","unadjusted","valerate/isovalerate","water",106,508,0.344030063050632
+"All","unadjusted","valerate/isovalerate","alcohol",106,508,-0.0905000007076222
+"All","unadjusted","valerate/isovalerate","yogurt",106,508,0.307610404717378
+"All","unadjusted","valerate/isovalerate","dairy",106,508,-0.026651031813519
+"All","unadjusted","valerate/isovalerate","probiotic",106,508,-0.524062152873011
+"All","unadjusted","valerate/isovalerate","fruits",106,508,-0.0873727943788335
+"All","unadjusted","valerate/isovalerate","vegetables",106,508,-0.152602345853067
+"All","unadjusted","valerate/isovalerate","beans",106,508,0.0388938310778979
+"All","unadjusted","valerate/isovalerate","whole grain",106,508,-0.0536946727438945
+"All","unadjusted","valerate/isovalerate","starch",106,508,-0.0142500850667355
+"All","unadjusted","valerate/isovalerate","eggs",106,508,0.0536296355021673
+"All","unadjusted","valerate/isovalerate","processed meat",106,508,-0.0246931841657499
+"All","unadjusted","valerate/isovalerate","red meat",106,508,0.101138345736229
+"All","unadjusted","valerate/isovalerate","white meat",106,508,-0.00934437001415668
+"All","unadjusted","valerate/isovalerate","shellfish",106,508,-0.0490167876902886
+"All","unadjusted","valerate/isovalerate","fish",106,508,0.2101408589442
+"All","unadjusted","valerate/isovalerate","sweets",106,508,0.244133025470792
+"All","unadjusted","valerate/isovalerate","tea or coffee",106,508,-0.0838603868197836
+"All","unadjusted","caproate","sugared drinks",106,508,-0.266659005754305
+"All","unadjusted","caproate","diet drinks",106,508,-0.0386355733173554
+"All","unadjusted","caproate","fruit juice",106,508,-0.113726127753507
+"All","unadjusted","caproate","water",106,508,0.444817577324686
+"All","unadjusted","caproate","alcohol",106,508,-0.209157033456428
+"All","unadjusted","caproate","yogurt",106,508,0.372587184874743
+"All","unadjusted","caproate","dairy",106,508,-0.102026903838911
+"All","unadjusted","caproate","probiotic",106,508,-0.0957536052164334
+"All","unadjusted","caproate","fruits",106,508,0.473696916250032
+"All","unadjusted","caproate","vegetables",106,508,-0.0418380059877884
+"All","unadjusted","caproate","beans",106,508,0.0537403258656261
+"All","unadjusted","caproate","whole grain",106,508,-0.0738659663522132
+"All","unadjusted","caproate","starch",106,508,0.139171649005694
+"All","unadjusted","caproate","eggs",106,508,-0.00109784516379826
+"All","unadjusted","caproate","processed meat",106,508,0.206590956077543
+"All","unadjusted","caproate","red meat",106,508,-0.0363084126890673
+"All","unadjusted","caproate","white meat",106,508,0.0215511392425208
+"All","unadjusted","caproate","shellfish",106,508,-0.453864037971712
+"All","unadjusted","caproate","fish",106,508,0.580278497244936
+"All","unadjusted","caproate","sweets",106,508,0.420775870321056
+"All","unadjusted","caproate","tea or coffee",106,508,-0.23372736244686
+"All","unadjusted","lactate","sugared drinks",106,508,-0.0452873286098103
+"All","unadjusted","lactate","diet drinks",106,508,-0.140639982969762
+"All","unadjusted","lactate","fruit juice",106,508,0.247034034454213
+"All","unadjusted","lactate","water",106,508,-0.372714754963854
+"All","unadjusted","lactate","alcohol",106,508,-0.460079025029616
+"All","unadjusted","lactate","yogurt",106,508,-0.0941160987345653
+"All","unadjusted","lactate","dairy",106,508,0.0982018910555342
+"All","unadjusted","lactate","probiotic",106,508,0.00375755957004106
+"All","unadjusted","lactate","fruits",106,508,-0.000634888882644581
+"All","unadjusted","lactate","vegetables",106,508,0.0146046783149939
+"All","unadjusted","lactate","beans",106,508,0.0296106162289662
+"All","unadjusted","lactate","whole grain",106,508,0.273402958610421
+"All","unadjusted","lactate","starch",106,508,-0.00147770246055392
+"All","unadjusted","lactate","eggs",106,508,-0.131837109808901
+"All","unadjusted","lactate","processed meat",106,508,-0.130998986335317
+"All","unadjusted","lactate","red meat",106,508,0.065093918644668
+"All","unadjusted","lactate","white meat",106,508,0.299350846980822
+"All","unadjusted","lactate","shellfish",106,508,0.0571816139071271
+"All","unadjusted","lactate","fish",106,508,0.0106763614199662
+"All","unadjusted","lactate","sweets",106,508,-0.0900206423245748
+"All","unadjusted","lactate","tea or coffee",106,508,0.0812963340610703
+"All","unadjusted","succinate","sugared drinks",106,508,0.183736547782122
+"All","unadjusted","succinate","diet drinks",106,508,-0.274015555463488
+"All","unadjusted","succinate","fruit juice",106,508,0.406502948139338
+"All","unadjusted","succinate","water",106,508,0.186538148721513
+"All","unadjusted","succinate","alcohol",106,508,-0.250345978963682
+"All","unadjusted","succinate","yogurt",106,508,-0.371761374405608
+"All","unadjusted","succinate","dairy",106,508,0.159691281887177
+"All","unadjusted","succinate","probiotic",106,508,0.0393120477211966
+"All","unadjusted","succinate","fruits",106,508,-0.0934985071515781
+"All","unadjusted","succinate","vegetables",106,508,0.0821520348223999
+"All","unadjusted","succinate","beans",106,508,0.0883418614334963
+"All","unadjusted","succinate","whole grain",106,508,-0.0694964324195333
+"All","unadjusted","succinate","starch",106,508,-0.124867728303827
+"All","unadjusted","succinate","eggs",106,508,-0.130401835411003
+"All","unadjusted","succinate","processed meat",106,508,-0.428476254653552
+"All","unadjusted","succinate","red meat",106,508,-0.138617450966756
+"All","unadjusted","succinate","white meat",106,508,-0.0961083867461128
+"All","unadjusted","succinate","shellfish",106,508,0.0534071004890445
+"All","unadjusted","succinate","fish",106,508,-0.366557222169472
+"All","unadjusted","succinate","sweets",106,508,-0.313988305964468
+"All","unadjusted","succinate","tea or coffee",106,508,-0.282223051694706
+"All","adjusted","butyrate","sugared drinks",105,469,-0.0529039195007825
+"All","adjusted","butyrate","diet drinks",105,469,0.087137432240951
+"All","adjusted","butyrate","fruit juice",105,469,0.01806582644802
+"All","adjusted","butyrate","water",105,469,-0.0401878805512385
+"All","adjusted","butyrate","alcohol",105,469,-0.301580402758108
+"All","adjusted","butyrate","yogurt",105,469,0.256982829083834
+"All","adjusted","butyrate","dairy",105,469,-0.0209769869980879
+"All","adjusted","butyrate","probiotic",105,469,-0.464159356203948
+"All","adjusted","butyrate","fruits",105,469,-0.271936985596385
+"All","adjusted","butyrate","vegetables",105,469,0.0681161568310733
+"All","adjusted","butyrate","beans",105,469,0.145879935903369
+"All","adjusted","butyrate","whole grain",105,469,-0.0141725990797837
+"All","adjusted","butyrate","starch",105,469,-0.0111410551154184
+"All","adjusted","butyrate","eggs",105,469,-0.177891066680555
+"All","adjusted","butyrate","processed meat",105,469,-0.238511314171354
+"All","adjusted","butyrate","red meat",105,469,0.269215616496654
+"All","adjusted","butyrate","white meat",105,469,-0.203850014731183
+"All","adjusted","butyrate","shellfish",105,469,0.0177864336219167
+"All","adjusted","butyrate","fish",105,469,0.135476809629367
+"All","adjusted","butyrate","sweets",105,469,0.0420903531897202
+"All","adjusted","butyrate","tea or coffee",105,469,0.168373935018554
+"All","adjusted","propionate","sugared drinks",105,469,-0.18571858639281
+"All","adjusted","propionate","diet drinks",105,469,-0.12181525583254
+"All","adjusted","propionate","fruit juice",105,469,0.0887084669772313
+"All","adjusted","propionate","water",105,469,-0.029475078268025
+"All","adjusted","propionate","alcohol",105,469,-0.464543327322835
+"All","adjusted","propionate","yogurt",105,469,0.199509381174671
+"All","adjusted","propionate","dairy",105,469,0.195093274229478
+"All","adjusted","propionate","probiotic",105,469,-0.600971343999183
+"All","adjusted","propionate","fruits",105,469,-0.0186550650497719
+"All","adjusted","propionate","vegetables",105,469,-0.0626112768684371
+"All","adjusted","propionate","beans",105,469,0.192445956138329
+"All","adjusted","propionate","whole grain",105,469,-0.0893035159951324
+"All","adjusted","propionate","starch",105,469,-0.0338925844837366
+"All","adjusted","propionate","eggs",105,469,-0.0750412266480967
+"All","adjusted","propionate","processed meat",105,469,-0.0490189460824531
+"All","adjusted","propionate","red meat",105,469,0.0547985620380987
+"All","adjusted","propionate","white meat",105,469,-0.232607735454377
+"All","adjusted","propionate","shellfish",105,469,-0.172401345003149
+"All","adjusted","propionate","fish",105,469,-0.117821830701624
+"All","adjusted","propionate","sweets",105,469,0.0135227072825944
+"All","adjusted","propionate","tea or coffee",105,469,-0.364292882344361
+"All","adjusted","valerate/isovalerate","sugared drinks",105,469,-0.0632881184526598
+"All","adjusted","valerate/isovalerate","diet drinks",105,469,0.09482435641752
+"All","adjusted","valerate/isovalerate","fruit juice",105,469,-0.137497655029941
+"All","adjusted","valerate/isovalerate","water",105,469,0.167941715617438
+"All","adjusted","valerate/isovalerate","alcohol",105,469,-0.185528757959378
+"All","adjusted","valerate/isovalerate","yogurt",105,469,0.282048051742994
+"All","adjusted","valerate/isovalerate","dairy",105,469,0.0150192927396662
+"All","adjusted","valerate/isovalerate","probiotic",105,469,-0.599088391244912
+"All","adjusted","valerate/isovalerate","fruits",105,469,-0.106642635377862
+"All","adjusted","valerate/isovalerate","vegetables",105,469,-0.099739183440783
+"All","adjusted","valerate/isovalerate","beans",105,469,0.0230002737761889
+"All","adjusted","valerate/isovalerate","whole grain",105,469,0.00589225036482386
+"All","adjusted","valerate/isovalerate","starch",105,469,-0.0843506534091864
+"All","adjusted","valerate/isovalerate","eggs",105,469,0.016744295931175
+"All","adjusted","valerate/isovalerate","processed meat",105,469,-0.13331945042006
+"All","adjusted","valerate/isovalerate","red meat",105,469,0.0152499345266081
+"All","adjusted","valerate/isovalerate","white meat",105,469,-0.0487613574997404
+"All","adjusted","valerate/isovalerate","shellfish",105,469,-0.197832745654521
+"All","adjusted","valerate/isovalerate","fish",105,469,0.121918033020975
+"All","adjusted","valerate/isovalerate","sweets",105,469,0.045869627201288
+"All","adjusted","valerate/isovalerate","tea or coffee",105,469,-0.0545832126769534
+"All","adjusted","caproate","sugared drinks",105,469,-0.317572485106267
+"All","adjusted","caproate","diet drinks",105,469,-0.0593730153375818
+"All","adjusted","caproate","fruit juice",105,469,0.0822507581081765
+"All","adjusted","caproate","water",105,469,0.182798900738347
+"All","adjusted","caproate","alcohol",105,469,-0.165744294889272
+"All","adjusted","caproate","yogurt",105,469,0.353157669606222
+"All","adjusted","caproate","dairy",105,469,-0.0648530175500922
+"All","adjusted","caproate","probiotic",105,469,-0.00950414559166521
+"All","adjusted","caproate","fruits",105,469,0.353442628749412
+"All","adjusted","caproate","vegetables",105,469,0.00105046235348278
+"All","adjusted","caproate","beans",105,469,0.037691755378748
+"All","adjusted","caproate","whole grain",105,469,-0.122246723633219
+"All","adjusted","caproate","starch",105,469,0.0522723824593587
+"All","adjusted","caproate","eggs",105,469,0.00763061628562617
+"All","adjusted","caproate","processed meat",105,469,0.111987739403471
+"All","adjusted","caproate","red meat",105,469,-0.114495492919036
+"All","adjusted","caproate","white meat",105,469,-0.0171213203352518
+"All","adjusted","caproate","shellfish",105,469,-0.555092015641665
+"All","adjusted","caproate","fish",105,469,0.394315607339418
+"All","adjusted","caproate","sweets",105,469,0.274744478804124
+"All","adjusted","caproate","tea or coffee",105,469,-0.150175168872482
+"All","adjusted","lactate","sugared drinks",105,469,0.0103893289103721
+"All","adjusted","lactate","diet drinks",105,469,-0.0862748687477975
+"All","adjusted","lactate","fruit juice",105,469,0.108175020006796
+"All","adjusted","lactate","water",105,469,-0.337974391362461
+"All","adjusted","lactate","alcohol",105,469,-0.252486497147067
+"All","adjusted","lactate","yogurt",105,469,-0.122411859015103
+"All","adjusted","lactate","dairy",105,469,0.151267821555552
+"All","adjusted","lactate","probiotic",105,469,-0.133673769938919
+"All","adjusted","lactate","fruits",105,469,0.0319058028418072
+"All","adjusted","lactate","vegetables",105,469,-0.04146714615489
+"All","adjusted","lactate","beans",105,469,0.0256641515164514
+"All","adjusted","lactate","whole grain",105,469,0.342813139986874
+"All","adjusted","lactate","starch",105,469,-0.0234361225543502
+"All","adjusted","lactate","eggs",105,469,-0.109642929276177
+"All","adjusted","lactate","processed meat",105,469,-0.115313014644408
+"All","adjusted","lactate","red meat",105,469,0.214131147031655
+"All","adjusted","lactate","white meat",105,469,0.323511547777454
+"All","adjusted","lactate","shellfish",105,469,0.203523752728477
+"All","adjusted","lactate","fish",105,469,-0.0812997074052277
+"All","adjusted","lactate","sweets",105,469,0.00700813227212341
+"All","adjusted","lactate","tea or coffee",105,469,0.202897657551995
+"All","adjusted","succinate","sugared drinks",105,469,0.351809128346555
+"All","adjusted","succinate","diet drinks",105,469,-0.28706582261001
+"All","adjusted","succinate","fruit juice",105,469,0.304222750228017
+"All","adjusted","succinate","water",105,469,0.259993826045667
+"All","adjusted","succinate","alcohol",105,469,-0.0766750513912993
+"All","adjusted","succinate","yogurt",105,469,-0.363551681393485
+"All","adjusted","succinate","dairy",105,469,0.176485728921434
+"All","adjusted","succinate","probiotic",105,469,-0.10496423059359
+"All","adjusted","succinate","fruits",105,469,-0.173426885367009
+"All","adjusted","succinate","vegetables",105,469,0.0988140393575942
+"All","adjusted","succinate","beans",105,469,0.0755743137152329
+"All","adjusted","succinate","whole grain",105,469,-0.0916004982061753
+"All","adjusted","succinate","starch",105,469,-0.150296589830102
+"All","adjusted","succinate","eggs",105,469,-0.157633277254965
+"All","adjusted","succinate","processed meat",105,469,-0.378436694997967
+"All","adjusted","succinate","red meat",105,469,-0.0923627498661105
+"All","adjusted","succinate","white meat",105,469,-0.147084223704862
+"All","adjusted","succinate","shellfish",105,469,0.174634908845687
+"All","adjusted","succinate","fish",105,469,-0.389141778146883
+"All","adjusted","succinate","sweets",105,469,-0.117872335480888
+"All","adjusted","succinate","tea or coffee",105,469,-0.133455982122892

@@ -1,0 +1,5 @@
+set,visits,participants,items_used,items_left_out,largest_correlation,pair,vif_largest,vif_largest_item,vif_whole_grain,residual_degrees_of_freedom
+CD,242,50,21,,0.3192675151717991,starch and sweets,1.2653134395622,starch,1.112726512826365,171
+UC,138,30,20,shellfish,0.3280851510810514,processed_meat and tea_coffee_plain,1.5678344148737935,whole_grain,1.5678344148737935,88
+non-IBD,128,26,17,"water, probiotic, shellfish, fish",0.3565551834942488,tea_coffee_plain and red_meat,1.5834757766450487,red_meat,1.0777597050238454,85
+all three groups,508,106,21,,0.20047052347172498,vegetables and fruits,1.1945492296110831,dairy,1.08903480419096,381

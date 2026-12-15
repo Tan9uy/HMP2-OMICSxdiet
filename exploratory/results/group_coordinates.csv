@@ -1,0 +1,397 @@
+"pair","test","direction","genus","difference","standard_error","statistic","p_maxT"
+"CD against non-IBD","44 shifts","starting","Alistipes",-1.05843578386565,0.868137586145949,-1.21920280927419,1
+"CD against non-IBD","44 shifts","starting","Anaerostipes",0.535978419048178,1.22598675593829,0.437181247229685,1
+"CD against non-IBD","44 shifts","starting","Bacteroides",-0.608807142686562,0.682561410427277,-0.891944861496718,1
+"CD against non-IBD","44 shifts","starting","Bifidobacterium",1.50105102680832,1.08884779482846,1.37856827550888,0.999600079984003
+"CD against non-IBD","44 shifts","starting","Blautia",1.34312775555301,1.2578717549428,1.06777797519914,1
+"CD against non-IBD","44 shifts","starting","Clostridium",0.768875875568319,1.56969897686198,0.4898237731577,1
+"CD against non-IBD","44 shifts","starting","Collinsella",0.924443904984637,1.06445155252712,0.868469685435577,1
+"CD against non-IBD","44 shifts","starting","Dialister",-2.58695012463656,0.799894474277744,-3.23411425859945,0.0819836032793441
+"CD against non-IBD","44 shifts","starting","Dorea",0.855233347519775,0.981011154611115,0.87178758722555,1
+"CD against non-IBD","44 shifts","starting","Escherichia",1.77939159139601,1.03769132292407,1.71476001782681,0.974405118976205
+"CD against non-IBD","44 shifts","starting","Eubacterium",1.34450034199918,0.823725638488944,1.6322186407425,0.987002599480104
+"CD against non-IBD","44 shifts","starting","Faecalibacterium",-0.156980844189564,0.878272082657592,-0.178738283146324,1
+"CD against non-IBD","44 shifts","starting","Flavonifractor",-0.649390413807981,1.16900761116193,-0.555505719216422,1
+"CD against non-IBD","44 shifts","starting","Fusicatenibacter",0.00216171797976489,0.785839993909777,0.00275083731614336,1
+"CD against non-IBD","44 shifts","starting","Lachnoclostridium",-0.0632738077412999,1.16556898773627,-0.054285768072972,1
+"CD against non-IBD","44 shifts","starting","Lachnospiraceae_unclassified",-0.59144527043919,0.800185473826667,-0.739135225250673,1
+"CD against non-IBD","44 shifts","starting","Odoribacter",-1.05718870804557,1.24761815341503,-0.847365602329358,1
+"CD against non-IBD","44 shifts","starting","Parabacteroides",-0.889528286882127,0.749824564056293,-1.18631521228124,1
+"CD against non-IBD","44 shifts","starting","Roseburia",-0.356470640834348,0.80902688020826,-0.4406165599128,1
+"CD against non-IBD","44 shifts","starting","Ruminococcaceae_unclassified",-1.59251889177478,1.14038700457054,-1.39647232508976,0.999000199960008
+"CD against non-IBD","44 shifts","starting","Ruminococcus",0.425824471277284,1.00518679018621,0.423627205843402,1
+"CD against non-IBD","44 shifts","starting","Ruthenibacterium",0.130401462769162,1.25971075969449,0.103516987344609,1
+"CD against non-IBD","44 shifts","stopping","Alistipes",0.612983998570887,0.695309256355111,0.881599076911787,1
+"CD against non-IBD","44 shifts","stopping","Anaerostipes",-1.79515870440575,1.35497429619266,-1.32486550442319,1
+"CD against non-IBD","44 shifts","stopping","Bacteroides",-0.245516367616207,0.527601249662321,-0.465344552867045,1
+"CD against non-IBD","44 shifts","stopping","Bifidobacterium",0.534897422907872,1.02068144216834,0.524059124433117,1
+"CD against non-IBD","44 shifts","stopping","Blautia",-2.02770837941562,1.14728837482587,-1.76739207326438,0.963607278544291
+"CD against non-IBD","44 shifts","stopping","Clostridium",1.10193952426573,1.60043879491058,0.688523377319965,1
+"CD against non-IBD","44 shifts","stopping","Collinsella",-0.11207297410321,1.07976554331486,-0.103793804865405,1
+"CD against non-IBD","44 shifts","stopping","Dialister",-2.38522574342781,1.0357037541189,-2.30299999777156,0.653669266146771
+"CD against non-IBD","44 shifts","stopping","Dorea",1.71803674272242,1.2142795921014,1.41486092156851,0.998600279944011
+"CD against non-IBD","44 shifts","stopping","Escherichia",4.22081291025912,2.12907446808143,1.98246372944513,0.884223155368926
+"CD against non-IBD","44 shifts","stopping","Eubacterium",-0.430160634372253,0.639963647802799,-0.672164170338632,1
+"CD against non-IBD","44 shifts","stopping","Faecalibacterium",-0.38251130754111,0.998527841528057,-0.383075255023184,1
+"CD against non-IBD","44 shifts","stopping","Flavonifractor",1.0333516308659,1.61471297495478,0.639959947615358,1
+"CD against non-IBD","44 shifts","stopping","Fusicatenibacter",-0.871892440596564,1.2303142134116,-0.708674606122651,1
+"CD against non-IBD","44 shifts","stopping","Lachnoclostridium",1.49914481506022,1.59387391931227,0.940566751796201,1
+"CD against non-IBD","44 shifts","stopping","Lachnospiraceae_unclassified",-1.29299003353597,1.0931614360067,-1.18279879892144,1
+"CD against non-IBD","44 shifts","stopping","Odoribacter",0.347603427065368,0.53337789107804,0.651701978803072,1
+"CD against non-IBD","44 shifts","stopping","Parabacteroides",-0.626968101135081,0.685231114894829,-0.914973192995344,1
+"CD against non-IBD","44 shifts","stopping","Roseburia",-1.49677165307894,1.29161715342296,-1.15883537866642,1
+"CD against non-IBD","44 shifts","stopping","Ruminococcaceae_unclassified",-1.13299423235055,1.16397245509799,-0.973385776775245,1
+"CD against non-IBD","44 shifts","stopping","Ruminococcus",-1.77964375780238,1.30374686164785,-1.36502246728557,1
+"CD against non-IBD","44 shifts","stopping","Ruthenibacterium",3.51084385766391,1.79257270497839,1.95855032708771,0.896620675864827
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Alistipes",-1.67141978243654,0.989633176982931,-1.68892860638742,0.862227554489102
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Anaerostipes",2.33113712345392,1.89338911076909,1.23119812520049,0.993201359728054
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Bacteroides",-0.363290775070355,0.835753150370077,-0.434686695359136,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Bifidobacterium",0.96615360390045,1.4277195617298,0.676711050123789,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Blautia",3.37083613496863,1.78840648126018,1.88482661536398,0.725854829034193
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Clostridium",-0.333063648697412,2.10668508451594,-0.158098451043024,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Collinsella",1.03651687908785,1.41287841565008,0.733620718956867,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Dialister",-0.201724381208753,1.219543312551,-0.165409771947167,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Dorea",-0.862803395202648,1.63590556465652,-0.52741638260996,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Escherichia",-2.44142131886311,2.31274438327541,-1.05563820045061,0.999400119976005
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Eubacterium",1.77466097637143,0.900670057039775,1.97037856704617,0.66126774645071
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Faecalibacterium",0.225530463351545,1.25768645975859,0.179321691508737,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Flavonifractor",-1.68274204467388,1.85467257518172,-0.907298715251131,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Fusicatenibacter",0.874054158576329,1.39444625261649,0.626810934402302,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Lachnoclostridium",-1.56241862280152,2.01058817975347,-0.777095299044829,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",0.701544763096776,1.35118016568329,0.519208896721783,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Odoribacter",-1.40479213511094,1.24705224654476,-1.12649020039316,0.997800439912018
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Parabacteroides",-0.262560185747046,1.06590980044756,-0.246324956986794,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Roseburia",1.14030101224459,1.49804522168772,0.76119265008563,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",-0.459524659424228,1.53055410357164,-0.300234182086016,1
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Ruminococcus",2.20546822907966,1.64809346355513,1.33819366307188,0.983603279344131
+"CD against non-IBD","22 starting-minus-stopping differences","difference","Ruthenibacterium",-3.38044239489475,2.08727907157838,-1.61954500522946,0.903219356128774
+"CD against UC","44 shifts","starting","Alistipes",-0.763385379474322,1.66672071676546,-0.458016374186428,1
+"CD against UC","44 shifts","starting","Anaerostipes",-1.55539582983306,1.21138217014853,-1.28398441727299,1
+"CD against UC","44 shifts","starting","Bacteroides",0.105223410595382,0.616062456173884,0.170799907608202,1
+"CD against UC","44 shifts","starting","Bifidobacterium",1.68060051169147,1.57996276998477,1.06369627412655,1
+"CD against UC","44 shifts","starting","Blautia",1.39366856290272,0.87139243685957,1.59935811231664,0.992801439712058
+"CD against UC","44 shifts","starting","Clostridium",0.899069378591248,2.07140385439527,0.434038672219099,1
+"CD against UC","44 shifts","starting","Collinsella",2.06863806900899,0.886655409043471,2.33308007587824,0.632673465306939
+"CD against UC","44 shifts","starting","Dialister",-2.44598736428928,1.25582580841184,-1.94771229250541,0.907218556288742
+"CD against UC","44 shifts","starting","Dorea",1.05832184218473,0.951484396745264,1.11228502096821,1
+"CD against UC","44 shifts","starting","Escherichia",3.96143606185424,1.55257031650419,2.55153407207598,0.439512097580484
+"CD against UC","44 shifts","starting","Eubacterium",-0.277346386186561,1.06026873423316,-0.261581217319544,1
+"CD against UC","44 shifts","starting","Faecalibacterium",0.457227264470838,0.968899891958057,0.471903514765415,1
+"CD against UC","44 shifts","starting","Flavonifractor",-1.04320124429906,0.803923631043015,-1.29763724316152,0.999800039992002
+"CD against UC","44 shifts","starting","Fusicatenibacter",-0.881942896772643,0.891523586072999,-0.989253577302921,1
+"CD against UC","44 shifts","starting","Lachnoclostridium",1.72401195799432,1.27851192320818,1.34845199852985,0.999800039992002
+"CD against UC","44 shifts","starting","Lachnospiraceae_unclassified",-0.000893375196587054,0.885761157027987,-0.00100859604138052,1
+"CD against UC","44 shifts","starting","Odoribacter",1.42970819031063,0.973757892226008,1.468237846106,0.998200359928014
+"CD against UC","44 shifts","starting","Parabacteroides",-0.104837310872777,0.724800021048644,-0.144643084751981,1
+"CD against UC","44 shifts","starting","Roseburia",-3.00103153308473,1.75733049281953,-1.70772176625112,0.982403519296141
+"CD against UC","44 shifts","starting","Ruminococcaceae_unclassified",-2.800367147285,1.29418531143952,-2.16380693130426,0.776644671065787
+"CD against UC","44 shifts","starting","Ruminococcus",-0.993529054346901,1.13994290409444,-0.871560365680029,1
+"CD against UC","44 shifts","starting","Ruthenibacterium",-0.909987727963643,1.30324765258219,-0.698246205286188,1
+"CD against UC","44 shifts","stopping","Alistipes",1.29160622763068,1.12258825527153,1.15056096620062,1
+"CD against UC","44 shifts","stopping","Anaerostipes",0.279447628238372,1.57087930608478,0.177892488083543,1
+"CD against UC","44 shifts","stopping","Bacteroides",-1.44248915901948,0.943918870283945,-1.52819188643358,0.997600479904019
+"CD against UC","44 shifts","stopping","Bifidobacterium",-0.364681159091392,1.36253666774425,-0.267648693590861,1
+"CD against UC","44 shifts","stopping","Blautia",-2.12122463954707,1.3852487507116,-1.53129511104587,0.997200559888022
+"CD against UC","44 shifts","stopping","Clostridium",0.273157130281659,1.64657477228606,0.165894154871823,1
+"CD against UC","44 shifts","stopping","Collinsella",-0.970621694882125,1.19435123144373,-0.812676932319851,1
+"CD against UC","44 shifts","stopping","Dialister",-1.48552167038763,1.07577486663345,-1.38088527299067,0.999600079984003
+"CD against UC","44 shifts","stopping","Dorea",3.11412237477272,2.18763725650529,1.42350948061082,0.999000199960008
+"CD against UC","44 shifts","stopping","Escherichia",3.69690112975245,2.77694910040516,1.33128155975673,0.999800039992002
+"CD against UC","44 shifts","stopping","Eubacterium",0.429741622382985,1.46086457045223,0.294169378240143,1
+"CD against UC","44 shifts","stopping","Faecalibacterium",2.70229556549272,1.41512219343831,1.90958461256761,0.9250149970006
+"CD against UC","44 shifts","stopping","Flavonifractor",-0.600830901730477,1.57377330960804,-0.381777285243271,1
+"CD against UC","44 shifts","stopping","Fusicatenibacter",2.13382654280954,1.63880321682615,1.30206392134261,0.999800039992002
+"CD against UC","44 shifts","stopping","Lachnoclostridium",-2.36320767157483,2.32179669072727,-1.01783574807086,1
+"CD against UC","44 shifts","stopping","Lachnospiraceae_unclassified",-1.51831020328606,1.81488579384211,-0.836587188261473,1
+"CD against UC","44 shifts","stopping","Odoribacter",-0.206061837137146,0.686652466179462,-0.300096260170265,1
+"CD against UC","44 shifts","stopping","Parabacteroides",-2.57123158723231,1.23184003254589,-2.08730965003487,0.83123375324935
+"CD against UC","44 shifts","stopping","Roseburia",0.808710199200275,1.77735335687724,0.455008114211547,1
+"CD against UC","44 shifts","stopping","Ruminococcaceae_unclassified",-3.88566449324852,1.70072284735529,-2.28471352595217,0.675864827034593
+"CD against UC","44 shifts","stopping","Ruminococcus",3.10136230036021,1.91058313232679,1.62325430800974,0.99120175964807
+"CD against UC","44 shifts","stopping","Ruthenibacterium",-0.301325703784572,1.76174533700626,-0.171038173029375,1
+"CD against UC","22 starting-minus-stopping differences","difference","Alistipes",-2.054991607105,2.07345296746992,-0.991096320652284,1
+"CD against UC","22 starting-minus-stopping differences","difference","Anaerostipes",-1.83484345807143,1.94574457426125,-0.943003250448776,1
+"CD against UC","22 starting-minus-stopping differences","difference","Bacteroides",1.54771256961486,1.05918098521519,1.46123522912414,0.962607478504299
+"CD against UC","22 starting-minus-stopping differences","difference","Bifidobacterium",2.04528167078286,2.09092992752439,0.978168442595504,1
+"CD against UC","22 starting-minus-stopping differences","difference","Blautia",3.51489320244979,1.75985070575792,1.99726783127096,0.656868626274745
+"CD against UC","22 starting-minus-stopping differences","difference","Clostridium",0.625912248309589,2.62738508376916,0.238226308041483,1
+"CD against UC","22 starting-minus-stopping differences","difference","Collinsella",3.03925976389112,1.40953487777071,2.15621465763085,0.527094581083783
+"CD against UC","22 starting-minus-stopping differences","difference","Dialister",-0.960465693901651,1.53976424309446,-0.623774514968218,1
+"CD against UC","22 starting-minus-stopping differences","difference","Dorea",-2.055800532588,2.45677120998433,-0.836789573336424,1
+"CD against UC","22 starting-minus-stopping differences","difference","Escherichia",0.264534932101788,3.03666048193969,0.0871137664796869,1
+"CD against UC","22 starting-minus-stopping differences","difference","Eubacterium",-0.707088008569545,1.85571680911228,-0.381032280947972,1
+"CD against UC","22 starting-minus-stopping differences","difference","Faecalibacterium",-2.24506830102188,1.85332129659299,-1.21137565577488,0.996600679864027
+"CD against UC","22 starting-minus-stopping differences","difference","Flavonifractor",-0.442370342568581,1.86296781201805,-0.237454635402093,1
+"CD against UC","22 starting-minus-stopping differences","difference","Fusicatenibacter",-3.01576943958219,1.87179416252529,-1.61116510562974,0.914817036592681
+"CD against UC","22 starting-minus-stopping differences","difference","Lachnoclostridium",4.08721962956915,2.7709321501697,1.47503417913673,0.959608078384323
+"CD against UC","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",1.51741682808948,1.96012094034785,0.774144491217052,1
+"CD against UC","22 starting-minus-stopping differences","difference","Odoribacter",1.63577002744777,1.19211141668517,1.37216203498516,0.982403519296141
+"CD against UC","22 starting-minus-stopping differences","difference","Parabacteroides",2.46639427635953,1.4537153369611,1.6966143327038,0.872225554889022
+"CD against UC","22 starting-minus-stopping differences","difference","Roseburia",-3.809741732285,2.47222917983754,-1.54101479076279,0.943011397720456
+"CD against UC","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",1.08529734596352,1.85553782751321,0.584896373370105,1
+"CD against UC","22 starting-minus-stopping differences","difference","Ruminococcus",-4.09489135470711,2.26849611537783,-1.80511279122252,0.810237952409518
+"CD against UC","22 starting-minus-stopping differences","difference","Ruthenibacterium",-0.608662024179072,2.15266123806205,-0.282748633838469,1
+"UC against non-IBD","44 shifts","starting","Alistipes",-0.29505040439133,1.59999109555142,-0.184407529024182,1
+"UC against non-IBD","44 shifts","starting","Anaerostipes",2.09137424888124,1.47370080529405,1.41913083128427,0.998600279944011
+"UC against non-IBD","44 shifts","starting","Bacteroides",-0.714030553281944,0.777012189436637,-0.918943824806201,1
+"UC against non-IBD","44 shifts","starting","Bifidobacterium",-0.179549484883144,1.62364371353154,-0.110584288527568,1
+"UC against non-IBD","44 shifts","starting","Blautia",-0.0505408073497055,1.25325994827394,-0.0403274734976676,1
+"UC against non-IBD","44 shifts","starting","Clostridium",-0.13019350302293,2.07699713462769,-0.0626835255823629,1
+"UC against non-IBD","44 shifts","starting","Collinsella",-1.14419416402436,1.0110787475505,-1.13165682376012,1
+"UC against non-IBD","44 shifts","starting","Dialister",-0.140962760347283,1.25934935622298,-0.111933007033137,1
+"UC against non-IBD","44 shifts","starting","Dorea",-0.203088494664952,0.882805296738174,-0.230049021472041,1
+"UC against non-IBD","44 shifts","starting","Escherichia",-2.18204447045823,1.57745058351816,-1.38327279044879,0.99880023995201
+"UC against non-IBD","44 shifts","starting","Eubacterium",1.62184672818574,1.00594625164415,1.61225982554727,0.989802039592082
+"UC against non-IBD","44 shifts","starting","Faecalibacterium",-0.614208108660403,0.784312715064986,-0.78311634742465,1
+"UC against non-IBD","44 shifts","starting","Flavonifractor",0.393810830491077,1.20240687268472,0.327518778740662,1
+"UC against non-IBD","44 shifts","starting","Fusicatenibacter",0.884104614752408,0.867579891392559,1.01904691835737,1
+"UC against non-IBD","44 shifts","starting","Lachnoclostridium",-1.78728576573562,1.34348374566875,-1.33033672457716,0.999200159968006
+"UC against non-IBD","44 shifts","starting","Lachnospiraceae_unclassified",-0.590551895242603,0.825397830426033,-0.715475463435355,1
+"UC against non-IBD","44 shifts","starting","Odoribacter",-2.4868968983562,1.44994657493708,-1.71516450422604,0.975204959008198
+"UC against non-IBD","44 shifts","starting","Parabacteroides",-0.78469097600935,0.624198787006002,-1.25711711131827,0.999600079984003
+"UC against non-IBD","44 shifts","starting","Roseburia",2.64456089225038,1.70219887806781,1.55361451962197,0.993401319736053
+"UC against non-IBD","44 shifts","starting","Ruminococcaceae_unclassified",1.20784825551022,1.23522216100828,0.977838880840901,1
+"UC against non-IBD","44 shifts","starting","Ruminococcus",1.41935352562418,1.13235528206832,1.25345247035157,0.999600079984003
+"UC against non-IBD","44 shifts","starting","Ruthenibacterium",1.04038919073281,1.37977243871907,0.754029549755801,1
+"UC against non-IBD","44 shifts","stopping","Alistipes",-0.678622229059789,1.10208343665774,-0.615763023458397,1
+"UC against non-IBD","44 shifts","stopping","Anaerostipes",-2.07460633264412,1.51288114042572,-1.37129499285075,0.99880023995201
+"UC against non-IBD","44 shifts","stopping","Bacteroides",1.19697279140327,0.930467148499906,1.28642133506059,0.999400119976005
+"UC against non-IBD","44 shifts","stopping","Bifidobacterium",0.899578581999264,1.24278706471248,0.723839672572855,1
+"UC against non-IBD","44 shifts","stopping","Blautia",0.0935162601314483,1.46726848529084,0.0637349340416808,1
+"UC against non-IBD","44 shifts","stopping","Clostridium",0.828782393984071,1.90444283490968,0.435183655183527,1
+"UC against non-IBD","44 shifts","stopping","Collinsella",0.858548720778915,0.832268757615583,1.0315762942233,1
+"UC against non-IBD","44 shifts","stopping","Dialister",-0.899704073040181,0.912245100928237,-0.986252567566222,1
+"UC against non-IBD","44 shifts","stopping","Dorea",-1.3960856320503,2.04450520719892,-0.682847677342438,1
+"UC against non-IBD","44 shifts","stopping","Escherichia",0.523911780506674,2.79746418724064,0.187280960698714,1
+"UC against non-IBD","44 shifts","stopping","Eubacterium",-0.859902256755237,1.48699854848808,-0.578280495047928,1
+"UC against non-IBD","44 shifts","stopping","Faecalibacterium",-3.08480687303383,1.35145780697137,-2.28257727109285,0.658468306338732
+"UC against non-IBD","44 shifts","stopping","Flavonifractor",1.63418253259637,1.98255883383451,0.824279463846058,1
+"UC against non-IBD","44 shifts","stopping","Fusicatenibacter",-3.00571898340611,1.70995404366914,-1.75777764000989,0.96620675864827
+"UC against non-IBD","44 shifts","stopping","Lachnoclostridium",3.86235248663505,2.39045343271414,1.61574052595105,0.989602079584083
+"UC against non-IBD","44 shifts","stopping","Lachnospiraceae_unclassified",0.225320169750098,1.95302615068757,0.115369765873731,1
+"UC against non-IBD","44 shifts","stopping","Odoribacter",0.553665264202513,0.72154755130561,0.767330251763283,1
+"UC against non-IBD","44 shifts","stopping","Parabacteroides",1.94426348609723,1.22611151002438,1.58571505952062,0.99120175964807
+"UC against non-IBD","44 shifts","stopping","Roseburia",-2.30548185227922,1.89859765017943,-1.2143077560753,0.999600079984003
+"UC against non-IBD","44 shifts","stopping","Ruminococcaceae_unclassified",2.75267026089797,1.66834892364555,1.64993678593507,0.984603079384123
+"UC against non-IBD","44 shifts","stopping","Ruminococcus",-4.88100605816258,1.94864251267213,-2.50482375624114,0.470305938812238
+"UC against non-IBD","44 shifts","stopping","Ruthenibacterium",3.81216956144849,1.92045626819915,1.98503325723904,0.883223355328934
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Alistipes",0.383571824668459,1.94584423426683,0.197123602143305,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Anaerostipes",4.16598058152536,2.13204685833302,1.95398171726047,0.657068586282743
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Bacteroides",-1.91100334468521,1.13158957110099,-1.68877779849621,0.856428714257149
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Bifidobacterium",-1.07912806688241,1.96952996543952,-0.547911474218971,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Blautia",-0.144057067481154,2.03251975835061,-0.0708760969674686,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Clostridium",-0.958975897007001,2.66658293315546,-0.359627253697379,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Collinsella",-2.00274288480327,1.21385814999739,-1.6498986185557,0.878624275144971
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Dialister",0.758741312692898,1.2891909959413,0.588540654628841,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Dorea",1.19299713738535,2.15886208393187,0.552604608819004,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Escherichia",-2.7059562509649,2.9822784172634,-0.907345281815754,0.999600079984003
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Eubacterium",2.48174898494097,1.84201274898791,1.34730282746662,0.982203559288142
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Faecalibacterium",2.47059876437343,1.78433545639409,1.38460442262701,0.974805038992202
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Flavonifractor",-1.2403717021053,2.22837064116924,-0.556627196207569,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Fusicatenibacter",3.88982359815852,1.78094569875975,2.18413374471068,0.461107778444311
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Lachnoclostridium",-5.64963825237067,2.84226744866,-1.98772225148418,0.629474105178964
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",-0.8158720649927,2.1064308948332,-0.387324391696841,1
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Odoribacter",-3.04056216255871,1.57710402587985,-1.92794014387378,0.681863627274545
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Parabacteroides",-2.72895446210658,1.4174734195872,-1.92522443412117,0.684863027394521
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Roseburia",4.95004274452959,2.50433197653422,1.97659207761266,0.638872225554889
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",-1.54482200538775,1.72300647400063,-0.896585142713273,0.999600079984003
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Ruminococcus",6.30035958378677,2.29373813609905,2.74676497924116,0.134173165366927
+"UC against non-IBD","22 starting-minus-stopping differences","difference","Ruthenibacterium",-2.77178037071568,2.33292090791544,-1.1881158771012,0.99500099980004
+"CD against UC and non-IBD together","44 shifts","starting","Alistipes",-0.9347049691209,0.979359753058563,-0.954404105541192,1
+"CD against UC and non-IBD together","44 shifts","starting","Anaerostipes",-0.341049491772986,0.988516546253151,-0.345011414392295,1
+"CD against UC and non-IBD together","44 shifts","starting","Bacteroides",-0.309374975181231,0.530945536628993,-0.582686836667791,1
+"CD against UC and non-IBD together","44 shifts","starting","Bifidobacterium",1.5763459720819,1.03546601616173,1.52235413570125,0.99500099980004
+"CD against UC and non-IBD together","44 shifts","starting","Blautia",1.36432228766741,0.917589009312924,1.48685552444551,0.997000599880024
+"CD against UC and non-IBD together","44 shifts","starting","Clostridium",0.823473151029547,1.4644847209538,0.562295488131301,1
+"CD against UC and non-IBD together","44 shifts","starting","Collinsella",1.40426726409163,0.860807954197994,1.63133630125429,0.987602479504099
+"CD against UC and non-IBD together","44 shifts","starting","Dialister",-2.52783670900706,0.796236034055631,-3.17473286926178,0.0763847230553889
+"CD against UC and non-IBD together","44 shifts","starting","Dorea",0.940399490443787,0.861798016223837,1.09120637636689,1
+"CD against UC and non-IBD together","44 shifts","starting","Escherichia",2.69444249836236,1.02402597456752,2.63122475921601,0.332333533293341
+"CD against UC and non-IBD together","44 shifts","starting","Eubacterium",0.664371068889028,0.795074350222619,0.835608731061448,1
+"CD against UC and non-IBD together","44 shifts","starting","Faecalibacterium",0.100590298151895,0.830570412366269,0.121109898274989,1
+"CD against UC and non-IBD together","44 shifts","starting","Flavonifractor",-0.814536891110691,0.837857290350758,-0.972166621322463,1
+"CD against UC and non-IBD together","44 shifts","starting","Fusicatenibacter",-0.368591830142212,0.713330169923649,-0.516719810381306,1
+"CD against UC and non-IBD together","44 shifts","starting","Lachnoclostridium",0.686233126276863,1.02278518737583,0.670945507176864,1
+"CD against UC and non-IBD together","44 shifts","starting","Lachnospiraceae_unclassified",-0.343794475660034,0.729527975893725,-0.47125605462746,1
+"CD against UC and non-IBD together","44 shifts","starting","Odoribacter",-0.0142964603478096,0.907005430794757,-0.0157622654312912,1
+"CD against UC and non-IBD together","44 shifts","starting","Parabacteroides",-0.560464329200786,0.673591233148083,-0.832054073182354,1
+"CD against UC and non-IBD together","44 shifts","starting","Roseburia",-1.46548004726193,1.0014107894892,-1.46341547608993,0.997600479904019
+"CD against UC and non-IBD together","44 shifts","starting","Ruminococcaceae_unclassified",-2.09903590215003,1.04184436800473,-2.0147307665251,0.851829634073185
+"CD against UC and non-IBD together","44 shifts","starting","Ruminococcus",-0.169388297532859,0.908487304227013,-0.186450924239368,1
+"CD against UC and non-IBD together","44 shifts","starting","Ruthenibacterium",-0.305890778505885,1.07862690657998,-0.28359275727302,1
+"CD against UC and non-IBD together","44 shifts","stopping","Alistipes",0.893793196802523,0.709729083941432,1.25934418783982,0.999200159968006
+"CD against UC and non-IBD together","44 shifts","stopping","Anaerostipes",-0.93670091158749,1.24884594680418,-0.750053210313507,1
+"CD against UC and non-IBD together","44 shifts","stopping","Bacteroides",-0.740815453714111,0.571633182497807,-1.29596299934347,0.999000199960008
+"CD against UC and non-IBD together","44 shifts","stopping","Bifidobacterium",0.162658009666797,0.998945861848534,0.16282965461792,1
+"CD against UC and non-IBD together","44 shifts","stopping","Blautia",-2.06640476291829,1.01234656477678,-2.04120291885806,0.83623275344931
+"CD against UC and non-IBD together","44 shifts","stopping","Clostridium",0.75899508537577,1.31078241994128,0.579039719963417,1
+"CD against UC and non-IBD together","44 shifts","stopping","Collinsella",-0.467334513735865,1.05170582651569,-0.444358585788336,1
+"CD against UC and non-IBD together","44 shifts","stopping","Dialister",-2.01293440285946,0.951647469232843,-2.11521016756568,0.778844231153769
+"CD against UC and non-IBD together","44 shifts","stopping","Dorea",2.29572734908806,1.34588161212049,1.70574241331008,0.976804639072186
+"CD against UC and non-IBD together","44 shifts","stopping","Escherichia",4.00402182867015,1.97090926372257,2.03156071279889,0.842031593681264
+"CD against UC and non-IBD together","44 shifts","stopping","Eubacterium",-0.0743390108873271,0.757668087639409,-0.0981155364731511,1
+"CD against UC and non-IBD together","44 shifts","stopping","Faecalibacterium",0.89396050199013,1.0181906538919,0.877989302468146,1
+"CD against UC and non-IBD together","44 shifts","stopping","Flavonifractor",0.35713816910188,1.26053291972357,0.283323159208089,1
+"CD against UC and non-IBD together","44 shifts","stopping","Fusicatenibacter",0.371853345640446,1.15858496513515,0.320954748102629,1
+"CD against UC and non-IBD together","44 shifts","stopping","Lachnoclostridium",-0.0990700069956625,1.55354488750483,-0.0637702893508152,1
+"CD against UC and non-IBD together","44 shifts","stopping","Lachnospiraceae_unclassified",-1.38622596584635,1.05149371062938,-1.31833975974674,0.999000199960008
+"CD against UC and non-IBD together","44 shifts","stopping","Odoribacter",0.1185005591195,0.483454128910225,0.245112311661537,1
+"CD against UC and non-IBD together","44 shifts","stopping","Parabacteroides",-1.43149092296842,0.747134479981717,-1.91597491659526,0.903019396120776
+"CD against UC and non-IBD together","44 shifts","stopping","Roseburia",-0.542779162480644,1.19396805738661,-0.454601075064514,1
+"CD against UC and non-IBD together","44 shifts","stopping","Ruminococcaceae_unclassified",-2.27203020237729,1.1651002558549,-1.95007270057646,0.888822235552889
+"CD against UC and non-IBD together","44 shifts","stopping","Ruminococcus",0.240082886954552,1.32638749807881,0.181005088861511,1
+"CD against UC and non-IBD together","44 shifts","stopping","Ruthenibacterium",1.93339438396109,1.53860191487625,1.25659169228097,0.999200159968006
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Alistipes",-1.82849816592342,1.19549750782299,-1.52948722515794,0.93001399720056
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Anaerostipes",0.595651419814504,1.62957040320672,0.365526655762992,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Bacteroides",0.43144047853288,0.768941570362254,0.561083566244995,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Bifidobacterium",1.4136879624151,1.42885232114634,0.989387035660151,0.999400119976005
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Blautia",3.43072705058569,1.4535620946376,2.36022049779788,0.341531693661268
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Clostridium",0.0644780656537768,1.92436972923046,0.0335060693765751,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Collinsella",1.87160177782749,1.29222141005824,1.44835998170247,0.95880823835233
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Dialister",-0.514902306147598,1.20129281068963,-0.428623480941344,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Dorea",-1.35532785864428,1.70566864665869,-0.794602082473222,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Escherichia",-1.30957933030779,2.19412485153399,-0.596857252399389,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Eubacterium",0.738710079776355,1.03432171197697,0.714197595605341,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Faecalibacterium",-0.793370203838235,1.25702088868054,-0.631151169389883,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Flavonifractor",-1.17167506021257,1.47884215001218,-0.792292172766997,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Fusicatenibacter",-0.740445175782659,1.3694737897171,-0.540678603228775,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Lachnoclostridium",0.785303133272526,1.91940207688033,0.409139462091708,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",1.04243149018632,1.24685797297787,0.836046697200544,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Odoribacter",-0.13279701946731,0.972479306457938,-0.136555110823896,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Parabacteroides",0.87102659376763,1.03270515587763,0.843441701448079,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Roseburia",-0.922700884781282,1.54084400790113,-0.598828226640635,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",0.172994300227263,1.42803092594411,0.121141844398707,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Ruminococcus",-0.409471184487411,1.62238891942206,-0.25238780885737,1
+"CD against UC and non-IBD together","22 starting-minus-stopping differences","difference","Ruthenibacterium",-2.23928516246698,1.7827486271025,-1.25608575904865,0.99000199960008
+"UC against CD and non-IBD together","44 shifts","starting","Alistipes",0.358026994164072,1.58690329939805,0.225613617603467,1
+"UC against CD and non-IBD together","44 shifts","starting","Anaerostipes",1.76066416053236,1.17293351798976,1.501077540652,0.99880023995201
+"UC against CD and non-IBD together","44 shifts","starting","Bacteroides",-0.338383592900873,0.595668208304604,-0.56807395154424,1
+"UC against CD and non-IBD together","44 shifts","starting","Bifidobacterium",-1.10572990567977,1.50837571859699,-0.733060000931506,1
+"UC against CD and non-IBD together","44 shifts","starting","Blautia",-0.879279209712204,0.835041970431645,-1.05297606688882,1
+"UC against CD and non-IBD together","44 shifts","starting","Clostridium",-0.604606277309765,1.92554725114685,-0.313991919413904,1
+"UC against CD and non-IBD together","44 shifts","starting","Collinsella",-1.71459572241913,0.77936447463897,-2.1999921451557,0.726654669066187
+"UC against CD and non-IBD together","44 shifts","starting","Dialister",1.45524050804549,1.20846543541549,1.20420532139188,1
+"UC against CD and non-IBD together","44 shifts","starting","Dorea",-0.730785666538855,0.79276262585717,-0.921821542417817,1
+"UC against CD and non-IBD together","44 shifts","starting","Escherichia",-3.27996694174513,1.48208563753341,-2.21307518181195,0.717056588682264
+"UC against CD and non-IBD together","44 shifts","starting","Eubacterium",0.79226141078199,0.96262391865086,0.823022777049175,1
+"UC against CD and non-IBD together","44 shifts","starting","Faecalibacterium",-0.51734758777748,0.792914749387553,-0.652463065136673,1
+"UC against CD and non-IBD together","44 shifts","starting","Flavonifractor",0.794498532627917,0.790377018516343,1.00521461785328,1
+"UC against CD and non-IBD together","44 shifts","starting","Fusicatenibacter",0.882770788764893,0.79346179358973,1.11255613804808,1
+"UC against CD and non-IBD together","44 shifts","starting","Lachnoclostridium",-1.74824448010801,1.17125709118181,-1.49262232286168,0.99880023995201
+"UC against CD and non-IBD together","44 shifts","starting","Lachnospiraceae_unclassified",-0.225617579439698,0.769555859344116,-0.293178950819749,1
+"UC against CD and non-IBD together","44 shifts","starting","Odoribacter",-1.83458897211531,1.0100191437177,-1.81639029668538,0.955208958208358
+"UC against CD and non-IBD together","44 shifts","starting","Parabacteroides",-0.235833096869314,0.584531625945773,-0.4034565221133,1
+"UC against CD and non-IBD together","44 shifts","starting","Roseburia",2.86451086212689,1.6904991842181,1.69447633507839,0.983003399320136
+"UC against CD and non-IBD together","44 shifts","starting","Ruminococcaceae_unclassified",2.19046629511593,1.147533520764,1.90884732818748,0.923215356928614
+"UC against CD and non-IBD together","44 shifts","starting","Ruminococcus",1.15661076675097,1.02461896091423,1.12882038189003,1
+"UC against CD and non-IBD together","44 shifts","starting","Ruthenibacterium",0.959928713705025,1.18069256464317,0.813021731863907,1
+"UC against CD and non-IBD together","44 shifts","stopping","Alistipes",-1.01737654405949,1.05808922455305,-0.961522450518519,1
+"UC against CD and non-IBD together","44 shifts","stopping","Anaerostipes",-1.08254494336726,1.39391934528663,-0.776619498845292,1
+"UC against CD and non-IBD together","44 shifts","stopping","Bacteroides",1.33265288929644,0.899681117173763,1.48125026062879,0.99880023995201
+"UC against CD and non-IBD together","44 shifts","stopping","Bifidobacterium",0.603977374602809,1.20595278780625,0.500830033074102,1
+"UC against CD and non-IBD together","44 shifts","stopping","Blautia",1.21409194349271,1.31028174229266,0.926588461324628,1
+"UC against CD and non-IBD together","44 shifts","stopping","Clostridium",0.219815814784589,1.57435824831172,0.139622487461358,1
+"UC against CD and non-IBD together","44 shifts","stopping","Collinsella",0.9204837854149,0.89568079409474,1.02769177533301,1
+"UC against CD and non-IBD together","44 shifts","stopping","Dialister",0.418446995696241,0.881759881370289,0.474558895836764,1
+"UC against CD and non-IBD together","44 shifts","stopping","Dorea",-2.34552698987059,2.03963158846408,-1.14997581089478,1
+"UC against CD and non-IBD together","44 shifts","stopping","Escherichia",-1.80864272253126,2.59435448659049,-0.697145564293407,1
+"UC against CD and non-IBD together","44 shifts","stopping","Eubacterium",-0.622181906181098,1.43730171729368,-0.432881905514323,1
+"UC against CD and non-IBD together","44 shifts","stopping","Faecalibacterium",-2.87341904518216,1.29289889435268,-2.22246229595611,0.708058388322336
+"UC against CD and non-IBD together","44 shifts","stopping","Flavonifractor",1.06311978922312,1.57233828369587,0.676139352610681,1
+"UC against CD and non-IBD together","44 shifts","stopping","Fusicatenibacter",-2.52388368728695,1.5533863439483,-1.62476237615937,0.992801439712058
+"UC against CD and non-IBD together","44 shifts","stopping","Lachnoclostridium",3.03387772041756,2.21482434455549,1.36980511699516,0.999600079984003
+"UC against CD and non-IBD together","44 shifts","stopping","Lachnospiraceae_unclassified",0.93986729354629,1.79844706953825,0.52259936334273,1
+"UC against CD and non-IBD together","44 shifts","stopping","Odoribacter",0.361568633455863,0.649651022712381,0.556558245604332,1
+"UC against CD and non-IBD together","44 shifts","stopping","Parabacteroides",2.29074585777714,1.18090436809912,1.93982334188882,0.908618276344731
+"UC against CD and non-IBD together","44 shifts","stopping","Roseburia",-1.47831857031454,1.717482648942,-0.8607473101549,1
+"UC against CD and non-IBD together","44 shifts","stopping","Ruminococcaceae_unclassified",3.37879865246011,1.58374027828343,2.13342976673062,0.784443111377724
+"UC against CD and non-IBD together","44 shifts","stopping","Ruminococcus",-3.89751871832443,1.81813409882296,-2.14369155765113,0.774445110977804
+"UC against CD and non-IBD together","44 shifts","stopping","Ruthenibacterium",1.87196637695001,1.62223712808843,1.15394127315767,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Alistipes",1.37540353822356,1.96604451355779,0.699579042457489,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Anaerostipes",2.84320910389962,1.79435812960855,1.58452711138544,0.921815636872625
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Bacteroides",-1.67103648219731,1.00479685238217,-1.66305903351072,0.888622275544891
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Bifidobacterium",-1.70970728028258,1.91279342099992,-0.893827457535285,0.999800039992002
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Blautia",-2.09337115320491,1.66830273628782,-1.25479093672346,0.989602079584083
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Clostridium",-0.824422092094353,2.43327324923206,-0.338811965468547,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Collinsella",-2.63507950783403,1.11774603454322,-2.35749394441903,0.360927814437113
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Dialister",1.03679351234925,1.30569624026665,0.794054145501342,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Dorea",1.61474132333173,2.19108815231053,0.736958630180609,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Escherichia",-1.47132421921387,2.7895492558387,-0.527441562874106,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Eubacterium",1.41444331696309,1.80218722351447,0.78484815479091,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Faecalibacterium",2.35607145740468,1.7154296543041,1.37345851022989,0.975404919016197
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Flavonifractor",-0.268621256595199,1.79987585982925,-0.149244324339503,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Fusicatenibacter",3.40665447605185,1.69903123060098,2.00505700819099,0.646670665866827
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Lachnoclostridium",-4.78212220052557,2.61832665558813,-1.82640397076484,0.788442311537693
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",-1.16548487298599,1.91002603841038,-0.610193185615396,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Odoribacter",-2.19615760557118,1.21082062472132,-1.81377617851252,0.796640671865627
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Parabacteroides",-2.52657895464645,1.34136511768084,-1.88358778780143,0.741451709658068
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Roseburia",4.34282943244143,2.37378593814858,1.82949496946999,0.785442911417716
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",-1.18833235734418,1.63756847786006,-0.725668803112934,1
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Ruminococcus",5.0541294850754,2.13184650994798,2.37077550447041,0.350329934013197
+"UC against CD and non-IBD together","22 starting-minus-stopping differences","difference","Ruthenibacterium",-0.912037663244982,1.98480452089438,-0.459510069452083,1
+"non-IBD against CD and UC together","44 shifts","starting","Alistipes",0.822149833075981,0.841197765081262,0.977356178539727,1
+"non-IBD against CD and UC together","44 shifts","starting","Anaerostipes",-1.01741046161555,1.18379820978745,-0.859445852514194,1
+"non-IBD against CD and UC together","44 shifts","starting","Bacteroides",0.641376293585133,0.652323827467492,0.983217639121261,1
+"non-IBD against CD and UC together","44 shifts","starting","Bifidobacterium",-0.980865154141916,1.05014370038031,-0.934029460717326,1
+"non-IBD against CD and UC together","44 shifts","starting","Blautia",-0.911754152749792,1.19270336170813,-0.764443349471257,1
+"non-IBD against CD and UC together","44 shifts","starting","Clostridium",-0.490592496480551,1.44962182135283,-0.338427919098732,1
+"non-IBD against CD and UC together","44 shifts","starting","Collinsella",-0.284151169338997,0.974146117506738,-0.291692554363675,1
+"non-IBD against CD and UC together","44 shifts","starting","Dialister",1.82985879759464,0.786505483223478,2.32656839224439,0.609878024395121
+"non-IBD against CD and UC together","44 shifts","starting","Dorea",-0.527657539224502,0.844608291648352,-0.624736394896997,1
+"non-IBD against CD and UC together","44 shifts","starting","Escherichia",-0.553232810345886,1.03333634581671,-0.535385029845857,1
+"non-IBD against CD and UC together","44 shifts","starting","Eubacterium",-1.4303456520093,0.732123757155953,-1.95369380931675,0.891621675664867
+"non-IBD against CD and UC together","44 shifts","starting","Faecalibacterium",0.298503568906729,0.720120515574431,0.414518906836887,1
+"non-IBD against CD and UC together","44 shifts","starting","Flavonifractor",0.326494790572558,1.12038966712431,0.291411818720684,1
+"non-IBD against CD and UC together","44 shifts","starting","Fusicatenibacter",-0.275144043171297,0.699586599118488,-0.39329518821257,1
+"non-IBD against CD and UC together","44 shifts","starting","Lachnoclostridium",0.596896556644303,1.07440730838909,0.555558913257264,1
+"non-IBD against CD and UC together","44 shifts","starting","Lachnospiraceae_unclassified",0.591168749545008,0.693696531211251,0.852200815409555,1
+"non-IBD against CD and UC together","44 shifts","starting","Odoribacter",1.49971743361791,1.23634562744743,1.2130244167355,1
+"non-IBD against CD and UC together","44 shifts","starting","Parabacteroides",0.857078643040553,0.627577907705197,1.36569282079184,0.999000199960008
+"non-IBD against CD and UC together","44 shifts","starting","Roseburia",-0.572420071787115,0.848299844215528,-0.674785072389663,1
+"non-IBD against CD and UC together","44 shifts","starting","Ruminococcaceae_unclassified",0.725738584281802,1.02195974028898,0.710144006334914,1
+"non-IBD against CD and UC together","44 shifts","starting","Ruminococcus",-0.733345369051324,0.902877780850994,-0.8122310512062,1
+"non-IBD against CD and UC together","44 shifts","starting","Ruthenibacterium",-0.412064330948385,1.1477939196447,-0.359005500809708,1
+"non-IBD against CD and UC together","44 shifts","stopping","Alistipes",-0.143309006705186,0.678715447875929,-0.21114740669846,1
+"non-IBD against CD and UC together","44 shifts","stopping","Anaerostipes",1.89677602376515,1.18841087002308,1.59606081668397,0.993401319736053
+"non-IBD against CD and UC together","44 shifts","stopping","Bacteroides",-0.279025144754511,0.542578378164399,-0.514257766220769,1
+"non-IBD against CD and UC together","44 shifts","stopping","Bifidobacterium",-0.66750875348656,0.88460896525957,-0.754580588374088,1
+"non-IBD against CD and UC together","44 shifts","stopping","Blautia",1.25635396503487,1.093209381445,1.14923452575409,1
+"non-IBD against CD and UC together","44 shifts","stopping","Clostridium",-1.00260965870876,1.51736773894871,-0.66075588202726,1
+"non-IBD against CD and UC together","44 shifts","stopping","Collinsella",-0.24088036949029,0.812537233213359,-0.296454561888413,1
+"non-IBD against CD and UC together","44 shifts","stopping","Dialister",1.84503604510504,0.851479402268254,2.16685928067085,0.738652269546091
+"non-IBD against CD and UC together","44 shifts","stopping","Dorea",-0.585628606441432,1.17744452616063,-0.497372566970122,1
+"non-IBD against CD and UC together","44 shifts","stopping","Escherichia",-2.87648522671278,1.9972375814663,-1.44023187496851,0.998400319936013
+"non-IBD against CD and UC together","44 shifts","stopping","Eubacterium",0.586430315238793,0.746150387973757,0.785941178468459,1
+"non-IBD against CD and UC together","44 shifts","stopping","Faecalibacterium",1.36516424044755,0.934650259921112,1.46061505462244,0.998400319936013
+"non-IBD against CD and UC together","44 shifts","stopping","Flavonifractor",-1.25183559513152,1.58115200844575,-0.791723748535765,1
+"non-IBD against CD and UC together","44 shifts","stopping","Fusicatenibacter",1.64782936525458,1.19101831635953,1.38354661940997,0.999000199960008
+"non-IBD against CD and UC together","44 shifts","stopping","Lachnoclostridium",-2.35849305926925,1.56477295189189,-1.50724298781987,0.997800439912018
+"non-IBD against CD and UC together","44 shifts","stopping","Lachnospiraceae_unclassified",0.740877232341033,1.17393584545635,0.631105383832135,1
+"non-IBD against CD and UC together","44 shifts","stopping","Odoribacter",-0.422535004206148,0.508087272510768,-0.831618950260545,1
+"non-IBD against CD and UC together","44 shifts","stopping","Parabacteroides",-0.308025203313031,0.728811582630138,-0.422640378740179,1
+"non-IBD against CD and UC together","44 shifts","stopping","Roseburia",1.79084808915177,1.27408806729333,1.40559207414621,0.99880023995201
+"non-IBD against CD and UC together","44 shifts","stopping","Ruminococcaceae_unclassified",-0.279974674285275,1.13720874608578,-0.246194619280704,1
+"non-IBD against CD and UC together","44 shifts","stopping","Ruminococcus",2.90741186702427,1.28876666902629,2.25596451002332,0.672065586882624
+"non-IBD against CD and UC together","44 shifts","stopping","Ruthenibacterium",-3.6204168408583,1.62664504211515,-2.225695678604,0.696460707858428
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Alistipes",0.965458839781167,0.986335750185613,0.978833870311892,0.999800039992002
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Anaerostipes",-2.91418648538071,1.73841306500663,-1.67634870218236,0.875824835032993
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Bacteroides",0.920401438339644,0.819572931040333,1.12302566797969,0.998200359928014
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Bifidobacterium",-0.313356400655356,1.28810770951885,-0.243268787493249,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Blautia",-2.16810811778466,1.69348117905284,-1.28026702900665,0.990201959608078
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Clostridium",0.512017162228212,1.93295880286084,0.264887777985962,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Collinsella",-0.0432707998487069,1.18012076725139,-0.0366664167341861,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Dialister",-0.0151772475103923,0.998142011278518,-0.0152054991563293,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Dorea",0.0579710672169299,1.43829597046547,0.0403053810949417,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Escherichia",2.32325241636689,2.11525454832446,1.09833231097751,0.99880023995201
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Eubacterium",-2.01677596724809,0.959777623826802,-2.10129504708273,0.54369126174765
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Faecalibacterium",-1.06666067154082,1.1732732757504,-0.909132333947192,0.999800039992002
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Flavonifractor",1.57833038570408,1.78600132698062,0.883722963617491,0.999800039992002
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Fusicatenibacter",-1.92297340842588,1.27177892448061,-1.51203434135474,0.940611877624475
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Lachnoclostridium",2.95538961591355,1.92517366407658,1.53512884113295,0.933013397320536
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Lachnospiraceae_unclassified",-0.149708482796025,1.37253325303555,-0.109074576127699,1
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Odoribacter",1.92225243782405,1.24491343319045,1.54408522438201,0.930613877224555
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Parabacteroides",1.16510384635358,1.01154424133297,1.15180710713973,0.997400519896021
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Roseburia",-2.36326816093888,1.48755680572181,-1.58869103475491,0.913817236552689
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Ruminococcaceae_unclassified",1.00571325856708,1.34885862676566,0.745603163007978,0.999800039992002
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Ruminococcus",-3.6407572360756,1.58010065721478,-2.30412994226147,0.384123175364927
+"non-IBD against CD and UC together","22 starting-minus-stopping differences","difference","Ruthenibacterium",3.20835250990992,1.91426541076244,1.67602281892147,0.87622475504899

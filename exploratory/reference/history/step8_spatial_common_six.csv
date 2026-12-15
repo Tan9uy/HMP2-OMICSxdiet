@@ -1,0 +1,3 @@
+space,items,rho_median,rho_low,rho_high,rho_bound_95,probability_rho_above_0_1,neighbour_correlation_median,neighbour_correlation_low,neighbour_correlation_high,length_median,likelihood_ratio_rho_0
+microbiome,"dairy, fruits, whole grain, starch, white meat, sweets",0.0,0.0,0.08,0.06,0.013618645160199632,0.0,0.0,0.015213052574127191,12.599210498948732,52.21854790877038
+diet,"dairy, fruits, whole grain, starch, white meat, sweets",0.01,0.0,0.12,0.09,0.03519360512790149,0.004916367608640232,0.0,0.053142205728947685,10.0,45.601283537252264

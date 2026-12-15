@@ -1,0 +1,343 @@
+"item","set","level","learner","direction","participant_directions","auc"
+"sugared drinks","CD",2,"ridge","after starting",25,0.456833333333333
+"sugared drinks","CD",2,"ridge","after stopping",24,0.638610434704185
+"sugared drinks","CD",2,"ridge","both",49,0.545867015637424
+"sugared drinks","CD",2,"forest","after starting",25,0.447551820728291
+"sugared drinks","CD",2,"forest","after stopping",24,0.601547092953343
+"sugared drinks","CD",2,"forest","both",49,0.52297807651199
+"sugared drinks","CD",2,"boosting","after starting",25,0.48612324929972
+"sugared drinks","CD",2,"boosting","after stopping",24,0.624090608465608
+"sugared drinks","CD",2,"boosting","both",49,0.553699098687094
+"fruit juice","CD",2,"ridge","after starting",26,0.553616362270208
+"fruit juice","CD",2,"ridge","after stopping",20,0.490218253968254
+"fruit juice","CD",2,"ridge","both",46,0.526051967356315
+"fruit juice","CD",2,"forest","after starting",26,0.655843070746917
+"fruit juice","CD",2,"forest","after stopping",20,0.562718253968254
+"fruit juice","CD",2,"forest","both",46,0.615354019973585
+"fruit juice","CD",2,"boosting","after starting",26,0.580504787235556
+"fruit juice","CD",2,"boosting","after stopping",20,0.533551587301587
+"fruit juice","CD",2,"boosting","both",46,0.560090352481657
+"dairy","CD",2,"ridge","after starting",16,0.595461309523809
+"dairy","CD",2,"ridge","after stopping",28,0.573777636054422
+"dairy","CD",2,"ridge","both",44,0.581662608225108
+"dairy","CD",2,"forest","after starting",16,0.558333333333333
+"dairy","CD",2,"forest","after stopping",28,0.506101190476191
+"dairy","CD",2,"forest","both",44,0.525094696969697
+"dairy","CD",2,"boosting","after starting",16,0.501116071428571
+"dairy","CD",2,"boosting","after stopping",28,0.518101615646258
+"dairy","CD",2,"boosting","both",44,0.511925054112554
+"dairy","UC",2,"ridge","after starting",18,0.477340252340252
+"dairy","UC",2,"ridge","after stopping",12,0.507473544973545
+"dairy","UC",2,"ridge","both",30,0.489393569393569
+"dairy","UC",2,"forest","after starting",18,0.450871659204993
+"dairy","UC",2,"forest","after stopping",12,0.557010582010582
+"dairy","UC",2,"forest","both",30,0.493327228327228
+"dairy","UC",2,"boosting","after starting",18,0.445082078415412
+"dairy","UC",2,"boosting","after stopping",12,0.409854497354497
+"dairy","UC",2,"boosting","both",30,0.430991045991046
+"dairy","nonIBD",2,"ridge","after starting",10,0.582222222222222
+"dairy","nonIBD",2,"ridge","after stopping",14,0.581418977847549
+"dairy","nonIBD",2,"ridge","both",24,0.581753663003663
+"dairy","nonIBD",2,"forest","after starting",10,0.367222222222222
+"dairy","nonIBD",2,"forest","after stopping",14,0.405126222983366
+"dairy","nonIBD",2,"forest","both",24,0.389332889332889
+"dairy","nonIBD",2,"boosting","after starting",10,0.3425
+"dairy","nonIBD",2,"boosting","after stopping",14,0.52418672597244
+"dairy","nonIBD",2,"boosting","both",24,0.448483923483923
+"dairy","All",2,"ridge","after starting",44,0.547046703296703
+"dairy","All",2,"ridge","after stopping",54,0.501049712416672
+"dairy","All",2,"ridge","both",98,0.521701422607706
+"dairy","All",2,"forest","after starting",44,0.507998251748252
+"dairy","All",2,"forest","after stopping",54,0.502747496844719
+"dairy","All",2,"forest","both",98,0.505104978638142
+"dairy","All",2,"boosting","after starting",44,0.620801420801421
+"dairy","All",2,"boosting","after stopping",54,0.45519610952725
+"dairy","All",2,"boosting","both",98,0.529549514589123
+"fruits","CD",2,"ridge","after starting",33,0.436961186961187
+"fruits","CD",2,"ridge","after stopping",28,0.483549783549784
+"fruits","CD",2,"ridge","both",61,0.458346116542838
+"fruits","CD",2,"forest","after starting",33,0.472684722684723
+"fruits","CD",2,"forest","after stopping",28,0.616179653679654
+"fruits","CD",2,"forest","both",61,0.538551248387314
+"fruits","CD",2,"boosting","after starting",33,0.458966033966034
+"fruits","CD",2,"boosting","after stopping",28,0.514637445887446
+"fruits","CD",2,"boosting","both",61,0.484520124684059
+"fruits","UC",2,"ridge","after starting",17,0.464626468302939
+"fruits","UC",2,"ridge","after stopping",13,0.572954822954823
+"fruits","UC",2,"ridge","both",30,0.511568755318755
+"fruits","UC",2,"forest","after starting",17,0.428914141414141
+"fruits","UC",2,"forest","after stopping",13,0.481074481074481
+"fruits","UC",2,"forest","both",30,0.451516955266955
+"fruits","UC",2,"boosting","after starting",17,0.429266077060195
+"fruits","UC",2,"boosting","after stopping",13,0.515567765567766
+"fruits","UC",2,"boosting","both",30,0.466663475413475
+"fruits","nonIBD",2,"ridge","after starting",11,0.458333333333333
+"fruits","nonIBD",2,"ridge","after stopping",11,0.363311688311688
+"fruits","nonIBD",2,"ridge","both",22,0.410822510822511
+"fruits","nonIBD",2,"forest","after starting",11,0.549242424242424
+"fruits","nonIBD",2,"forest","after stopping",11,0.348086383313656
+"fruits","nonIBD",2,"forest","both",22,0.44866440377804
+"fruits","nonIBD",2,"boosting","after starting",11,0.474747474747475
+"fruits","nonIBD",2,"boosting","after stopping",11,0.429314246359701
+"fruits","nonIBD",2,"boosting","both",22,0.452030860553588
+"fruits","All",2,"ridge","after starting",61,0.439430037175939
+"fruits","All",2,"ridge","after stopping",52,0.456512931512931
+"fruits","All",2,"ridge","both",113,0.447291192092077
+"fruits","All",2,"forest","after starting",61,0.506980292021276
+"fruits","All",2,"forest","after stopping",52,0.439975302475302
+"fruits","All",2,"forest","both",113,0.476146137539943
+"fruits","All",2,"boosting","after starting",61,0.489556731974765
+"fruits","All",2,"boosting","after stopping",52,0.525205003330003
+"fruits","All",2,"boosting","both",113,0.505961246226733
+"vegetables","CD",2,"ridge","after starting",22,0.415981240981241
+"vegetables","CD",2,"ridge","after stopping",32,0.521604662698413
+"vegetables","CD",2,"ridge","both",54,0.478572898295121
+"vegetables","CD",2,"forest","after starting",22,0.471572871572872
+"vegetables","CD",2,"forest","after stopping",32,0.56721767526455
+"vegetables","CD",2,"forest","both",54,0.528251273760533
+"vegetables","CD",2,"boosting","after starting",22,0.512554112554113
+"vegetables","CD",2,"boosting","after stopping",32,0.557014508928571
+"vegetables","CD",2,"boosting","both",54,0.538901014109347
+"whole grain","CD",2,"ridge","after starting",29,0.438007209153254
+"whole grain","CD",2,"ridge","after stopping",21,0.610449735449735
+"whole grain","CD",2,"ridge","both",50,0.510433070197776
+"whole grain","CD",2,"forest","after starting",29,0.453259412437911
+"whole grain","CD",2,"forest","after stopping",21,0.629365079365079
+"whole grain","CD",2,"forest","both",50,0.527223792547322
+"whole grain","CD",2,"boosting","after starting",29,0.475365945751341
+"whole grain","CD",2,"boosting","after stopping",21,0.614417989417989
+"whole grain","CD",2,"boosting","both",50,0.533767804091334
+"whole grain","UC",2,"ridge","after starting",13,0.62275112707805
+"whole grain","UC",2,"ridge","after stopping",12,0.872011784511785
+"whole grain","UC",2,"ridge","both",25,0.742396242646243
+"whole grain","UC",2,"forest","after starting",13,0.547088968723584
+"whole grain","UC",2,"forest","after stopping",12,0.705934343434343
+"whole grain","UC",2,"forest","both",25,0.623334748584749
+"whole grain","UC",2,"boosting","after starting",13,0.470907297830375
+"whole grain","UC",2,"boosting","after stopping",12,0.623611111111111
+"whole grain","UC",2,"boosting","both",25,0.544205128205128
+"whole grain","nonIBD",2,"ridge","after starting",18,0.547773368606702
+"whole grain","nonIBD",2,"ridge","after stopping",17,0.555580693815988
+"whole grain","nonIBD",2,"ridge","both",35,0.551565497994069
+"whole grain","nonIBD",2,"forest","after starting",18,0.580577601410935
+"whole grain","nonIBD",2,"forest","after stopping",17,0.477978883861237
+"whole grain","nonIBD",2,"forest","both",35,0.530743938601081
+"whole grain","nonIBD",2,"boosting","after starting",18,0.497993827160494
+"whole grain","nonIBD",2,"boosting","after stopping",17,0.488763197586727
+"whole grain","nonIBD",2,"boosting","both",35,0.493510378510378
+"whole grain","All",2,"ridge","after starting",60,0.426972416880505
+"whole grain","All",2,"ridge","after stopping",50,0.51611926961927
+"whole grain","All",2,"ridge","both",110,0.467493713579944
+"whole grain","All",2,"forest","after starting",60,0.566685227218315
+"whole grain","All",2,"forest","after stopping",50,0.509776612276612
+"whole grain","All",2,"forest","both",110,0.540817674972087
+"whole grain","All",2,"boosting","after starting",60,0.467727967158114
+"whole grain","All",2,"boosting","after stopping",50,0.52035742035742
+"whole grain","All",2,"boosting","both",110,0.491650445885072
+"starch","CD",2,"ridge","after starting",21,0.419708994708995
+"starch","CD",2,"ridge","after stopping",24,0.504757395382395
+"starch","CD",2,"ridge","both",45,0.465068141734808
+"starch","CD",2,"forest","after starting",21,0.460934744268078
+"starch","CD",2,"forest","after stopping",24,0.377435064935065
+"starch","CD",2,"forest","both",45,0.416401581957138
+"starch","CD",2,"boosting","after starting",21,0.372751322751323
+"starch","CD",2,"boosting","after stopping",24,0.335732323232323
+"starch","CD",2,"boosting","both",45,0.35300785634119
+"starch","UC",2,"ridge","after starting",14,0.372172073957788
+"starch","UC",2,"ridge","after stopping",15,0.47452380952381
+"starch","UC",2,"ridge","both",29,0.425112626836765
+"starch","UC",2,"forest","after starting",14,0.478067765567766
+"starch","UC",2,"forest","after stopping",15,0.436031746031746
+"starch","UC",2,"forest","both",29,0.456324996842238
+"starch","UC",2,"boosting","after starting",14,0.315408599337171
+"starch","UC",2,"boosting","after stopping",15,0.529338624338624
+"starch","UC",2,"boosting","both",29,0.426062060544819
+"starch","nonIBD",2,"ridge","after starting",12,0.60803952991453
+"starch","nonIBD",2,"ridge","after stopping",16,0.625228084233018
+"starch","nonIBD",2,"ridge","both",28,0.617861560953666
+"starch","nonIBD",2,"forest","after starting",12,0.397435897435897
+"starch","nonIBD",2,"forest","after stopping",16,0.630081463675214
+"starch","nonIBD",2,"forest","both",28,0.530376221001221
+"starch","nonIBD",2,"boosting","after starting",12,0.289930555555556
+"starch","nonIBD",2,"boosting","after stopping",16,0.72190346659919
+"starch","nonIBD",2,"boosting","both",28,0.536772219009061
+"starch","All",2,"ridge","after starting",47,0.405697897453217
+"starch","All",2,"ridge","after stopping",55,0.474382349442158
+"starch","All",2,"ridge","both",102,0.442733631368822
+"starch","All",2,"forest","after starting",47,0.394227954866253
+"starch","All",2,"forest","after stopping",55,0.489504878428323
+"starch","All",2,"forest","both",102,0.445602766590899
+"starch","All",2,"boosting","after starting",47,0.416467063275574
+"starch","All",2,"boosting","after stopping",55,0.482488653026931
+"starch","All",2,"boosting","both",102,0.452066940102286
+"eggs","CD",2,"ridge","after starting",33,0.583644343871617
+"eggs","CD",2,"ridge","after stopping",21,0.309391534391534
+"eggs","CD",2,"ridge","both",54,0.476990473518251
+"eggs","CD",2,"forest","after starting",33,0.599058769513315
+"eggs","CD",2,"forest","after stopping",21,0.413756613756614
+"eggs","CD",2,"forest","both",54,0.526996820052376
+"eggs","CD",2,"boosting","after starting",33,0.638320433774979
+"eggs","CD",2,"boosting","after stopping",21,0.375132275132275
+"eggs","CD",2,"boosting","both",54,0.535969483191705
+"processed meat","CD",2,"ridge","after starting",33,0.532655559928287
+"processed meat","CD",2,"ridge","after stopping",16,0.439930555555556
+"processed meat","CD",2,"ridge","both",49,0.502378007480048
+"processed meat","CD",2,"forest","after starting",33,0.454093423411605
+"processed meat","CD",2,"forest","after stopping",16,0.524305555555556
+"processed meat","CD",2,"forest","both",49,0.477019833907589
+"processed meat","CD",2,"boosting","after starting",33,0.531228956228956
+"processed meat","CD",2,"boosting","after stopping",16,0.574652777777778
+"processed meat","CD",2,"boosting","both",49,0.545408163265306
+"red meat","CD",2,"ridge","after starting",33,0.527868427868428
+"red meat","CD",2,"ridge","after stopping",21,0.512414965986395
+"red meat","CD",2,"ridge","both",54,0.521858748247637
+"red meat","CD",2,"forest","after starting",33,0.58790885040885
+"red meat","CD",2,"forest","after stopping",21,0.557823129251701
+"red meat","CD",2,"forest","both",54,0.576208847736626
+"red meat","CD",2,"boosting","after starting",33,0.544754782254782
+"red meat","CD",2,"boosting","after stopping",21,0.485600907029478
+"red meat","CD",2,"boosting","both",54,0.521750497444942
+"white meat","CD",2,"ridge","after starting",33,0.563236948236948
+"white meat","CD",2,"ridge","after stopping",22,0.533330463728191
+"white meat","CD",2,"ridge","both",55,0.551274354433445
+"white meat","CD",2,"forest","after starting",33,0.461628926628927
+"white meat","CD",2,"forest","after stopping",22,0.538584710743802
+"white meat","CD",2,"forest","both",55,0.492411240274877
+"white meat","CD",2,"boosting","after starting",33,0.527807377807378
+"white meat","CD",2,"boosting","after stopping",22,0.532402761380034
+"white meat","CD",2,"boosting","both",55,0.52964553123644
+"white meat","UC",2,"ridge","after starting",16,0.469491966366966
+"white meat","UC",2,"ridge","after stopping",16,0.564236111111111
+"white meat","UC",2,"ridge","both",32,0.516864038739039
+"white meat","UC",2,"forest","after starting",16,0.489995941558442
+"white meat","UC",2,"forest","after stopping",16,0.53125
+"white meat","UC",2,"forest","both",32,0.510622970779221
+"white meat","UC",2,"boosting","after starting",16,0.592998928155178
+"white meat","UC",2,"boosting","after stopping",16,0.503472222222222
+"white meat","UC",2,"boosting","both",32,0.5482355751887
+"white meat","nonIBD",2,"ridge","after starting",16,0.468868371212121
+"white meat","nonIBD",2,"ridge","after stopping",17,0.51921101774043
+"white meat","nonIBD",2,"ridge","both",33,0.494802461847916
+"white meat","nonIBD",2,"forest","after starting",16,0.328298611111111
+"white meat","nonIBD",2,"forest","after stopping",17,0.486764705882353
+"white meat","nonIBD",2,"forest","both",33,0.40993265993266
+"white meat","nonIBD",2,"boosting","after starting",16,0.31422821969697
+"white meat","nonIBD",2,"boosting","after stopping",17,0.340639589169001
+"white meat","nonIBD",2,"boosting","both",33,0.327834076697713
+"white meat","All",2,"ridge","after starting",65,0.543642383257768
+"white meat","All",2,"ridge","after stopping",55,0.54767316017316
+"white meat","All",2,"ridge","both",120,0.545489822677323
+"white meat","All",2,"forest","after starting",65,0.528052473167858
+"white meat","All",2,"forest","after stopping",55,0.461181949363768
+"white meat","All",2,"forest","both",120,0.497403483090983
+"white meat","All",2,"boosting","after starting",65,0.510284591476899
+"white meat","All",2,"boosting","after stopping",55,0.451080447330447
+"white meat","All",2,"boosting","both",120,0.483149358743109
+"sweets","CD",2,"ridge","after starting",20,0.472569444444444
+"sweets","CD",2,"ridge","after stopping",28,0.548706149126317
+"sweets","CD",2,"ridge","both",48,0.516982522175537
+"sweets","CD",2,"forest","after starting",20,0.365416666666667
+"sweets","CD",2,"forest","after stopping",28,0.396541950113379
+"sweets","CD",2,"forest","both",48,0.383573082010582
+"sweets","CD",2,"boosting","after starting",20,0.500833333333333
+"sweets","CD",2,"boosting","after stopping",28,0.448880385487528
+"sweets","CD",2,"boosting","both",48,0.470527447089947
+"sweets","UC",2,"ridge","after starting",14,0.430697278911565
+"sweets","UC",2,"ridge","after stopping",18,0.459259259259259
+"sweets","UC",2,"ridge","both",32,0.446763392857143
+"sweets","UC",2,"forest","after starting",14,0.454081632653061
+"sweets","UC",2,"forest","after stopping",18,0.556481481481481
+"sweets","UC",2,"forest","both",32,0.511681547619048
+"sweets","UC",2,"boosting","after starting",14,0.589710884353742
+"sweets","UC",2,"boosting","after stopping",18,0.523765432098765
+"sweets","UC",2,"boosting","both",32,0.552616567460318
+"sweets","nonIBD",2,"ridge","after starting",10,0.433194444444444
+"sweets","nonIBD",2,"ridge","after stopping",15,0.393070175438596
+"sweets","nonIBD",2,"ridge","both",25,0.409119883040936
+"sweets","nonIBD",2,"forest","after starting",10,0.552638888888889
+"sweets","nonIBD",2,"forest","after stopping",15,0.517295321637427
+"sweets","nonIBD",2,"forest","both",25,0.531432748538012
+"sweets","nonIBD",2,"boosting","after starting",10,0.435694444444444
+"sweets","nonIBD",2,"boosting","after stopping",15,0.497792397660819
+"sweets","nonIBD",2,"boosting","both",25,0.472953216374269
+"sweets","All",2,"ridge","after starting",44,0.488072691197691
+"sweets","All",2,"ridge","after stopping",61,0.514122446505205
+"sweets","All",2,"ridge","both",105,0.503206358566819
+"sweets","All",2,"forest","after starting",44,0.576305465367965
+"sweets","All",2,"forest","after stopping",61,0.442945921538014
+"sweets","All",2,"forest","both",105,0.498829920857232
+"sweets","All",2,"boosting","after starting",44,0.462490981240981
+"sweets","All",2,"boosting","after stopping",61,0.491937081130986
+"sweets","All",2,"boosting","both",105,0.479597763081841
+"whole grain","CD",0,"ridge","after starting",29,0.478266949412994
+"whole grain","CD",0,"ridge","after stopping",21,0.616402116402116
+"whole grain","CD",0,"ridge","both",50,0.536283719548425
+"whole grain","CD",0,"forest","after starting",29,0.435904539454235
+"whole grain","CD",0,"forest","after stopping",21,0.656084656084656
+"whole grain","CD",0,"forest","both",50,0.528380188439012
+"whole grain","CD",0,"boosting","after starting",29,0.411062011011301
+"whole grain","CD",0,"boosting","after stopping",21,0.569179894179894
+"whole grain","CD",0,"boosting","both",50,0.47747152194211
+"whole grain","UC",0,"ridge","after starting",13,0.661224992955762
+"whole grain","UC",0,"ridge","after stopping",12,0.645454545454546
+"whole grain","UC",0,"ridge","both",25,0.653655178155178
+"whole grain","UC",0,"forest","after starting",13,0.536541983657368
+"whole grain","UC",0,"forest","after stopping",12,0.578998316498316
+"whole grain","UC",0,"forest","both",25,0.556921023421023
+"whole grain","UC",0,"boosting","after starting",13,0.522096012961398
+"whole grain","UC",0,"boosting","after stopping",12,0.447222222222222
+"whole grain","UC",0,"boosting","both",25,0.486156593406593
+"whole grain","nonIBD",0,"ridge","after starting",18,0.35095348324515
+"whole grain","nonIBD",0,"ridge","after stopping",17,0.61131221719457
+"whole grain","nonIBD",0,"ridge","both",35,0.477413439734868
+"whole grain","nonIBD",0,"forest","after starting",18,0.452353395061728
+"whole grain","nonIBD",0,"forest","after stopping",17,0.518363499245852
+"whole grain","nonIBD",0,"forest","both",35,0.484415445665446
+"whole grain","nonIBD",0,"boosting","after starting",18,0.434584435626102
+"whole grain","nonIBD",0,"boosting","after stopping",17,0.352526395173454
+"whole grain","nonIBD",0,"boosting","both",35,0.39472767312053
+"whole grain","All",0,"ridge","after starting",60,0.377672590209355
+"whole grain","All",0,"ridge","after stopping",50,0.555618104118104
+"whole grain","All",0,"ridge","both",110,0.458556914713332
+"whole grain","All",0,"forest","after starting",60,0.409785806513748
+"whole grain","All",0,"forest","after stopping",50,0.565236596736597
+"whole grain","All",0,"forest","both",110,0.480445256615043
+"whole grain","All",0,"boosting","after starting",60,0.383957440299352
+"whole grain","All",0,"boosting","after stopping",50,0.565302253302253
+"whole grain","All",0,"boosting","both",110,0.466386900755216
+"whole grain","CD",1,"ridge","after starting",29,0.476389584046785
+"whole grain","CD",1,"ridge","after stopping",21,0.604497354497355
+"whole grain","CD",1,"ridge","both",50,0.530194847636024
+"whole grain","CD",1,"forest","after starting",29,0.501022979724805
+"whole grain","CD",1,"forest","after stopping",21,0.596693121693122
+"whole grain","CD",1,"forest","both",50,0.541204439351498
+"whole grain","CD",1,"boosting","after starting",29,0.455817520320563
+"whole grain","CD",1,"boosting","after stopping",21,0.553835978835979
+"whole grain","CD",1,"boosting","both",50,0.496985272897038
+"whole grain","UC",1,"ridge","after starting",13,0.623478444632291
+"whole grain","UC",1,"ridge","after stopping",12,0.828409090909091
+"whole grain","UC",1,"ridge","both",25,0.721845154845155
+"whole grain","UC",1,"forest","after starting",13,0.440566004508312
+"whole grain","UC",1,"forest","after stopping",12,0.690993265993266
+"whole grain","UC",1,"forest","both",25,0.56077109002109
+"whole grain","UC",1,"boosting","after starting",13,0.483072696534235
+"whole grain","UC",1,"boosting","after stopping",12,0.751304713804714
+"whole grain","UC",1,"boosting","both",25,0.611824064824065
+"whole grain","nonIBD",1,"ridge","after starting",18,0.576807760141093
+"whole grain","nonIBD",1,"ridge","after stopping",17,0.593740573152338
+"whole grain","nonIBD",1,"ridge","both",35,0.585032269317984
+"whole grain","nonIBD",1,"forest","after starting",18,0.48546626984127
+"whole grain","nonIBD",1,"forest","after stopping",17,0.411877828054299
+"whole grain","nonIBD",1,"forest","both",35,0.449723312401884
+"whole grain","nonIBD",1,"boosting","after starting",18,0.543832671957672
+"whole grain","nonIBD",1,"boosting","after stopping",17,0.425
+"whole grain","nonIBD",1,"boosting","both",35,0.486113945578231
+"whole grain","All",1,"ridge","after starting",60,0.410035094943183
+"whole grain","All",1,"ridge","after stopping",50,0.55348174048174
+"whole grain","All",1,"ridge","both",110,0.475238115642527
+"whole grain","All",1,"forest","after starting",60,0.465205724966754
+"whole grain","All",1,"forest","after stopping",50,0.513926184926185
+"whole grain","All",1,"forest","both",110,0.487351388584677
+"whole grain","All",1,"boosting","after starting",60,0.470076228237993
+"whole grain","All",1,"boosting","after stopping",50,0.522092851592852
+"whole grain","All",1,"boosting","both",110,0.493720147944747

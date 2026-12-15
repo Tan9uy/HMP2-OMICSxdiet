@@ -1,0 +1,6 @@
+R analysis complete
+R version 4.5.0 (2025-04-11)
+Numerical checks 42655
+Largest absolute difference in the additional checks 8.05968625172682e-11
+Tables 48
+Read the scope and limitations in README.md.

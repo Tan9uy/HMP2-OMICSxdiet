@@ -1,0 +1,64 @@
+"item","group","participants"
+"sugared drinks","CD",27
+"sugared drinks","UC",9
+"sugared drinks","nonIBD",14
+"diet drinks","CD",12
+"diet drinks","UC",7
+"diet drinks","nonIBD",8
+"fruit juice","CD",29
+"fruit juice","UC",13
+"fruit juice","nonIBD",13
+"water","CD",11
+"water","UC",3
+"water","nonIBD",3
+"alcohol","CD",15
+"alcohol","UC",9
+"alcohol","nonIBD",7
+"yogurt","CD",23
+"yogurt","UC",16
+"yogurt","nonIBD",11
+"dairy","CD",30
+"dairy","UC",18
+"dairy","nonIBD",14
+"probiotic","CD",10
+"probiotic","UC",10
+"probiotic","nonIBD",2
+"fruits","CD",38
+"fruits","UC",14
+"fruits","nonIBD",13
+"vegetables","CD",32
+"vegetables","UC",14
+"vegetables","nonIBD",12
+"beans","CD",20
+"beans","UC",17
+"beans","nonIBD",16
+"whole grain","CD",31
+"whole grain","UC",17
+"whole grain","nonIBD",15
+"starch","CD",32
+"starch","UC",20
+"starch","nonIBD",18
+"eggs","CD",31
+"eggs","UC",17
+"eggs","nonIBD",13
+"processed meat","CD",34
+"processed meat","UC",14
+"processed meat","nonIBD",18
+"red meat","CD",32
+"red meat","UC",15
+"red meat","nonIBD",21
+"white meat","CD",36
+"white meat","UC",22
+"white meat","nonIBD",18
+"shellfish","CD",7
+"shellfish","UC",8
+"shellfish","nonIBD",5
+"fish","CD",12
+"fish","UC",8
+"fish","nonIBD",7
+"sweets","CD",33
+"sweets","UC",18
+"sweets","nonIBD",13
+"tea or coffee","CD",13
+"tea or coffee","UC",8
+"tea or coffee","nonIBD",6

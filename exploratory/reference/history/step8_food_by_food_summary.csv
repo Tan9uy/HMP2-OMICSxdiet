@@ -1,0 +1,31 @@
+set,item,pairs,participants,can_start,can_stop,shifts_excluding_zero_of_44,genera_p_alone_below_0p05,p_22_together,smallest_p_allowing_for_22,genus_of_smallest
+CD,sugared drinks,330,34,25,24,3,0,0.6264,0.7482,Alistipes
+CD,fruit juice,328,30,26,20,5,3,0.1042,0.3902,Parabacteroides
+CD,dairy,298,31,16,28,5,1,0.439,0.354,Ruthenibacterium
+UC,dairy,213,20,18,12,5,3,0.0604,0.432,Odoribacter
+nonIBD,dairy,177,16,10,14,2,1,0.4536,0.5758,Parabacteroides
+All,dairy,688,67,44,54,4,2,0.551,0.4476,Bacteroides
+CD,fruits,382,42,33,28,2,1,0.8182,0.5508,Escherichia
+UC,fruits,185,19,17,13,3,0,0.8444,0.9338,Alistipes
+nonIBD,fruits,156,17,11,11,1,1,0.956,0.698,Lachnoclostridium
+All,fruits,723,78,61,52,2,0,0.8952,0.8962,Lachnoclostridium
+CD,vegetables,363,38,22,32,3,2,0.1584,0.1502,Odoribacter
+CD,whole grain,350,35,29,21,5,2,0.1786,0.0104,Blautia
+UC,whole grain,183,19,13,12,3,3,0.0134,0.0592,Collinsella
+nonIBD,whole grain,233,22,18,17,4,0,0.8772,0.8058,Odoribacter
+All,whole grain,766,76,60,50,2,1,0.8564,0.4872,Lachnospiraceae_unclassified
+CD,starch,304,32,21,24,2,0,0.7736,0.9478,Faecalibacterium
+UC,starch,205,21,14,15,2,0,0.6606,0.7918,Ruminococcaceae_unclassified
+nonIBD,starch,187,20,12,16,3,1,0.8354,0.3848,Fusicatenibacter
+All,starch,696,73,47,55,0,0,0.9318,0.984,Ruminococcus
+CD,eggs,358,38,33,21,5,1,0.2318,0.5004,Alistipes
+CD,processed meat,302,36,33,16,3,1,0.3256,0.278,Collinsella
+CD,red meat,369,38,33,21,3,1,0.3296,0.3632,Eubacterium
+CD,white meat,356,36,33,22,3,2,0.1576,0.2048,Dialister
+UC,white meat,196,21,16,16,1,1,0.3404,0.2624,Ruminococcus
+nonIBD,white meat,221,23,16,17,1,0,0.6044,0.5734,Flavonifractor
+All,white meat,773,80,65,55,2,2,0.2906,0.1474,Dialister
+CD,sweets,330,34,20,28,2,1,0.3336,0.4564,Dialister
+UC,sweets,210,22,14,18,4,1,0.4178,0.167,Blautia
+nonIBD,sweets,201,18,10,15,3,0,0.5702,0.8336,Lachnoclostridium
+All,sweets,741,74,44,61,2,0,0.9508,0.846,Dialister

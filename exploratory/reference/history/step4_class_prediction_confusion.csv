@@ -1,0 +1,64 @@
+features,rule,true_group,predicted_group,held_out_participants,share_of_true_group
+response to whole grain,all coordinates,CD,CD,1113,0.5565
+response to whole grain,all coordinates,CD,UC,237,0.1185
+response to whole grain,all coordinates,CD,non-IBD,650,0.325
+response to whole grain,all coordinates,UC,CD,511,0.42583333333333334
+response to whole grain,all coordinates,UC,UC,313,0.2608333333333333
+response to whole grain,all coordinates,UC,non-IBD,376,0.31333333333333335
+response to whole grain,all coordinates,non-IBD,CD,602,0.43
+response to whole grain,all coordinates,non-IBD,UC,244,0.1742857142857143
+response to whole grain,all coordinates,non-IBD,non-IBD,554,0.39571428571428574
+response to whole grain,10 most specific,CD,CD,1175,0.5875
+response to whole grain,10 most specific,CD,UC,287,0.1435
+response to whole grain,10 most specific,CD,non-IBD,538,0.269
+response to whole grain,10 most specific,UC,CD,628,0.5233333333333333
+response to whole grain,10 most specific,UC,UC,248,0.20666666666666667
+response to whole grain,10 most specific,UC,non-IBD,324,0.27
+response to whole grain,10 most specific,non-IBD,CD,755,0.5392857142857143
+response to whole grain,10 most specific,non-IBD,UC,247,0.17642857142857143
+response to whole grain,10 most specific,non-IBD,non-IBD,398,0.2842857142857143
+response to whole grain,5 most specific,CD,CD,1271,0.6355
+response to whole grain,5 most specific,CD,UC,288,0.144
+response to whole grain,5 most specific,CD,non-IBD,441,0.2205
+response to whole grain,5 most specific,UC,CD,735,0.6125
+response to whole grain,5 most specific,UC,UC,192,0.16
+response to whole grain,5 most specific,UC,non-IBD,273,0.2275
+response to whole grain,5 most specific,non-IBD,CD,840,0.6
+response to whole grain,5 most specific,non-IBD,UC,230,0.16428571428571428
+response to whole grain,5 most specific,non-IBD,non-IBD,330,0.2357142857142857
+response to whole grain,profiles of the hierarchical model,CD,CD,1579,0.7895
+response to whole grain,profiles of the hierarchical model,CD,UC,136,0.068
+response to whole grain,profiles of the hierarchical model,CD,non-IBD,285,0.1425
+response to whole grain,profiles of the hierarchical model,UC,CD,840,0.7
+response to whole grain,profiles of the hierarchical model,UC,UC,169,0.14083333333333334
+response to whole grain,profiles of the hierarchical model,UC,non-IBD,191,0.15916666666666668
+response to whole grain,profiles of the hierarchical model,non-IBD,CD,1099,0.785
+response to whole grain,profiles of the hierarchical model,non-IBD,UC,103,0.07357142857142857
+response to whole grain,profiles of the hierarchical model,non-IBD,non-IBD,198,0.14142857142857143
+composition,all coordinates,CD,CD,833,0.4165
+composition,all coordinates,CD,UC,549,0.2745
+composition,all coordinates,CD,non-IBD,618,0.309
+composition,all coordinates,UC,CD,592,0.49333333333333335
+composition,all coordinates,UC,UC,397,0.3308333333333333
+composition,all coordinates,UC,non-IBD,211,0.17583333333333334
+composition,all coordinates,non-IBD,CD,468,0.3342857142857143
+composition,all coordinates,non-IBD,UC,152,0.10857142857142857
+composition,all coordinates,non-IBD,non-IBD,780,0.5571428571428572
+composition,10 most specific,CD,CD,759,0.3795
+composition,10 most specific,CD,UC,591,0.2955
+composition,10 most specific,CD,non-IBD,650,0.325
+composition,10 most specific,UC,CD,624,0.52
+composition,10 most specific,UC,UC,365,0.30416666666666664
+composition,10 most specific,UC,non-IBD,211,0.17583333333333334
+composition,10 most specific,non-IBD,CD,509,0.36357142857142855
+composition,10 most specific,non-IBD,UC,164,0.11714285714285715
+composition,10 most specific,non-IBD,non-IBD,727,0.5192857142857142
+composition,5 most specific,CD,CD,800,0.4
+composition,5 most specific,CD,UC,591,0.2955
+composition,5 most specific,CD,non-IBD,609,0.3045
+composition,5 most specific,UC,CD,661,0.5508333333333333
+composition,5 most specific,UC,UC,344,0.2866666666666667
+composition,5 most specific,UC,non-IBD,195,0.1625
+composition,5 most specific,non-IBD,CD,602,0.43
+composition,5 most specific,non-IBD,UC,182,0.13
+composition,5 most specific,non-IBD,non-IBD,616,0.44

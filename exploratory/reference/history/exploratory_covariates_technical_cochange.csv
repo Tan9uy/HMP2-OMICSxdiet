@@ -1,0 +1,13 @@
+set,measure,unit,direction,participants,switch_minus_stable,ci_low,ci_high
+Crohn's disease,different_batch,share of intervals,after starting,29,-0.005400498757496719,-0.20650999271181825,0.19448076095642006
+Crohn's disease,different_batch,share of intervals,after stopping,21,0.21428571428571427,-0.015079365079365078,0.4412698412698412
+Crohn's disease,depth_change_log2,log2 of depth at the later kit over the earlier,after starting,29,0.20237946000657192,-0.282630867153838,0.6955303717957081
+Crohn's disease,depth_change_log2,log2 of depth at the later kit over the earlier,after stopping,21,0.19657696461459576,-0.2413310147119896,0.6727924478203645
+Crohn's disease,depth_gap_log2,"log2 of the depth ratio, sign ignored",after starting,29,0.15314584248934138,-0.1813653857673756,0.5079772727232409
+Crohn's disease,depth_gap_log2,"log2 of the depth ratio, sign ignored",after stopping,21,-0.03693792211345939,-0.268809354248204,0.2351968021992099
+all three groups,different_batch,share of intervals,after starting,60,-0.03221901192489427,-0.1632093468214792,0.10165680948953003
+all three groups,different_batch,share of intervals,after stopping,50,0.06150971250971251,-0.08766857031857031,0.21382410644910635
+all three groups,depth_change_log2,log2 of depth at the later kit over the earlier,after starting,60,0.22708975806750137,-0.06972232211032485,0.5506949271571074
+all three groups,depth_change_log2,log2 of depth at the later kit over the earlier,after stopping,50,0.2304739614211395,-0.030138044602804503,0.5000378020474892
+all three groups,depth_gap_log2,"log2 of the depth ratio, sign ignored",after starting,60,0.11851762465792146,-0.05768487243103396,0.30816814480309207
+all three groups,depth_gap_log2,"log2 of the depth ratio, sign ignored",after stopping,50,-0.014143939321626452,-0.16692526825912554,0.15789029650777253

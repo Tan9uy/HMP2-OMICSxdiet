@@ -1,0 +1,3 @@
+"space","rho_median","rho_low","rho_high","rho_bound_95","probability_rho_above_0_1","likelihood_ratio_rho_0"
+"microbiome",0,0,0.08,0.06,0.013618645160222,52.2185479088069
+"diet",0.01,0,0.12,0.09,0.0351936051278243,45.6012835373329

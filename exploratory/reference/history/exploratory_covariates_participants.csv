@@ -1,0 +1,4 @@
+group,participants,age_known,age_median,age_min,age_max,under_18,women,men,centre: Cincinnati,centre: Cedars-Sinai,centre: MGH,centre: MGH Pediatrics,centre: Emory
+CD,35,35,16.0,8.0,62.0,20,17,18,11,9,6,6,3.0
+UC,19,19,26.0,6.0,76.0,7,12,7,2,7,5,4,1.0
+nonIBD,22,22,26.0,6.0,69.0,9,9,13,6,1,12,3,0.0

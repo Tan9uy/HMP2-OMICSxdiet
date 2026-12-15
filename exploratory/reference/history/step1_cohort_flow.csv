@@ -1,0 +1,14 @@
+stage,CD,UC,non-IBD,All
+source participants,65,38,27,130
+assays,750,459,429,1638
+participant-days,736,444,413,1593
+days with a positive full profile,722,423,395,1540
+days also with a whole-grain answer,710,415,391,1516
+participants with such a day,64,37,27,128
+eligible pairs,497,288,274,1059
+participants with an eligible pair,52,31,27,110
+pairs with positive panel abundance,492,287,274,1053
+pairs with all 21 items,412,256,224,892
+participants with all 21 items,52,31,26,109
+primary pairs,351,183,236,770
+primary participants,35,19,22,76

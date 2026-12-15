@@ -1,0 +1,1893 @@
+"set","model","term","genus","estimate"
+"CD","main","sugared drinks","Alistipes",-0.30272851643261
+"CD","main","diet drinks","Alistipes",-0.857448728351315
+"CD","main","fruit juice","Alistipes",-0.271960849565385
+"CD","main","water","Alistipes",0.269589418789606
+"CD","main","alcohol","Alistipes",0.128866971722773
+"CD","main","yogurt","Alistipes",-0.078875201646479
+"CD","main","dairy","Alistipes",0.338195807339033
+"CD","main","probiotic","Alistipes",0.100506895574425
+"CD","main","fruits","Alistipes",0.223822943765409
+"CD","main","vegetables","Alistipes",0.0573282119073978
+"CD","main","beans","Alistipes",-0.74853980533285
+"CD","main","whole grain","Alistipes",-0.0664584465891395
+"CD","main","starch","Alistipes",0.0430340655267287
+"CD","main","eggs","Alistipes",-0.195808983206789
+"CD","main","processed meat","Alistipes",0.380370059578941
+"CD","main","red meat","Alistipes",0.212957134382853
+"CD","main","white meat","Alistipes",-0.342723443879802
+"CD","main","shellfish","Alistipes",0.283042811142282
+"CD","main","fish","Alistipes",0.129458125749249
+"CD","main","sweets","Alistipes",0.40568177569787
+"CD","main","tea or coffee","Alistipes",0.433438355958864
+"CD","main","weeks","Alistipes",-0.157377309631281
+"CD","main","sugared drinks","Anaerostipes",-0.135044406338874
+"CD","main","diet drinks","Anaerostipes",-0.408896807543193
+"CD","main","fruit juice","Anaerostipes",0.144832438738913
+"CD","main","water","Anaerostipes",-0.191847189942559
+"CD","main","alcohol","Anaerostipes",-0.502562103553029
+"CD","main","yogurt","Anaerostipes",-1.06617601473131
+"CD","main","dairy","Anaerostipes",0.726515359608898
+"CD","main","probiotic","Anaerostipes",-0.912867727186328
+"CD","main","fruits","Anaerostipes",-0.316967407925422
+"CD","main","vegetables","Anaerostipes",0.729605306597527
+"CD","main","beans","Anaerostipes",0.888069587655583
+"CD","main","whole grain","Anaerostipes",0.136547218295452
+"CD","main","starch","Anaerostipes",0.0270374296023329
+"CD","main","eggs","Anaerostipes",-0.766597335053817
+"CD","main","processed meat","Anaerostipes",0.0680369993780344
+"CD","main","red meat","Anaerostipes",-0.351237441915526
+"CD","main","white meat","Anaerostipes",0.386200763625197
+"CD","main","shellfish","Anaerostipes",-0.512378421961846
+"CD","main","fish","Anaerostipes",-0.194301311456323
+"CD","main","sweets","Anaerostipes",-0.484505739791818
+"CD","main","tea or coffee","Anaerostipes",-0.561760326509496
+"CD","main","weeks","Anaerostipes",-0.498657664329066
+"CD","main","sugared drinks","Bacteroides",0.307591045736407
+"CD","main","diet drinks","Bacteroides",0.531684950658218
+"CD","main","fruit juice","Bacteroides",-0.367616088861061
+"CD","main","water","Bacteroides",-0.0927639328035768
+"CD","main","alcohol","Bacteroides",0.405950396538671
+"CD","main","yogurt","Bacteroides",-0.0793905399434801
+"CD","main","dairy","Bacteroides",-0.0230691817661897
+"CD","main","probiotic","Bacteroides",0.0818617964713385
+"CD","main","fruits","Bacteroides",0.40238829451528
+"CD","main","vegetables","Bacteroides",-0.238100154220469
+"CD","main","beans","Bacteroides",-0.528920208690386
+"CD","main","whole grain","Bacteroides",0.119515184383122
+"CD","main","starch","Bacteroides",0.348732848396729
+"CD","main","eggs","Bacteroides",0.349077952081978
+"CD","main","processed meat","Bacteroides",0.234083465188993
+"CD","main","red meat","Bacteroides",0.0594084155278032
+"CD","main","white meat","Bacteroides",-0.557641791552397
+"CD","main","shellfish","Bacteroides",0.14691976730456
+"CD","main","fish","Bacteroides",0.240761862764425
+"CD","main","sweets","Bacteroides",0.212285301661739
+"CD","main","tea or coffee","Bacteroides",-0.0661347510781842
+"CD","main","weeks","Bacteroides",0.117245488599234
+"CD","main","sugared drinks","Bifidobacterium",-0.119385984043913
+"CD","main","diet drinks","Bifidobacterium",-0.520747898232986
+"CD","main","fruit juice","Bifidobacterium",0.0939020928213987
+"CD","main","water","Bifidobacterium",-0.0077189746605672
+"CD","main","alcohol","Bifidobacterium",-1.01222736589884
+"CD","main","yogurt","Bifidobacterium",0.0604586656746676
+"CD","main","dairy","Bifidobacterium",-0.268265081418606
+"CD","main","probiotic","Bifidobacterium",1.58820514653747
+"CD","main","fruits","Bifidobacterium",-0.155887884858075
+"CD","main","vegetables","Bifidobacterium",0.12968218990035
+"CD","main","beans","Bifidobacterium",0.845830873581416
+"CD","main","whole grain","Bifidobacterium",0.244103222697106
+"CD","main","starch","Bifidobacterium",-0.23011752363293
+"CD","main","eggs","Bifidobacterium",0.539825416098703
+"CD","main","processed meat","Bifidobacterium",-0.2702997450477
+"CD","main","red meat","Bifidobacterium",-0.433336583340216
+"CD","main","white meat","Bifidobacterium",0.0358072115319009
+"CD","main","shellfish","Bifidobacterium",1.16971369885613
+"CD","main","fish","Bifidobacterium",-0.0925807544335744
+"CD","main","sweets","Bifidobacterium",-1.27465154509085
+"CD","main","tea or coffee","Bifidobacterium",0.0810214346145984
+"CD","main","weeks","Bifidobacterium",0.0502047545274065
+"CD","main","sugared drinks","Blautia",0.647870796677056
+"CD","main","diet drinks","Blautia",0.333061721498401
+"CD","main","fruit juice","Blautia",0.270828584086231
+"CD","main","water","Blautia",-0.138355944526123
+"CD","main","alcohol","Blautia",-1.63447112195167
+"CD","main","yogurt","Blautia",0.192560347633716
+"CD","main","dairy","Blautia",-0.1918515420075
+"CD","main","probiotic","Blautia",0.324154152768789
+"CD","main","fruits","Blautia",-0.232633623667146
+"CD","main","vegetables","Blautia",-0.169393782742242
+"CD","main","beans","Blautia",-0.037969730836538
+"CD","main","whole grain","Blautia",0.267735008930761
+"CD","main","starch","Blautia",-0.13616086573249
+"CD","main","eggs","Blautia",-0.521332036889897
+"CD","main","processed meat","Blautia",0.280965765134289
+"CD","main","red meat","Blautia",0.500130023419336
+"CD","main","white meat","Blautia",-0.204376410559331
+"CD","main","shellfish","Blautia",-0.79108792502406
+"CD","main","fish","Blautia",-0.0157804484561689
+"CD","main","sweets","Blautia",0.156486984825001
+"CD","main","tea or coffee","Blautia",0.464606648293258
+"CD","main","weeks","Blautia",-0.0371584287400005
+"CD","main","sugared drinks","Clostridium",0.392191947116524
+"CD","main","diet drinks","Clostridium",-2.28324973270463
+"CD","main","fruit juice","Clostridium",0.237616132875417
+"CD","main","water","Clostridium",0.632055659853682
+"CD","main","alcohol","Clostridium",0.0803057832090278
+"CD","main","yogurt","Clostridium",0.760922955206032
+"CD","main","dairy","Clostridium",-0.586754030619937
+"CD","main","probiotic","Clostridium",-0.213239680829706
+"CD","main","fruits","Clostridium",-0.0423913049432685
+"CD","main","vegetables","Clostridium",0.476633990792657
+"CD","main","beans","Clostridium",-1.03969104498485
+"CD","main","whole grain","Clostridium",0.885851581969571
+"CD","main","starch","Clostridium",0.405185213034217
+"CD","main","eggs","Clostridium",0.716843727528632
+"CD","main","processed meat","Clostridium",0.265904658364107
+"CD","main","red meat","Clostridium",-0.576272071916172
+"CD","main","white meat","Clostridium",0.653005914974313
+"CD","main","shellfish","Clostridium",-1.72573234306661
+"CD","main","fish","Clostridium",0.0141514884461736
+"CD","main","sweets","Clostridium",0.657383912996612
+"CD","main","tea or coffee","Clostridium",0.507686334971165
+"CD","main","weeks","Clostridium",-0.351824600316611
+"CD","main","sugared drinks","Collinsella",-0.617140162649344
+"CD","main","diet drinks","Collinsella",1.58964045078363
+"CD","main","fruit juice","Collinsella",0.229322516794007
+"CD","main","water","Collinsella",0.0229957039938787
+"CD","main","alcohol","Collinsella",0.639824639255506
+"CD","main","yogurt","Collinsella",0.697517238240362
+"CD","main","dairy","Collinsella",0.260002714093233
+"CD","main","probiotic","Collinsella",0.118347320696829
+"CD","main","fruits","Collinsella",-0.309090916011647
+"CD","main","vegetables","Collinsella",-0.114397719871498
+"CD","main","beans","Collinsella",0.445275769653835
+"CD","main","whole grain","Collinsella",0.50069944929492
+"CD","main","starch","Collinsella",-0.963741327603586
+"CD","main","eggs","Collinsella",-0.290231426019237
+"CD","main","processed meat","Collinsella",-0.637798030538281
+"CD","main","red meat","Collinsella",0.211079550845985
+"CD","main","white meat","Collinsella",0.65707976060626
+"CD","main","shellfish","Collinsella",0.986482316319972
+"CD","main","fish","Collinsella",0.365335607414966
+"CD","main","sweets","Collinsella",0.268403151596369
+"CD","main","tea or coffee","Collinsella",0.185323065413048
+"CD","main","weeks","Collinsella",-0.0937170005656699
+"CD","main","sugared drinks","Dialister",-0.299974493043411
+"CD","main","diet drinks","Dialister",-0.311962871286317
+"CD","main","fruit juice","Dialister",-0.268179237780025
+"CD","main","water","Dialister",-0.30853403532669
+"CD","main","alcohol","Dialister",-0.348938464694798
+"CD","main","yogurt","Dialister",-0.541994792569688
+"CD","main","dairy","Dialister",-0.284361987796934
+"CD","main","probiotic","Dialister",-2.17314566489156
+"CD","main","fruits","Dialister",0.128150275082582
+"CD","main","vegetables","Dialister",-0.994836253533688
+"CD","main","beans","Dialister",0.221513872730341
+"CD","main","whole grain","Dialister",-0.849387251505719
+"CD","main","starch","Dialister",0.509107913571698
+"CD","main","eggs","Dialister",-0.174317497128763
+"CD","main","processed meat","Dialister",-0.607361443944049
+"CD","main","red meat","Dialister",0.368537249073621
+"CD","main","white meat","Dialister",0.145549147577069
+"CD","main","shellfish","Dialister",1.26379294321925
+"CD","main","fish","Dialister",-0.743631408733364
+"CD","main","sweets","Dialister",0.717790459755696
+"CD","main","tea or coffee","Dialister",1.48163838960115
+"CD","main","weeks","Dialister",0.0356534515444487
+"CD","main","sugared drinks","Dorea",-0.0729473021982624
+"CD","main","diet drinks","Dorea",-0.3541318825806
+"CD","main","fruit juice","Dorea",-0.217737109980697
+"CD","main","water","Dorea",0.104678433136926
+"CD","main","alcohol","Dorea",0.269639403628401
+"CD","main","yogurt","Dorea",-0.138644221813042
+"CD","main","dairy","Dorea",0.214014459761263
+"CD","main","probiotic","Dorea",0.785687964192576
+"CD","main","fruits","Dorea",0.563353997258893
+"CD","main","vegetables","Dorea",0.29405210826244
+"CD","main","beans","Dorea",-0.0277377771280343
+"CD","main","whole grain","Dorea",-0.486138702011987
+"CD","main","starch","Dorea",-0.59794052729786
+"CD","main","eggs","Dorea",0.131740058681916
+"CD","main","processed meat","Dorea",-0.614675201857667
+"CD","main","red meat","Dorea",0.225996126697978
+"CD","main","white meat","Dorea",-0.496298329030276
+"CD","main","shellfish","Dorea",0.181634640009419
+"CD","main","fish","Dorea",-0.155140685753069
+"CD","main","sweets","Dorea",-0.271375662620559
+"CD","main","tea or coffee","Dorea",0.203569008503211
+"CD","main","weeks","Dorea",0.0343506343538315
+"CD","main","sugared drinks","Escherichia",-1.04275034715168
+"CD","main","diet drinks","Escherichia",-0.297878315215187
+"CD","main","fruit juice","Escherichia",0.758999317972162
+"CD","main","water","Escherichia",-0.0577113866696295
+"CD","main","alcohol","Escherichia",-0.78625250857189
+"CD","main","yogurt","Escherichia",0.246704097792133
+"CD","main","dairy","Escherichia",-1.29623305742948
+"CD","main","probiotic","Escherichia",0.476109438970836
+"CD","main","fruits","Escherichia",-0.29361996955953
+"CD","main","vegetables","Escherichia",-0.137668097381895
+"CD","main","beans","Escherichia",0.82731642933347
+"CD","main","whole grain","Escherichia",-0.297989353050645
+"CD","main","starch","Escherichia",0.784463222674998
+"CD","main","eggs","Escherichia",0.373548823399478
+"CD","main","processed meat","Escherichia",0.26452093167114
+"CD","main","red meat","Escherichia",0.636932276730247
+"CD","main","white meat","Escherichia",0.947407760085228
+"CD","main","shellfish","Escherichia",-0.935689790722759
+"CD","main","fish","Escherichia",0.897532614798508
+"CD","main","sweets","Escherichia",0.236487086565014
+"CD","main","tea or coffee","Escherichia",0.0490156737941166
+"CD","main","weeks","Escherichia",0.931611445268991
+"CD","main","sugared drinks","Eubacterium",0.391051126949259
+"CD","main","diet drinks","Eubacterium",-0.000251137878030955
+"CD","main","fruit juice","Eubacterium",-0.0915443545233768
+"CD","main","water","Eubacterium",-0.687006631570555
+"CD","main","alcohol","Eubacterium",0.659981826113787
+"CD","main","yogurt","Eubacterium",-0.175203336394495
+"CD","main","dairy","Eubacterium",-0.136268738728214
+"CD","main","probiotic","Eubacterium",-0.214430770724922
+"CD","main","fruits","Eubacterium",-0.0575080461574475
+"CD","main","vegetables","Eubacterium",0.0502561200394952
+"CD","main","beans","Eubacterium",0.0188302516603954
+"CD","main","whole grain","Eubacterium",0.0329384353898089
+"CD","main","starch","Eubacterium",0.0859619695246353
+"CD","main","eggs","Eubacterium",0.0671310977243639
+"CD","main","processed meat","Eubacterium",0.0413895709986302
+"CD","main","red meat","Eubacterium",1.22654702077124
+"CD","main","white meat","Eubacterium",-0.191195933150836
+"CD","main","shellfish","Eubacterium",-0.170913567234909
+"CD","main","fish","Eubacterium",-0.0693952976750222
+"CD","main","sweets","Eubacterium",-0.340206505173611
+"CD","main","tea or coffee","Eubacterium",-0.00315791175097904
+"CD","main","weeks","Eubacterium",-0.12432868411527
+"CD","main","sugared drinks","Faecalibacterium",0.149847405134031
+"CD","main","diet drinks","Faecalibacterium",-0.120931538439549
+"CD","main","fruit juice","Faecalibacterium",-0.568623015201997
+"CD","main","water","Faecalibacterium",0.692308867433976
+"CD","main","alcohol","Faecalibacterium",0.70453475864812
+"CD","main","yogurt","Faecalibacterium",-0.421326719671075
+"CD","main","dairy","Faecalibacterium",0.299648561459404
+"CD","main","probiotic","Faecalibacterium",0.225404225736731
+"CD","main","fruits","Faecalibacterium",-0.247717583900204
+"CD","main","vegetables","Faecalibacterium",-0.353428056708203
+"CD","main","beans","Faecalibacterium",-0.688329179866612
+"CD","main","whole grain","Faecalibacterium",0.0156706001415354
+"CD","main","starch","Faecalibacterium",-0.567212310980175
+"CD","main","eggs","Faecalibacterium",0.458790825102213
+"CD","main","processed meat","Faecalibacterium",-0.0404026226768946
+"CD","main","red meat","Faecalibacterium",-0.0940952036063648
+"CD","main","white meat","Faecalibacterium",-0.87172060845573
+"CD","main","shellfish","Faecalibacterium",0.0133760327147463
+"CD","main","fish","Faecalibacterium",-1.0893533930353
+"CD","main","sweets","Faecalibacterium",0.000516455474315787
+"CD","main","tea or coffee","Faecalibacterium",-0.495312097756993
+"CD","main","weeks","Faecalibacterium",0.330878791659467
+"CD","main","sugared drinks","Flavonifractor",-0.549482277906078
+"CD","main","diet drinks","Flavonifractor",-0.296153944296347
+"CD","main","fruit juice","Flavonifractor",-0.377285569026362
+"CD","main","water","Flavonifractor",1.04877121217591
+"CD","main","alcohol","Flavonifractor",0.367819221294902
+"CD","main","yogurt","Flavonifractor",0.300062448040925
+"CD","main","dairy","Flavonifractor",-0.161035522865628
+"CD","main","probiotic","Flavonifractor",-0.0497416309820293
+"CD","main","fruits","Flavonifractor",-0.240647198295527
+"CD","main","vegetables","Flavonifractor",0.885906538723683
+"CD","main","beans","Flavonifractor",-0.22225594585581
+"CD","main","whole grain","Flavonifractor",-0.487054560745096
+"CD","main","starch","Flavonifractor",0.20447510043447
+"CD","main","eggs","Flavonifractor",0.323864177824021
+"CD","main","processed meat","Flavonifractor",0.395608892973363
+"CD","main","red meat","Flavonifractor",0.0719573436378601
+"CD","main","white meat","Flavonifractor",0.0181680446830211
+"CD","main","shellfish","Flavonifractor",-1.76428535884558
+"CD","main","fish","Flavonifractor",0.559167502362662
+"CD","main","sweets","Flavonifractor",-0.851950343522105
+"CD","main","tea or coffee","Flavonifractor",0.05932567214686
+"CD","main","weeks","Flavonifractor",-0.131673389606759
+"CD","main","sugared drinks","Fusicatenibacter",0.187539214340506
+"CD","main","diet drinks","Fusicatenibacter",0.586045450198108
+"CD","main","fruit juice","Fusicatenibacter",0.883492424061801
+"CD","main","water","Fusicatenibacter",-0.0443028139275016
+"CD","main","alcohol","Fusicatenibacter",-0.578379207324113
+"CD","main","yogurt","Fusicatenibacter",-0.23973199386054
+"CD","main","dairy","Fusicatenibacter",0.313102470726271
+"CD","main","probiotic","Fusicatenibacter",1.05094762689826
+"CD","main","fruits","Fusicatenibacter",0.0584559863338088
+"CD","main","vegetables","Fusicatenibacter",-0.163635750816874
+"CD","main","beans","Fusicatenibacter",-1.5839620449771
+"CD","main","whole grain","Fusicatenibacter",0.402062025644403
+"CD","main","starch","Fusicatenibacter",0.205490231896328
+"CD","main","eggs","Fusicatenibacter",-0.381415364460941
+"CD","main","processed meat","Fusicatenibacter",-0.829561068152124
+"CD","main","red meat","Fusicatenibacter",0.0353250682216221
+"CD","main","white meat","Fusicatenibacter",-0.17397375775877
+"CD","main","shellfish","Fusicatenibacter",-0.0156431059252497
+"CD","main","fish","Fusicatenibacter",-0.247127847226095
+"CD","main","sweets","Fusicatenibacter",-0.03632003166725
+"CD","main","tea or coffee","Fusicatenibacter",-0.797028174968018
+"CD","main","weeks","Fusicatenibacter",-0.269410854406172
+"CD","main","sugared drinks","Lachnoclostridium",-0.290356649690058
+"CD","main","diet drinks","Lachnoclostridium",-0.216768295422708
+"CD","main","fruit juice","Lachnoclostridium",0.0711483563699434
+"CD","main","water","Lachnoclostridium",-0.20510941404942
+"CD","main","alcohol","Lachnoclostridium",-0.0666853999786174
+"CD","main","yogurt","Lachnoclostridium",0.452167100855943
+"CD","main","dairy","Lachnoclostridium",0.394987506899331
+"CD","main","probiotic","Lachnoclostridium",-0.917329263528814
+"CD","main","fruits","Lachnoclostridium",-0.0323032116108101
+"CD","main","vegetables","Lachnoclostridium",0.410347153005251
+"CD","main","beans","Lachnoclostridium",0.555212511903373
+"CD","main","whole grain","Lachnoclostridium",-0.277824093424003
+"CD","main","starch","Lachnoclostridium",-0.053599050615991
+"CD","main","eggs","Lachnoclostridium",0.358292331607331
+"CD","main","processed meat","Lachnoclostridium",-0.197626720963619
+"CD","main","red meat","Lachnoclostridium",-1.28021730963591
+"CD","main","white meat","Lachnoclostridium",0.163589360858824
+"CD","main","shellfish","Lachnoclostridium",-1.54120475937473
+"CD","main","fish","Lachnoclostridium",-0.171423006192751
+"CD","main","sweets","Lachnoclostridium",0.479473906298626
+"CD","main","tea or coffee","Lachnoclostridium",0.138915874704121
+"CD","main","weeks","Lachnoclostridium",0.289169801287172
+"CD","main","sugared drinks","Lachnospiraceae_unclassified",0.264756985768105
+"CD","main","diet drinks","Lachnospiraceae_unclassified",0.880780443567657
+"CD","main","fruit juice","Lachnospiraceae_unclassified",0.246716690349838
+"CD","main","water","Lachnospiraceae_unclassified",-1.68465958609506
+"CD","main","alcohol","Lachnospiraceae_unclassified",0.244333110507214
+"CD","main","yogurt","Lachnospiraceae_unclassified",-0.277580029886755
+"CD","main","dairy","Lachnospiraceae_unclassified",0.00643416808319104
+"CD","main","probiotic","Lachnospiraceae_unclassified",0.769093581016717
+"CD","main","fruits","Lachnospiraceae_unclassified",-0.0946483015094617
+"CD","main","vegetables","Lachnospiraceae_unclassified",-1.01190947260708
+"CD","main","beans","Lachnospiraceae_unclassified",0.842205444364601
+"CD","main","whole grain","Lachnospiraceae_unclassified",0.688250431246671
+"CD","main","starch","Lachnospiraceae_unclassified",-0.198069674647081
+"CD","main","eggs","Lachnospiraceae_unclassified",-0.207705662977961
+"CD","main","processed meat","Lachnospiraceae_unclassified",-0.500790193866196
+"CD","main","red meat","Lachnospiraceae_unclassified",0.128327461951125
+"CD","main","white meat","Lachnospiraceae_unclassified",0.349773768207474
+"CD","main","shellfish","Lachnospiraceae_unclassified",0.92480311487458
+"CD","main","fish","Lachnospiraceae_unclassified",-0.811524927896433
+"CD","main","sweets","Lachnospiraceae_unclassified",-0.170813880223467
+"CD","main","tea or coffee","Lachnospiraceae_unclassified",-0.873273754883956
+"CD","main","weeks","Lachnospiraceae_unclassified",-0.465704887178234
+"CD","main","sugared drinks","Odoribacter",-0.462910752059026
+"CD","main","diet drinks","Odoribacter",0.323278589914751
+"CD","main","fruit juice","Odoribacter",-0.355609465386259
+"CD","main","water","Odoribacter",-0.308397488048109
+"CD","main","alcohol","Odoribacter",0.424938716349711
+"CD","main","yogurt","Odoribacter",-0.150640814427696
+"CD","main","dairy","Odoribacter",0.140444598866958
+"CD","main","probiotic","Odoribacter",0.0506304375481723
+"CD","main","fruits","Odoribacter",0.0271199801957646
+"CD","main","vegetables","Odoribacter",-0.223311331162758
+"CD","main","beans","Odoribacter",-0.298536394057446
+"CD","main","whole grain","Odoribacter",-0.367440883045968
+"CD","main","starch","Odoribacter",0.223348249129074
+"CD","main","eggs","Odoribacter",-0.0713172813555754
+"CD","main","processed meat","Odoribacter",0.403913170422543
+"CD","main","red meat","Odoribacter",-0.295001571955955
+"CD","main","white meat","Odoribacter",-0.581560776355103
+"CD","main","shellfish","Odoribacter",0.852618765552423
+"CD","main","fish","Odoribacter",-0.147729196274396
+"CD","main","sweets","Odoribacter",0.0200956943568155
+"CD","main","tea or coffee","Odoribacter",0.124446133666208
+"CD","main","weeks","Odoribacter",0.108968377306095
+"CD","main","sugared drinks","Parabacteroides",0.26200060537352
+"CD","main","diet drinks","Parabacteroides",-0.387814575838256
+"CD","main","fruit juice","Parabacteroides",-0.73431617619602
+"CD","main","water","Parabacteroides",0.461021655286159
+"CD","main","alcohol","Parabacteroides",0.300477028776121
+"CD","main","yogurt","Parabacteroides",-0.2615904762826
+"CD","main","dairy","Parabacteroides",0.0819440516456164
+"CD","main","probiotic","Parabacteroides",-0.47038940373267
+"CD","main","fruits","Parabacteroides",0.494754757440819
+"CD","main","vegetables","Parabacteroides",-0.0415750258432451
+"CD","main","beans","Parabacteroides",-0.481595480113232
+"CD","main","whole grain","Parabacteroides",0.151713113535047
+"CD","main","starch","Parabacteroides",0.181295081366795
+"CD","main","eggs","Parabacteroides",0.274939478698289
+"CD","main","processed meat","Parabacteroides",0.229001469569929
+"CD","main","red meat","Parabacteroides",-0.104753530192034
+"CD","main","white meat","Parabacteroides",0.0228099909871493
+"CD","main","shellfish","Parabacteroides",0.529914125725424
+"CD","main","fish","Parabacteroides",0.00723010945175424
+"CD","main","sweets","Parabacteroides",0.172714772076127
+"CD","main","tea or coffee","Parabacteroides",0.108736157150546
+"CD","main","weeks","Parabacteroides",0.0334374416726325
+"CD","main","sugared drinks","Roseburia",0.106899064593951
+"CD","main","diet drinks","Roseburia",1.06248728687042
+"CD","main","fruit juice","Roseburia",-0.412835343958238
+"CD","main","water","Roseburia",-0.0418891723033149
+"CD","main","alcohol","Roseburia",0.835269023532194
+"CD","main","yogurt","Roseburia",-0.750606867197546
+"CD","main","dairy","Roseburia",0.249443834153111
+"CD","main","probiotic","Roseburia",1.13850908446594
+"CD","main","fruits","Roseburia",1.44526075313339
+"CD","main","vegetables","Roseburia",-0.184352529611836
+"CD","main","beans","Roseburia",-0.76148655228825
+"CD","main","whole grain","Roseburia",0.0271500916429335
+"CD","main","starch","Roseburia",-0.31316642330105
+"CD","main","eggs","Roseburia",0.476318609485132
+"CD","main","processed meat","Roseburia",0.289861629854322
+"CD","main","red meat","Roseburia",-0.269668067575206
+"CD","main","white meat","Roseburia",-0.0227691336976739
+"CD","main","shellfish","Roseburia",-0.0209503486122159
+"CD","main","fish","Roseburia",-0.188402897029094
+"CD","main","sweets","Roseburia",0.92419733173714
+"CD","main","tea or coffee","Roseburia",-0.193530429434943
+"CD","main","weeks","Roseburia",-0.378974859588136
+"CD","main","sugared drinks","Ruminococcaceae_unclassified",0.381902066747158
+"CD","main","diet drinks","Ruminococcaceae_unclassified",0.011904901547867
+"CD","main","fruit juice","Ruminococcaceae_unclassified",0.140335975886687
+"CD","main","water","Ruminococcaceae_unclassified",0.376073540752641
+"CD","main","alcohol","Ruminococcaceae_unclassified",0.0842739542546727
+"CD","main","yogurt","Ruminococcaceae_unclassified",0.312125374925892
+"CD","main","dairy","Ruminococcaceae_unclassified",0.227143742750148
+"CD","main","probiotic","Ruminococcaceae_unclassified",-1.09357764929271
+"CD","main","fruits","Ruminococcaceae_unclassified",-0.253204796534985
+"CD","main","vegetables","Ruminococcaceae_unclassified",0.427144340138102
+"CD","main","beans","Ruminococcaceae_unclassified",0.561881332348169
+"CD","main","whole grain","Ruminococcaceae_unclassified",0.889433064671955
+"CD","main","starch","Ruminococcaceae_unclassified",-0.308864808338986
+"CD","main","eggs","Ruminococcaceae_unclassified",-0.491807967832014
+"CD","main","processed meat","Ruminococcaceae_unclassified",0.139343247992933
+"CD","main","red meat","Ruminococcaceae_unclassified",-0.179784826192941
+"CD","main","white meat","Ruminococcaceae_unclassified",-0.370161651218753
+"CD","main","shellfish","Ruminococcaceae_unclassified",0.721612951854593
+"CD","main","fish","Ruminococcaceae_unclassified",0.903658646498831
+"CD","main","sweets","Ruminococcaceae_unclassified",-0.355589128471312
+"CD","main","tea or coffee","Ruminococcaceae_unclassified",-0.739267524678254
+"CD","main","weeks","Ruminococcaceae_unclassified",-0.22570218085701
+"CD","main","sugared drinks","Ruminococcus",0.393890938698559
+"CD","main","diet drinks","Ruminococcus",0.449251581863168
+"CD","main","fruit juice","Ruminococcus",0.252282884773203
+"CD","main","water","Ruminococcus",0.239365799476874
+"CD","main","alcohol","Ruminococcus",0.225027460854751
+"CD","main","yogurt","Ruminococcus",0.114358838723712
+"CD","main","dairy","Ruminococcus",0.175089865890089
+"CD","main","probiotic","Ruminococcus",0.110734905980362
+"CD","main","fruits","Ruminococcus",-0.113460220016149
+"CD","main","vegetables","Ruminococcus",-0.0418381956743347
+"CD","main","beans","Ruminococcus",-0.349989206826229
+"CD","main","whole grain","Ruminococcus",-0.555928585242419
+"CD","main","starch","Ruminococcus",0.100601136779293
+"CD","main","eggs","Ruminococcus",-0.303415428138683
+"CD","main","processed meat","Ruminococcus",0.5487357318646
+"CD","main","red meat","Ruminococcus",0.0146349761095212
+"CD","main","white meat","Ruminococcus",-0.461458277290876
+"CD","main","shellfish","Ruminococcus",1.27637554596359
+"CD","main","fish","Ruminococcus",-0.00160859838310096
+"CD","main","sweets","Ruminococcus",-0.240115039385313
+"CD","main","tea or coffee","Ruminococcus",0.582028758931127
+"CD","main","weeks","Ruminococcus",0.662875648399482
+"CD","main","sugared drinks","Ruthenibacterium",0.407179694378179
+"CD","main","diet drinks","Ruthenibacterium",0.28810035088689
+"CD","main","fruit juice","Ruthenibacterium",0.336229795749823
+"CD","main","water","Ruthenibacterium",-0.0785637209765511
+"CD","main","alcohol","Ruthenibacterium",-0.441726122712901
+"CD","main","yogurt","Ruthenibacterium",1.04488394133134
+"CD","main","dairy","Ruthenibacterium",-0.479127998644065
+"CD","main","probiotic","Ruthenibacterium",-0.775470785689704
+"CD","main","fruits","Ruthenibacterium",-0.953226522736272
+"CD","main","vegetables","Ruthenibacterium",0.213490410807217
+"CD","main","beans","Ruthenibacterium",1.56287729772615
+"CD","main","whole grain","Ruthenibacterium",-0.973447552228314
+"CD","main","starch","Ruthenibacterium",0.250140050212849
+"CD","main","eggs","Ruthenibacterium",-0.666423515168385
+"CD","main","processed meat","Ruthenibacterium",0.156779434054709
+"CD","main","red meat","Ruthenibacterium",-0.107466041038864
+"CD","main","white meat","Ruthenibacterium",0.894488389813112
+"CD","main","shellfish","Ruthenibacterium",-0.872401092769009
+"CD","main","fish","Ruthenibacterium",0.810703815058119
+"CD","main","sweets","Ruthenibacterium",-0.22598895709504
+"CD","main","tea or coffee","Ruthenibacterium",-0.690286536687448
+"CD","main","weeks","Ruthenibacterium",0.14013402471545
+"UC","main","sugared drinks","Alistipes",0.956558044155495
+"UC","main","diet drinks","Alistipes",0.419717917678425
+"UC","main","fruit juice","Alistipes",1.87799858094393
+"UC","main","water","Alistipes",1.72258771144451
+"UC","main","alcohol","Alistipes",-0.0581580682700853
+"UC","main","yogurt","Alistipes",1.42342907497654
+"UC","main","dairy","Alistipes",-0.133841747269488
+"UC","main","probiotic","Alistipes",1.91539769413551
+"UC","main","fruits","Alistipes",-1.21504210958655
+"UC","main","vegetables","Alistipes",1.17250910291556
+"UC","main","beans","Alistipes",-0.282165114799199
+"UC","main","whole grain","Alistipes",0.602395679888213
+"UC","main","starch","Alistipes",0.221415615217781
+"UC","main","eggs","Alistipes",0.985583900683138
+"UC","main","processed meat","Alistipes",-0.894424610304486
+"UC","main","red meat","Alistipes",-1.00338688770165
+"UC","main","white meat","Alistipes",-0.967218328947368
+"UC","main","shellfish","Alistipes",-1.24189971832417
+"UC","main","fish","Alistipes",-0.576505333804958
+"UC","main","sweets","Alistipes",-1.44243678791563
+"UC","main","tea or coffee","Alistipes",-0.941574465598552
+"UC","main","weeks","Alistipes",0.442125750355264
+"UC","main","sugared drinks","Anaerostipes",-0.846046019745897
+"UC","main","diet drinks","Anaerostipes",-0.286061955689136
+"UC","main","fruit juice","Anaerostipes",1.18829791463937
+"UC","main","water","Anaerostipes",0.976159768761587
+"UC","main","alcohol","Anaerostipes",-0.170357664943491
+"UC","main","yogurt","Anaerostipes",1.5034641165717
+"UC","main","dairy","Anaerostipes",-1.56769181633857
+"UC","main","probiotic","Anaerostipes",0.623908188835009
+"UC","main","fruits","Anaerostipes",0.12794797940832
+"UC","main","vegetables","Anaerostipes",-1.02428842463959
+"UC","main","beans","Anaerostipes",1.03646040410504
+"UC","main","whole grain","Anaerostipes",0.988359025811235
+"UC","main","starch","Anaerostipes",0.35445240956312
+"UC","main","eggs","Anaerostipes",-0.732763890480635
+"UC","main","processed meat","Anaerostipes",0.974456969528908
+"UC","main","red meat","Anaerostipes",-0.276250310415262
+"UC","main","white meat","Anaerostipes",-0.143769366586864
+"UC","main","shellfish","Anaerostipes",1.235662254484
+"UC","main","fish","Anaerostipes",0.245441391430176
+"UC","main","sweets","Anaerostipes",-0.407768119440904
+"UC","main","tea or coffee","Anaerostipes",-1.76273733160252
+"UC","main","weeks","Anaerostipes",0.265075032541968
+"UC","main","sugared drinks","Bacteroides",-0.198170843476123
+"UC","main","diet drinks","Bacteroides",-0.898944142563396
+"UC","main","fruit juice","Bacteroides",-0.11030221574409
+"UC","main","water","Bacteroides",-1.75320058522673
+"UC","main","alcohol","Bacteroides",0.0730612389494611
+"UC","main","yogurt","Bacteroides",-0.82984141503487
+"UC","main","dairy","Bacteroides",0.603687099521593
+"UC","main","probiotic","Bacteroides",-0.254368254602921
+"UC","main","fruits","Bacteroides",-0.294323550807172
+"UC","main","vegetables","Bacteroides",-0.491973183103721
+"UC","main","beans","Bacteroides",-0.12027745907837
+"UC","main","whole grain","Bacteroides",-0.263004315221176
+"UC","main","starch","Bacteroides",-0.013015709978515
+"UC","main","eggs","Bacteroides",-0.256706852421465
+"UC","main","processed meat","Bacteroides",-0.559558340559548
+"UC","main","red meat","Bacteroides",-0.193109933496841
+"UC","main","white meat","Bacteroides",0.24300977288895
+"UC","main","shellfish","Bacteroides",-0.92950134903765
+"UC","main","fish","Bacteroides",-0.0134334246651463
+"UC","main","sweets","Bacteroides",-0.0660305661690283
+"UC","main","tea or coffee","Bacteroides",0.821665280022093
+"UC","main","weeks","Bacteroides",0.0454340628522976
+"UC","main","sugared drinks","Bifidobacterium",1.80057174054936
+"UC","main","diet drinks","Bifidobacterium",0.573789128712623
+"UC","main","fruit juice","Bifidobacterium",-1.62372708222604
+"UC","main","water","Bifidobacterium",-0.260252795112517
+"UC","main","alcohol","Bifidobacterium",-0.347348370661595
+"UC","main","yogurt","Bifidobacterium",0.528753619815912
+"UC","main","dairy","Bifidobacterium",-0.377213479551362
+"UC","main","probiotic","Bifidobacterium",0.984796482643749
+"UC","main","fruits","Bifidobacterium",0.0565594059142391
+"UC","main","vegetables","Bifidobacterium",-0.345186982664432
+"UC","main","beans","Bifidobacterium",-1.26617331189212
+"UC","main","whole grain","Bifidobacterium",-0.0315838489987699
+"UC","main","starch","Bifidobacterium",0.646688380552636
+"UC","main","eggs","Bifidobacterium",-0.0311230788715677
+"UC","main","processed meat","Bifidobacterium",0.671614639024947
+"UC","main","red meat","Bifidobacterium",-0.166810755458459
+"UC","main","white meat","Bifidobacterium",0.262667895893324
+"UC","main","shellfish","Bifidobacterium",-0.484922662950093
+"UC","main","fish","Bifidobacterium",0.640033260506749
+"UC","main","sweets","Bifidobacterium",1.68782957288914
+"UC","main","tea or coffee","Bifidobacterium",-1.68214120653773
+"UC","main","weeks","Bifidobacterium",0.0458236030325282
+"UC","main","sugared drinks","Blautia",-0.576165790343413
+"UC","main","diet drinks","Blautia",-1.92125259406514
+"UC","main","fruit juice","Blautia",1.40631475960183
+"UC","main","water","Blautia",1.89515475170721
+"UC","main","alcohol","Blautia",-0.883821275153509
+"UC","main","yogurt","Blautia",-0.142928622300132
+"UC","main","dairy","Blautia",-0.594258201918253
+"UC","main","probiotic","Blautia",-0.693813226829519
+"UC","main","fruits","Blautia",0.62309856229876
+"UC","main","vegetables","Blautia",0.060859790477217
+"UC","main","beans","Blautia",0.557294368549694
+"UC","main","whole grain","Blautia",0.611304140129276
+"UC","main","starch","Blautia",-0.3109902950606
+"UC","main","eggs","Blautia",-0.78098835882919
+"UC","main","processed meat","Blautia",1.1326679446736
+"UC","main","red meat","Blautia",-0.421732099400499
+"UC","main","white meat","Blautia",-0.252264562604538
+"UC","main","shellfish","Blautia",1.21155422847395
+"UC","main","fish","Blautia",0.707408304912229
+"UC","main","sweets","Blautia",0.691424648933782
+"UC","main","tea or coffee","Blautia",1.32277343945899
+"UC","main","weeks","Blautia",-0.0323950052692673
+"UC","main","sugared drinks","Clostridium",1.02712324987836
+"UC","main","diet drinks","Clostridium",0.344386117635645
+"UC","main","fruit juice","Clostridium",-0.292984421871715
+"UC","main","water","Clostridium",-1.53017115676593
+"UC","main","alcohol","Clostridium",-0.290356614836843
+"UC","main","yogurt","Clostridium",-2.24059790554986
+"UC","main","dairy","Clostridium",0.996523637505957
+"UC","main","probiotic","Clostridium",-1.99830466487293
+"UC","main","fruits","Clostridium",0.323101929242093
+"UC","main","vegetables","Clostridium",-0.471451829365905
+"UC","main","beans","Clostridium",0.00240956774767326
+"UC","main","whole grain","Clostridium",0.267812474461726
+"UC","main","starch","Clostridium",-0.930634654864702
+"UC","main","eggs","Clostridium",-0.546339157054926
+"UC","main","processed meat","Clostridium",-0.499404222317792
+"UC","main","red meat","Clostridium",-0.763920477271719
+"UC","main","white meat","Clostridium",-0.420206537853267
+"UC","main","shellfish","Clostridium",0.361239768186713
+"UC","main","fish","Clostridium",0.963004024654025
+"UC","main","sweets","Clostridium",0.213746493664133
+"UC","main","tea or coffee","Clostridium",2.13762050871366
+"UC","main","weeks","Clostridium",0.465890318152876
+"UC","main","sugared drinks","Collinsella",0.603294950333672
+"UC","main","diet drinks","Collinsella",0.720926773112111
+"UC","main","fruit juice","Collinsella",0.129715223248662
+"UC","main","water","Collinsella",-3.53319847999951
+"UC","main","alcohol","Collinsella",-0.932567125251838
+"UC","main","yogurt","Collinsella",-0.574015644334638
+"UC","main","dairy","Collinsella",-0.0286263173754101
+"UC","main","probiotic","Collinsella",0.813240151898091
+"UC","main","fruits","Collinsella",0.176798976656431
+"UC","main","vegetables","Collinsella",-0.275765380273905
+"UC","main","beans","Collinsella",-0.477504882891921
+"UC","main","whole grain","Collinsella",-0.149951084046459
+"UC","main","starch","Collinsella",0.402332612358187
+"UC","main","eggs","Collinsella",-0.0845088264686424
+"UC","main","processed meat","Collinsella",0.33798947351853
+"UC","main","red meat","Collinsella",0.0252444006911908
+"UC","main","white meat","Collinsella",-0.384501342625059
+"UC","main","shellfish","Collinsella",-0.155813920944362
+"UC","main","fish","Collinsella",-0.151124265094147
+"UC","main","sweets","Collinsella",0.480230981392857
+"UC","main","tea or coffee","Collinsella",1.14220530776799
+"UC","main","weeks","Collinsella",0.204987174714313
+"UC","main","sugared drinks","Dialister",1.79777251929606
+"UC","main","diet drinks","Dialister",-0.856659385149508
+"UC","main","fruit juice","Dialister",1.36445821544093
+"UC","main","water","Dialister",2.0294723732462
+"UC","main","alcohol","Dialister",-0.112592744014313
+"UC","main","yogurt","Dialister",0.00257269990986651
+"UC","main","dairy","Dialister",0.165786861964487
+"UC","main","probiotic","Dialister",0.201496328558748
+"UC","main","fruits","Dialister",-1.28110604486236
+"UC","main","vegetables","Dialister",0.911881263988479
+"UC","main","beans","Dialister",-0.0422175940132804
+"UC","main","whole grain","Dialister",-0.053546056387496
+"UC","main","starch","Dialister",0.416666907073638
+"UC","main","eggs","Dialister",0.443867866033999
+"UC","main","processed meat","Dialister",0.887895175870573
+"UC","main","red meat","Dialister",0.465366284471852
+"UC","main","white meat","Dialister",-1.24014111990826
+"UC","main","shellfish","Dialister",0.0156618763205764
+"UC","main","fish","Dialister",0.212709131160513
+"UC","main","sweets","Dialister",-0.34404710434438
+"UC","main","tea or coffee","Dialister",-1.26767240769605
+"UC","main","weeks","Dialister",-0.221546467219141
+"UC","main","sugared drinks","Dorea",1.17483205815479
+"UC","main","diet drinks","Dorea",0.183472664486413
+"UC","main","fruit juice","Dorea",0.016107108803171
+"UC","main","water","Dorea",2.41827612291148
+"UC","main","alcohol","Dorea",-0.571222792437358
+"UC","main","yogurt","Dorea",0.294937271465314
+"UC","main","dairy","Dorea",-0.472244350845261
+"UC","main","probiotic","Dorea",-0.470011192505188
+"UC","main","fruits","Dorea",-0.844062395776146
+"UC","main","vegetables","Dorea",-0.571282210352703
+"UC","main","beans","Dorea",0.753261457886188
+"UC","main","whole grain","Dorea",-0.169433574061069
+"UC","main","starch","Dorea",-0.160078880760373
+"UC","main","eggs","Dorea",0.822785916909816
+"UC","main","processed meat","Dorea",0.206571364808186
+"UC","main","red meat","Dorea",0.243945292273353
+"UC","main","white meat","Dorea",0.470891618565
+"UC","main","shellfish","Dorea",0.877318612417349
+"UC","main","fish","Dorea",-0.474967114041705
+"UC","main","sweets","Dorea",-1.09311234330546
+"UC","main","tea or coffee","Dorea",-0.968621220028488
+"UC","main","weeks","Dorea",-0.702116134128336
+"UC","main","sugared drinks","Escherichia",1.41429829960261
+"UC","main","diet drinks","Escherichia",-1.49078907510946
+"UC","main","fruit juice","Escherichia",-0.252800781732842
+"UC","main","water","Escherichia",-5.0900128094984
+"UC","main","alcohol","Escherichia",0.361284087847953
+"UC","main","yogurt","Escherichia",-0.617593768754928
+"UC","main","dairy","Escherichia",0.103591935058453
+"UC","main","probiotic","Escherichia",-0.696664177739758
+"UC","main","fruits","Escherichia",-0.115206244818442
+"UC","main","vegetables","Escherichia",0.133370329905517
+"UC","main","beans","Escherichia",-3.12546174376034
+"UC","main","whole grain","Escherichia",-2.80535409359685
+"UC","main","starch","Escherichia",-0.114737746699608
+"UC","main","eggs","Escherichia",0.424244998467793
+"UC","main","processed meat","Escherichia",-0.165575936839146
+"UC","main","red meat","Escherichia",0.55951086534496
+"UC","main","white meat","Escherichia",0.532155295158504
+"UC","main","shellfish","Escherichia",-0.457661236204062
+"UC","main","fish","Escherichia",0.8422396381556
+"UC","main","sweets","Escherichia",-0.624705554629896
+"UC","main","tea or coffee","Escherichia",2.45894893684081
+"UC","main","weeks","Escherichia",0.400833400620028
+"UC","main","sugared drinks","Eubacterium",-1.66779090473204
+"UC","main","diet drinks","Eubacterium",-0.137861550371137
+"UC","main","fruit juice","Eubacterium",-1.0426112070426
+"UC","main","water","Eubacterium",1.31003322988667
+"UC","main","alcohol","Eubacterium",0.488916044965949
+"UC","main","yogurt","Eubacterium",0.418228194632713
+"UC","main","dairy","Eubacterium",0.368565196208262
+"UC","main","probiotic","Eubacterium",0.351099060905336
+"UC","main","fruits","Eubacterium",1.83557259840085
+"UC","main","vegetables","Eubacterium",0.764511196640703
+"UC","main","beans","Eubacterium",1.4562408716642
+"UC","main","whole grain","Eubacterium",-0.434854073345701
+"UC","main","starch","Eubacterium",0.0891349995843431
+"UC","main","eggs","Eubacterium",-1.10883313540087
+"UC","main","processed meat","Eubacterium",-0.719428459406748
+"UC","main","red meat","Eubacterium",0.352922571027861
+"UC","main","white meat","Eubacterium",0.0418596042297888
+"UC","main","shellfish","Eubacterium",1.18204817071238
+"UC","main","fish","Eubacterium",-0.772295138259666
+"UC","main","sweets","Eubacterium",0.0831262409454468
+"UC","main","tea or coffee","Eubacterium",-1.11602947418076
+"UC","main","weeks","Eubacterium",0.132276150455734
+"UC","main","sugared drinks","Faecalibacterium",0.0608084002923684
+"UC","main","diet drinks","Faecalibacterium",0.485175746354912
+"UC","main","fruit juice","Faecalibacterium",-0.142327224133947
+"UC","main","water","Faecalibacterium",2.58135822543417
+"UC","main","alcohol","Faecalibacterium",-0.616325322072462
+"UC","main","yogurt","Faecalibacterium",-0.0575822174833699
+"UC","main","dairy","Faecalibacterium",0.800201056152563
+"UC","main","probiotic","Faecalibacterium",-0.573112278048406
+"UC","main","fruits","Faecalibacterium",-1.24587200463256
+"UC","main","vegetables","Faecalibacterium",-0.319956540187807
+"UC","main","beans","Faecalibacterium",-0.471822882845662
+"UC","main","whole grain","Faecalibacterium",0.0645607446903747
+"UC","main","starch","Faecalibacterium",-0.708517710864124
+"UC","main","eggs","Faecalibacterium",0.7863624267649
+"UC","main","processed meat","Faecalibacterium",0.177422878447917
+"UC","main","red meat","Faecalibacterium",0.513618263637481
+"UC","main","white meat","Faecalibacterium",0.714429904487414
+"UC","main","shellfish","Faecalibacterium",-0.377152879099031
+"UC","main","fish","Faecalibacterium",0.471905725187611
+"UC","main","sweets","Faecalibacterium",0.0600733626510487
+"UC","main","tea or coffee","Faecalibacterium",0.270796987521737
+"UC","main","weeks","Faecalibacterium",-0.531300567102632
+"UC","main","sugared drinks","Flavonifractor",-0.0569841601553384
+"UC","main","diet drinks","Flavonifractor",-0.873398918221337
+"UC","main","fruit juice","Flavonifractor",0.618259652355105
+"UC","main","water","Flavonifractor",-1.45309675128979
+"UC","main","alcohol","Flavonifractor",-0.127019675542059
+"UC","main","yogurt","Flavonifractor",-1.0918538396328
+"UC","main","dairy","Flavonifractor",0.348033865662533
+"UC","main","probiotic","Flavonifractor",-0.510097079431377
+"UC","main","fruits","Flavonifractor",-0.101143189647242
+"UC","main","vegetables","Flavonifractor",-0.569032494489785
+"UC","main","beans","Flavonifractor",-1.04116748051906
+"UC","main","whole grain","Flavonifractor",0.598346027245226
+"UC","main","starch","Flavonifractor",-0.521236154807654
+"UC","main","eggs","Flavonifractor",-0.0173337683264341
+"UC","main","processed meat","Flavonifractor",0.278084076839087
+"UC","main","red meat","Flavonifractor",-0.127008744828455
+"UC","main","white meat","Flavonifractor",-0.235480018183688
+"UC","main","shellfish","Flavonifractor",-0.947875778639646
+"UC","main","fish","Flavonifractor",-0.192372781568808
+"UC","main","sweets","Flavonifractor",0.0308429810927546
+"UC","main","tea or coffee","Flavonifractor",0.739238194948197
+"UC","main","weeks","Flavonifractor",0.333094993160101
+"UC","main","sugared drinks","Fusicatenibacter",-1.06787872718505
+"UC","main","diet drinks","Fusicatenibacter",1.24102061522931
+"UC","main","fruit juice","Fusicatenibacter",-0.974124398566042
+"UC","main","water","Fusicatenibacter",-2.07088457449665
+"UC","main","alcohol","Fusicatenibacter",-0.31798831039279
+"UC","main","yogurt","Fusicatenibacter",-0.471774607042077
+"UC","main","dairy","Fusicatenibacter",-0.406477028383875
+"UC","main","probiotic","Fusicatenibacter",0.617046028789472
+"UC","main","fruits","Fusicatenibacter",0.671694538611528
+"UC","main","vegetables","Fusicatenibacter",-0.638801932107717
+"UC","main","beans","Fusicatenibacter",0.908668935232003
+"UC","main","whole grain","Fusicatenibacter",0.584725115758663
+"UC","main","starch","Fusicatenibacter",0.488811030989627
+"UC","main","eggs","Fusicatenibacter",0.877083367921532
+"UC","main","processed meat","Fusicatenibacter",-0.536293002331477
+"UC","main","red meat","Fusicatenibacter",-0.194947018085919
+"UC","main","white meat","Fusicatenibacter",0.456417608384539
+"UC","main","shellfish","Fusicatenibacter",-0.956686252376513
+"UC","main","fish","Fusicatenibacter",-0.196289687930734
+"UC","main","sweets","Fusicatenibacter",0.637789040921638
+"UC","main","tea or coffee","Fusicatenibacter",0.12196145074604
+"UC","main","weeks","Fusicatenibacter",-0.269203191571182
+"UC","main","sugared drinks","Lachnoclostridium",0.785663080475639
+"UC","main","diet drinks","Lachnoclostridium",-1.3296709786134
+"UC","main","fruit juice","Lachnoclostridium",0.200525904567651
+"UC","main","water","Lachnoclostridium",-1.24983075376559
+"UC","main","alcohol","Lachnoclostridium",1.52102990972705
+"UC","main","yogurt","Lachnoclostridium",-0.959055736660762
+"UC","main","dairy","Lachnoclostridium",-0.993951639222167
+"UC","main","probiotic","Lachnoclostridium",-1.41101585976169
+"UC","main","fruits","Lachnoclostridium",0.289243730638184
+"UC","main","vegetables","Lachnoclostridium",0.365447740759865
+"UC","main","beans","Lachnoclostridium",0.809736986851002
+"UC","main","whole grain","Lachnoclostridium",-0.909686856733225
+"UC","main","starch","Lachnoclostridium",-0.205599123274002
+"UC","main","eggs","Lachnoclostridium",-1.34594047392675
+"UC","main","processed meat","Lachnoclostridium",0.216940425938414
+"UC","main","red meat","Lachnoclostridium",0.478924998423679
+"UC","main","white meat","Lachnoclostridium",-0.775755310128663
+"UC","main","shellfish","Lachnoclostridium",0.0936411858387977
+"UC","main","fish","Lachnoclostridium",0.799054047360596
+"UC","main","sweets","Lachnoclostridium",-0.755168954113965
+"UC","main","tea or coffee","Lachnoclostridium",0.393149562109247
+"UC","main","weeks","Lachnoclostridium",-0.330674331749809
+"UC","main","sugared drinks","Lachnospiraceae_unclassified",0.626810021469896
+"UC","main","diet drinks","Lachnospiraceae_unclassified",2.02936766258428
+"UC","main","fruit juice","Lachnospiraceae_unclassified",-1.73120805122506
+"UC","main","water","Lachnospiraceae_unclassified",2.01075054143312
+"UC","main","alcohol","Lachnospiraceae_unclassified",0.028465180413043
+"UC","main","yogurt","Lachnospiraceae_unclassified",0.728981968975721
+"UC","main","dairy","Lachnospiraceae_unclassified",0.834507344981781
+"UC","main","probiotic","Lachnospiraceae_unclassified",0.217332867525703
+"UC","main","fruits","Lachnospiraceae_unclassified",-0.0579154354377629
+"UC","main","vegetables","Lachnospiraceae_unclassified",0.717916666550111
+"UC","main","beans","Lachnospiraceae_unclassified",0.418127911186421
+"UC","main","whole grain","Lachnospiraceae_unclassified",-0.344782040024818
+"UC","main","starch","Lachnospiraceae_unclassified",-0.270165982069734
+"UC","main","eggs","Lachnospiraceae_unclassified",-0.324183131354274
+"UC","main","processed meat","Lachnospiraceae_unclassified",-0.504280341309571
+"UC","main","red meat","Lachnospiraceae_unclassified",1.17432399107585
+"UC","main","white meat","Lachnospiraceae_unclassified",0.308800179451426
+"UC","main","shellfish","Lachnospiraceae_unclassified",1.3446406440387
+"UC","main","fish","Lachnospiraceae_unclassified",-0.809539573907643
+"UC","main","sweets","Lachnospiraceae_unclassified",0.995374166098818
+"UC","main","tea or coffee","Lachnospiraceae_unclassified",-0.50905917576994
+"UC","main","weeks","Lachnospiraceae_unclassified",-1.09397230522649
+"UC","main","sugared drinks","Odoribacter",0.0473546059904751
+"UC","main","diet drinks","Odoribacter",2.19820593685128
+"UC","main","fruit juice","Odoribacter",0.0798206109014481
+"UC","main","water","Odoribacter",0.992651575684643
+"UC","main","alcohol","Odoribacter",0.0354579191524506
+"UC","main","yogurt","Odoribacter",-0.78129603704284
+"UC","main","dairy","Odoribacter",1.17623373953328
+"UC","main","probiotic","Odoribacter",0.934843431032106
+"UC","main","fruits","Odoribacter",-0.164161658422725
+"UC","main","vegetables","Odoribacter",0.840046738002571
+"UC","main","beans","Odoribacter",0.468676412783557
+"UC","main","whole grain","Odoribacter",-0.362651989889776
+"UC","main","starch","Odoribacter",0.125919932019242
+"UC","main","eggs","Odoribacter",0.529309510903426
+"UC","main","processed meat","Odoribacter",0.195926866372446
+"UC","main","red meat","Odoribacter",-0.665479744741916
+"UC","main","white meat","Odoribacter",-0.463673512068069
+"UC","main","shellfish","Odoribacter",-0.755523027384524
+"UC","main","fish","Odoribacter",-0.179351234546119
+"UC","main","sweets","Odoribacter",-0.321478833839284
+"UC","main","tea or coffee","Odoribacter",1.84727490572418
+"UC","main","weeks","Odoribacter",0.703227735778643
+"UC","main","sugared drinks","Parabacteroides",0.379815846179033
+"UC","main","diet drinks","Parabacteroides",-0.131048000687744
+"UC","main","fruit juice","Parabacteroides",0.628006208755201
+"UC","main","water","Parabacteroides",1.67757688913364
+"UC","main","alcohol","Parabacteroides",-0.0965144294762438
+"UC","main","yogurt","Parabacteroides",0.586013890542978
+"UC","main","dairy","Parabacteroides",1.14290360695454
+"UC","main","probiotic","Parabacteroides",-0.878886050626468
+"UC","main","fruits","Parabacteroides",-0.646336162390608
+"UC","main","vegetables","Parabacteroides",0.329718921095817
+"UC","main","beans","Parabacteroides",-0.636978130076726
+"UC","main","whole grain","Parabacteroides",-1.37299627716668
+"UC","main","starch","Parabacteroides",-0.662738215131894
+"UC","main","eggs","Parabacteroides",0.709338075921761
+"UC","main","processed meat","Parabacteroides",-1.28943595788172
+"UC","main","red meat","Parabacteroides",-0.396102052031855
+"UC","main","white meat","Parabacteroides",0.813532060970358
+"UC","main","shellfish","Parabacteroides",-0.305548946496159
+"UC","main","fish","Parabacteroides",-0.685607353995067
+"UC","main","sweets","Parabacteroides",-0.479528049979071
+"UC","main","tea or coffee","Parabacteroides",-0.58297840241162
+"UC","main","weeks","Parabacteroides",-0.258348968661008
+"UC","main","sugared drinks","Roseburia",-3.08197526459132
+"UC","main","diet drinks","Roseburia",-1.12327922315138
+"UC","main","fruit juice","Roseburia",-2.35903342514836
+"UC","main","water","Roseburia",2.40335282401036
+"UC","main","alcohol","Roseburia",1.25202718913479
+"UC","main","yogurt","Roseburia",0.859573867171328
+"UC","main","dairy","Roseburia",0.982167243694333
+"UC","main","probiotic","Roseburia",-0.614087111149369
+"UC","main","fruits","Roseburia",0.598173493307678
+"UC","main","vegetables","Roseburia",0.490811833168504
+"UC","main","beans","Roseburia",0.377993219414442
+"UC","main","whole grain","Roseburia",0.314278958113393
+"UC","main","starch","Roseburia",-0.0244835794482869
+"UC","main","eggs","Roseburia",0.240460293377913
+"UC","main","processed meat","Roseburia",-1.53889008397843
+"UC","main","red meat","Roseburia",0.0872279746958021
+"UC","main","white meat","Roseburia",0.70416270036858
+"UC","main","shellfish","Roseburia",-0.463035994902893
+"UC","main","fish","Roseburia",-1.84625818979158
+"UC","main","sweets","Roseburia",0.234236129691061
+"UC","main","tea or coffee","Roseburia",-4.17629410952072
+"UC","main","weeks","Roseburia",-0.40949318571845
+"UC","main","sugared drinks","Ruminococcaceae_unclassified",-0.298668104827859
+"UC","main","diet drinks","Ruminococcaceae_unclassified",-1.5748189373615
+"UC","main","fruit juice","Ruminococcaceae_unclassified",1.53540765122643
+"UC","main","water","Ruminococcaceae_unclassified",0.00452773452973326
+"UC","main","alcohol","Ruminococcaceae_unclassified",0.355769719309504
+"UC","main","yogurt","Ruminococcaceae_unclassified",1.34344728664751
+"UC","main","dairy","Ruminococcaceae_unclassified",-0.963718788828466
+"UC","main","probiotic","Ruminococcaceae_unclassified",0.66700190065581
+"UC","main","fruits","Ruminococcaceae_unclassified",0.14296234234634
+"UC","main","vegetables","Ruminococcaceae_unclassified",-0.94459418014071
+"UC","main","beans","Ruminococcaceae_unclassified",-0.389338979117978
+"UC","main","whole grain","Ruminococcaceae_unclassified",0.228915429037169
+"UC","main","starch","Ruminococcaceae_unclassified",0.333415527192638
+"UC","main","eggs","Ruminococcaceae_unclassified",0.204739600217105
+"UC","main","processed meat","Ruminococcaceae_unclassified",0.0876529091192271
+"UC","main","red meat","Ruminococcaceae_unclassified",0.540649089193419
+"UC","main","white meat","Ruminococcaceae_unclassified",-0.212498052028625
+"UC","main","shellfish","Ruminococcaceae_unclassified",0.913780910955535
+"UC","main","fish","Ruminococcaceae_unclassified",-0.0791114334219678
+"UC","main","sweets","Ruminococcaceae_unclassified",0.163829275498613
+"UC","main","tea or coffee","Ruminococcaceae_unclassified",1.72022788803989
+"UC","main","weeks","Ruminococcaceae_unclassified",0.248013604078993
+"UC","main","sugared drinks","Ruminococcus",-1.21259607261961
+"UC","main","diet drinks","Ruminococcus",0.512444549333126
+"UC","main","fruit juice","Ruminococcus",-0.829293527092304
+"UC","main","water","Ruminococcus",-0.685455478368315
+"UC","main","alcohol","Ruminococcus",1.05181015724959
+"UC","main","yogurt","Ruminococcus",0.148499878903689
+"UC","main","dairy","Ruminococcus",-0.955112626829691
+"UC","main","probiotic","Ruminococcus",0.422253367721198
+"UC","main","fruits","Ruminococcus",0.527559182183047
+"UC","main","vegetables","Ruminococcus",-0.328729248819556
+"UC","main","beans","Ruminococcus",0.616114490883045
+"UC","main","whole grain","Ruminococcus",2.29833688391225
+"UC","main","starch","Ruminococcus",0.886940655260231
+"UC","main","eggs","Ruminococcus",0.593504772664984
+"UC","main","processed meat","Ruminococcus",0.216289967876937
+"UC","main","red meat","Ruminococcus",0.610052960938799
+"UC","main","white meat","Ruminococcus",0.523907705948085
+"UC","main","shellfish","Ruminococcus",-0.123351525239829
+"UC","main","fish","Ruminococcus",0.115492373751409
+"UC","main","sweets","Ruminococcus",0.189921194654894
+"UC","main","tea or coffee","Ruminococcus",-0.287970371907242
+"UC","main","weeks","Ruminococcus",0.470614197194331
+"UC","main","sugared drinks","Ruthenibacterium",-1.66862692870111
+"UC","main","diet drinks","Ruthenibacterium",1.91527764900501
+"UC","main","fruit juice","Ruthenibacterium",0.313500504299284
+"UC","main","water","Ruthenibacterium",-2.3957983636599
+"UC","main","alcohol","Ruthenibacterium",-0.643549053697205
+"UC","main","yogurt","Ruthenibacterium",-0.0713620757769981
+"UC","main","dairy","Ruthenibacterium",-1.02906559067523
+"UC","main","probiotic","Ruthenibacterium",0.351944392866882
+"UC","main","fruits","Ruthenibacterium",0.592456057374094
+"UC","main","vegetables","Ruthenibacterium",0.193988822641486
+"UC","main","beans","Ruthenibacterium",0.448122952691394
+"UC","main","whole grain","Ruthenibacterium",0.338809730424504
+"UC","main","starch","Ruthenibacterium",-0.0435800168519522
+"UC","main","eggs","Ruthenibacterium",-1.38856005673161
+"UC","main","processed meat","Ruthenibacterium",1.32377826291014
+"UC","main","red meat","Ruthenibacterium",-0.843038668341677
+"UC","main","white meat","Ruthenibacterium",0.0236738045884298
+"UC","main","shellfish","Ruthenibacterium",-0.0365743598290687
+"UC","main","fish","Ruthenibacterium",0.979567633908629
+"UC","main","sweets","Ruthenibacterium",0.0658522253034363
+"UC","main","tea or coffee","Ruthenibacterium",0.319215703360798
+"UC","main","weeks","Ruthenibacterium",0.0916541337092387
+"nonIBD","main","sugared drinks","Alistipes",-0.119524355175995
+"nonIBD","main","diet drinks","Alistipes",0.0794222390942128
+"nonIBD","main","fruit juice","Alistipes",-0.0371913221337427
+"nonIBD","main","alcohol","Alistipes",0.944294973482075
+"nonIBD","main","yogurt","Alistipes",0.392460673879915
+"nonIBD","main","dairy","Alistipes",-0.034519762126494
+"nonIBD","main","fruits","Alistipes",-0.0780214830004671
+"nonIBD","main","vegetables","Alistipes",-0.44715533664012
+"nonIBD","main","beans","Alistipes",-0.244293387668622
+"nonIBD","main","whole grain","Alistipes",0.470290116442925
+"nonIBD","main","starch","Alistipes",-0.028359815125725
+"nonIBD","main","eggs","Alistipes",0.110985829876202
+"nonIBD","main","processed meat","Alistipes",-0.0713959586024168
+"nonIBD","main","red meat","Alistipes",0.574161471141392
+"nonIBD","main","white meat","Alistipes",0.456748731965921
+"nonIBD","main","shellfish","Alistipes",-0.620121700256218
+"nonIBD","main","fish","Alistipes",-0.145910251404584
+"nonIBD","main","sweets","Alistipes",-0.683367865920331
+"nonIBD","main","tea or coffee","Alistipes",-0.0577385152316951
+"nonIBD","main","weeks","Alistipes",-0.85540980354587
+"nonIBD","main","sugared drinks","Anaerostipes",0.537593477872534
+"nonIBD","main","diet drinks","Anaerostipes",-0.908486660902347
+"nonIBD","main","fruit juice","Anaerostipes",0.584451773884328
+"nonIBD","main","alcohol","Anaerostipes",0.00562538956503371
+"nonIBD","main","yogurt","Anaerostipes",-0.52465261862026
+"nonIBD","main","dairy","Anaerostipes",-0.345734906518776
+"nonIBD","main","fruits","Anaerostipes",0.445458849231664
+"nonIBD","main","vegetables","Anaerostipes",0.543403175528967
+"nonIBD","main","beans","Anaerostipes",0.102242840347173
+"nonIBD","main","whole grain","Anaerostipes",-0.574703016563608
+"nonIBD","main","starch","Anaerostipes",0.497745990416254
+"nonIBD","main","eggs","Anaerostipes",0.554457241588656
+"nonIBD","main","processed meat","Anaerostipes",-0.873550907245219
+"nonIBD","main","red meat","Anaerostipes",-0.353659317609084
+"nonIBD","main","white meat","Anaerostipes",0.0310136067235722
+"nonIBD","main","shellfish","Anaerostipes",-1.43208633733426
+"nonIBD","main","fish","Anaerostipes",-0.534270855150906
+"nonIBD","main","sweets","Anaerostipes",1.01186087150023
+"nonIBD","main","tea or coffee","Anaerostipes",1.44093243379589
+"nonIBD","main","weeks","Anaerostipes",0.116089325378338
+"nonIBD","main","sugared drinks","Bacteroides",-0.114885781886826
+"nonIBD","main","diet drinks","Bacteroides",0.186884082237527
+"nonIBD","main","fruit juice","Bacteroides",-0.0307244930455283
+"nonIBD","main","alcohol","Bacteroides",-0.543941191096078
+"nonIBD","main","yogurt","Bacteroides",0.161213890149361
+"nonIBD","main","dairy","Bacteroides",0.170217624993447
+"nonIBD","main","fruits","Bacteroides",-0.393471622121636
+"nonIBD","main","vegetables","Bacteroides",0.0674438372476218
+"nonIBD","main","beans","Bacteroides",0.0788089347293606
+"nonIBD","main","whole grain","Bacteroides",-0.319315223670123
+"nonIBD","main","starch","Bacteroides",-0.428523033435264
+"nonIBD","main","eggs","Bacteroides",-0.104749308465738
+"nonIBD","main","processed meat","Bacteroides",0.33300511013675
+"nonIBD","main","red meat","Bacteroides",0.327089251736959
+"nonIBD","main","white meat","Bacteroides",-0.205097911938181
+"nonIBD","main","shellfish","Bacteroides",1.58335969764084
+"nonIBD","main","fish","Bacteroides",-0.687019333320734
+"nonIBD","main","sweets","Bacteroides",-0.176862833285555
+"nonIBD","main","tea or coffee","Bacteroides",-1.24406423175362
+"nonIBD","main","weeks","Bacteroides",-0.473794304588878
+"nonIBD","main","sugared drinks","Bifidobacterium",-0.282259375965084
+"nonIBD","main","diet drinks","Bifidobacterium",-2.16690328785945
+"nonIBD","main","fruit juice","Bifidobacterium",-0.114518441803356
+"nonIBD","main","alcohol","Bifidobacterium",1.50487261260011
+"nonIBD","main","yogurt","Bifidobacterium",-1.60803728728736
+"nonIBD","main","dairy","Bifidobacterium",-0.827526492249763
+"nonIBD","main","fruits","Bifidobacterium",0.235757885107291
+"nonIBD","main","vegetables","Bifidobacterium",0.554832974280608
+"nonIBD","main","beans","Bifidobacterium",0.438232532050873
+"nonIBD","main","whole grain","Bifidobacterium",-0.295268103743457
+"nonIBD","main","starch","Bifidobacterium",-0.903171699739848
+"nonIBD","main","eggs","Bifidobacterium",0.45631600852126
+"nonIBD","main","processed meat","Bifidobacterium",-0.407724099516302
+"nonIBD","main","red meat","Bifidobacterium",0.325142430773524
+"nonIBD","main","white meat","Bifidobacterium",-0.0960269427583638
+"nonIBD","main","shellfish","Bifidobacterium",-1.77164702275031
+"nonIBD","main","fish","Bifidobacterium",1.94641727638218
+"nonIBD","main","sweets","Bifidobacterium",0.162828381408793
+"nonIBD","main","tea or coffee","Bifidobacterium",2.30459186260523
+"nonIBD","main","weeks","Bifidobacterium",0.837394264745852
+"nonIBD","main","sugared drinks","Blautia",-0.699020824417977
+"nonIBD","main","diet drinks","Blautia",-0.193028511464048
+"nonIBD","main","fruit juice","Blautia",0.152536945526894
+"nonIBD","main","alcohol","Blautia",-0.874724007661451
+"nonIBD","main","yogurt","Blautia",0.275909862595166
+"nonIBD","main","dairy","Blautia",-0.0981984895654257
+"nonIBD","main","fruits","Blautia",-0.608378769135167
+"nonIBD","main","vegetables","Blautia",0.177121279235325
+"nonIBD","main","beans","Blautia",0.151638399152032
+"nonIBD","main","whole grain","Blautia",0.0799458370029836
+"nonIBD","main","starch","Blautia",0.642487258568387
+"nonIBD","main","eggs","Blautia",-0.19912410141789
+"nonIBD","main","processed meat","Blautia",0.661059524772337
+"nonIBD","main","red meat","Blautia",-0.845350690751597
+"nonIBD","main","white meat","Blautia",0.194514840885691
+"nonIBD","main","shellfish","Blautia",-0.759183262371052
+"nonIBD","main","fish","Blautia",-0.367692994758834
+"nonIBD","main","sweets","Blautia",0.261432539312762
+"nonIBD","main","tea or coffee","Blautia",-3.08772567440548
+"nonIBD","main","weeks","Blautia",0.0756144856681192
+"nonIBD","main","sugared drinks","Clostridium",-1.110472534962
+"nonIBD","main","diet drinks","Clostridium",-0.361429124761422
+"nonIBD","main","fruit juice","Clostridium",0.0245640867882898
+"nonIBD","main","alcohol","Clostridium",-0.641246171853794
+"nonIBD","main","yogurt","Clostridium",-0.781216362340793
+"nonIBD","main","dairy","Clostridium",0.197259814548515
+"nonIBD","main","fruits","Clostridium",-0.25183113267023
+"nonIBD","main","vegetables","Clostridium",0.0146090951018105
+"nonIBD","main","beans","Clostridium",-0.0697663553072522
+"nonIBD","main","whole grain","Clostridium",0.755693323472036
+"nonIBD","main","starch","Clostridium",-0.0957297915468097
+"nonIBD","main","eggs","Clostridium",-0.0883770890974402
+"nonIBD","main","processed meat","Clostridium",-2.02634070175653
+"nonIBD","main","red meat","Clostridium",0.362434707581612
+"nonIBD","main","white meat","Clostridium",0.199780884653801
+"nonIBD","main","shellfish","Clostridium",0.964217379076464
+"nonIBD","main","fish","Clostridium",-0.517894229086153
+"nonIBD","main","sweets","Clostridium",-0.334057165101284
+"nonIBD","main","tea or coffee","Clostridium",-1.09561402650825
+"nonIBD","main","weeks","Clostridium",-0.417676700995617
+"nonIBD","main","sugared drinks","Collinsella",-0.371415460719802
+"nonIBD","main","diet drinks","Collinsella",-0.18579838637287
+"nonIBD","main","fruit juice","Collinsella",0.0513591576028652
+"nonIBD","main","alcohol","Collinsella",-0.453940678086928
+"nonIBD","main","yogurt","Collinsella",-0.671915450132348
+"nonIBD","main","dairy","Collinsella",0.050870869179678
+"nonIBD","main","fruits","Collinsella",0.603051371099866
+"nonIBD","main","vegetables","Collinsella",0.348109857717632
+"nonIBD","main","beans","Collinsella",0.307438220227569
+"nonIBD","main","whole grain","Collinsella",-0.398089098457749
+"nonIBD","main","starch","Collinsella",0.224605010576492
+"nonIBD","main","eggs","Collinsella",-0.757749950453182
+"nonIBD","main","processed meat","Collinsella",-0.205486879756906
+"nonIBD","main","red meat","Collinsella",0.0417001997219845
+"nonIBD","main","white meat","Collinsella",-0.353856555076221
+"nonIBD","main","shellfish","Collinsella",-0.0218252805192661
+"nonIBD","main","fish","Collinsella",0.234795099850825
+"nonIBD","main","sweets","Collinsella",0.543223385367046
+"nonIBD","main","tea or coffee","Collinsella",-0.104632621714003
+"nonIBD","main","weeks","Collinsella",0.178685526506231
+"nonIBD","main","sugared drinks","Dialister",1.1302083734211
+"nonIBD","main","diet drinks","Dialister",0.647401812401701
+"nonIBD","main","fruit juice","Dialister",0.213072762603934
+"nonIBD","main","alcohol","Dialister",0.302187319143358
+"nonIBD","main","yogurt","Dialister",0.655668798810965
+"nonIBD","main","dairy","Dialister",0.521998416021757
+"nonIBD","main","fruits","Dialister",-0.911416096951214
+"nonIBD","main","vegetables","Dialister",0.0491337648609294
+"nonIBD","main","beans","Dialister",0.829755909131689
+"nonIBD","main","whole grain","Dialister",-0.241378376421187
+"nonIBD","main","starch","Dialister",-0.1327549631162
+"nonIBD","main","eggs","Dialister",-0.233894854137499
+"nonIBD","main","processed meat","Dialister",0.67442549824908
+"nonIBD","main","red meat","Dialister",1.25242694318944
+"nonIBD","main","white meat","Dialister",0.121559000588429
+"nonIBD","main","shellfish","Dialister",1.12623942797722
+"nonIBD","main","fish","Dialister",-0.581221103168762
+"nonIBD","main","sweets","Dialister",0.318435189292856
+"nonIBD","main","tea or coffee","Dialister",-0.629910901712381
+"nonIBD","main","weeks","Dialister",-0.278426699486855
+"nonIBD","main","sugared drinks","Dorea",1.23116690055089
+"nonIBD","main","diet drinks","Dorea",-0.553431293046976
+"nonIBD","main","fruit juice","Dorea",0.171865326299137
+"nonIBD","main","alcohol","Dorea",-0.609356309118157
+"nonIBD","main","yogurt","Dorea",0.120367802338435
+"nonIBD","main","dairy","Dorea",-0.454510166243121
+"nonIBD","main","fruits","Dorea",-0.157047488135479
+"nonIBD","main","vegetables","Dorea",-0.0219631528287836
+"nonIBD","main","beans","Dorea",-0.635576472769276
+"nonIBD","main","whole grain","Dorea",-0.16346563126551
+"nonIBD","main","starch","Dorea",-0.470555957017876
+"nonIBD","main","eggs","Dorea",0.282682395939781
+"nonIBD","main","processed meat","Dorea",-0.0585178550645531
+"nonIBD","main","red meat","Dorea",-0.53161811533804
+"nonIBD","main","white meat","Dorea",0.0196719991091759
+"nonIBD","main","shellfish","Dorea",0.978149120259842
+"nonIBD","main","fish","Dorea",1.15793575395913
+"nonIBD","main","sweets","Dorea",0.0880486132662417
+"nonIBD","main","tea or coffee","Dorea",0.435475226830094
+"nonIBD","main","weeks","Dorea",0.674494144397739
+"nonIBD","main","sugared drinks","Escherichia",-1.44700605057223
+"nonIBD","main","diet drinks","Escherichia",0.306790958289563
+"nonIBD","main","fruit juice","Escherichia",-0.884061643172905
+"nonIBD","main","alcohol","Escherichia",1.12434516551355
+"nonIBD","main","yogurt","Escherichia",-0.66971897598847
+"nonIBD","main","dairy","Escherichia",0.780785405836752
+"nonIBD","main","fruits","Escherichia",-0.136659974664681
+"nonIBD","main","vegetables","Escherichia",-0.0177097120084818
+"nonIBD","main","beans","Escherichia",0.0557104049613517
+"nonIBD","main","whole grain","Escherichia",0.432418288574433
+"nonIBD","main","starch","Escherichia",-0.97665292618181
+"nonIBD","main","eggs","Escherichia",-1.2383005352161
+"nonIBD","main","processed meat","Escherichia",0.131330718451002
+"nonIBD","main","red meat","Escherichia",-0.950298939700457
+"nonIBD","main","white meat","Escherichia",0.242800403467257
+"nonIBD","main","shellfish","Escherichia",0.13107953992475
+"nonIBD","main","fish","Escherichia",1.39258567231395
+"nonIBD","main","sweets","Escherichia",-1.36798260179118
+"nonIBD","main","tea or coffee","Escherichia",-0.05720620859337
+"nonIBD","main","weeks","Escherichia",0.545248001981615
+"nonIBD","main","sugared drinks","Eubacterium",0.972943880228247
+"nonIBD","main","diet drinks","Eubacterium",0.466528110970083
+"nonIBD","main","fruit juice","Eubacterium",0.144083701998488
+"nonIBD","main","alcohol","Eubacterium",0.24289260446372
+"nonIBD","main","yogurt","Eubacterium",0.57880948336874
+"nonIBD","main","dairy","Eubacterium",-0.3148287965134
+"nonIBD","main","fruits","Eubacterium",0.596859480580202
+"nonIBD","main","vegetables","Eubacterium",-0.123445702293642
+"nonIBD","main","beans","Eubacterium",-0.361331627327022
+"nonIBD","main","whole grain","Eubacterium",-0.116110362951481
+"nonIBD","main","starch","Eubacterium",-0.428836063741557
+"nonIBD","main","eggs","Eubacterium",0.666655831550913
+"nonIBD","main","processed meat","Eubacterium",-0.350912588728829
+"nonIBD","main","red meat","Eubacterium",0.187223897637274
+"nonIBD","main","white meat","Eubacterium",-0.211439108405731
+"nonIBD","main","shellfish","Eubacterium",0.345309451105015
+"nonIBD","main","fish","Eubacterium",-0.945936583881388
+"nonIBD","main","sweets","Eubacterium",0.687180329781263
+"nonIBD","main","tea or coffee","Eubacterium",0.447241706492753
+"nonIBD","main","weeks","Eubacterium",0.142870781874313
+"nonIBD","main","sugared drinks","Faecalibacterium",0.3350755142541
+"nonIBD","main","diet drinks","Faecalibacterium",-0.198063541551099
+"nonIBD","main","fruit juice","Faecalibacterium",-0.515201066817899
+"nonIBD","main","alcohol","Faecalibacterium",0.0986959926328458
+"nonIBD","main","yogurt","Faecalibacterium",0.0388180746594236
+"nonIBD","main","dairy","Faecalibacterium",-0.533976994397306
+"nonIBD","main","fruits","Faecalibacterium",0.275580547744908
+"nonIBD","main","vegetables","Faecalibacterium",-0.768263883179892
+"nonIBD","main","beans","Faecalibacterium",-0.0867181762374974
+"nonIBD","main","whole grain","Faecalibacterium",-0.834194434828216
+"nonIBD","main","starch","Faecalibacterium",0.216416932679197
+"nonIBD","main","eggs","Faecalibacterium",0.115427307563718
+"nonIBD","main","processed meat","Faecalibacterium",0.415720896893644
+"nonIBD","main","red meat","Faecalibacterium",0.330035932686537
+"nonIBD","main","white meat","Faecalibacterium",-0.156139856707437
+"nonIBD","main","shellfish","Faecalibacterium",1.49107860208214
+"nonIBD","main","fish","Faecalibacterium",-1.21492968073606
+"nonIBD","main","sweets","Faecalibacterium",-0.0311025930588589
+"nonIBD","main","tea or coffee","Faecalibacterium",-0.373745572323794
+"nonIBD","main","weeks","Faecalibacterium",-0.417811553014021
+"nonIBD","main","sugared drinks","Flavonifractor",0.485624719840131
+"nonIBD","main","diet drinks","Flavonifractor",0.851785602722164
+"nonIBD","main","fruit juice","Flavonifractor",-0.256499888404648
+"nonIBD","main","alcohol","Flavonifractor",0.298145593589947
+"nonIBD","main","yogurt","Flavonifractor",0.167541975543301
+"nonIBD","main","dairy","Flavonifractor",-0.0900540068145232
+"nonIBD","main","fruits","Flavonifractor",0.199389580590361
+"nonIBD","main","vegetables","Flavonifractor",-0.648602508695799
+"nonIBD","main","beans","Flavonifractor",-0.770667191238254
+"nonIBD","main","whole grain","Flavonifractor",-0.0695290769877757
+"nonIBD","main","starch","Flavonifractor",-0.0213447140073377
+"nonIBD","main","eggs","Flavonifractor",0.325185367697737
+"nonIBD","main","processed meat","Flavonifractor",0.591927052655581
+"nonIBD","main","red meat","Flavonifractor",-0.529917628848649
+"nonIBD","main","white meat","Flavonifractor",-0.431423109205034
+"nonIBD","main","shellfish","Flavonifractor",-0.162161268262825
+"nonIBD","main","fish","Flavonifractor",1.03041743145364
+"nonIBD","main","sweets","Flavonifractor",0.00349551336162985
+"nonIBD","main","tea or coffee","Flavonifractor",0.651424465452725
+"nonIBD","main","weeks","Flavonifractor",-0.0811706291644215
+"nonIBD","main","sugared drinks","Fusicatenibacter",-0.236226975703412
+"nonIBD","main","diet drinks","Fusicatenibacter",-0.593145525059849
+"nonIBD","main","fruit juice","Fusicatenibacter",-0.255441415098979
+"nonIBD","main","alcohol","Fusicatenibacter",-0.286037939361604
+"nonIBD","main","yogurt","Fusicatenibacter",-0.174511785536946
+"nonIBD","main","dairy","Fusicatenibacter",-0.725718311851414
+"nonIBD","main","fruits","Fusicatenibacter",0.575765472678648
+"nonIBD","main","vegetables","Fusicatenibacter",0.433647447405942
+"nonIBD","main","beans","Fusicatenibacter",-0.0797447271733314
+"nonIBD","main","whole grain","Fusicatenibacter",0.0528781840355445
+"nonIBD","main","starch","Fusicatenibacter",-0.353479985093057
+"nonIBD","main","eggs","Fusicatenibacter",1.31284347156404
+"nonIBD","main","processed meat","Fusicatenibacter",0.213276904216351
+"nonIBD","main","red meat","Fusicatenibacter",0.068553131555502
+"nonIBD","main","white meat","Fusicatenibacter",-0.331682544776842
+"nonIBD","main","shellfish","Fusicatenibacter",-1.18884136956107
+"nonIBD","main","fish","Fusicatenibacter",-0.593103356764001
+"nonIBD","main","sweets","Fusicatenibacter",0.240114991966637
+"nonIBD","main","tea or coffee","Fusicatenibacter",0.613840568619699
+"nonIBD","main","weeks","Fusicatenibacter",0.289850819990139
+"nonIBD","main","sugared drinks","Lachnoclostridium",-0.517429097081751
+"nonIBD","main","diet drinks","Lachnoclostridium",0.68161339874552
+"nonIBD","main","fruit juice","Lachnoclostridium",0.484038297325487
+"nonIBD","main","alcohol","Lachnoclostridium",0.748165123786713
+"nonIBD","main","yogurt","Lachnoclostridium",-1.59510403681324
+"nonIBD","main","dairy","Lachnoclostridium",0.502952608753457
+"nonIBD","main","fruits","Lachnoclostridium",-0.495268081514065
+"nonIBD","main","vegetables","Lachnoclostridium",0.614382633639823
+"nonIBD","main","beans","Lachnoclostridium",-0.425519074484359
+"nonIBD","main","whole grain","Lachnoclostridium",-0.325456509665998
+"nonIBD","main","starch","Lachnoclostridium",-0.694531674793612
+"nonIBD","main","eggs","Lachnoclostridium",-0.429308085250327
+"nonIBD","main","processed meat","Lachnoclostridium",-0.396076120599864
+"nonIBD","main","red meat","Lachnoclostridium",-0.56742247126551
+"nonIBD","main","white meat","Lachnoclostridium",-0.331809543113572
+"nonIBD","main","shellfish","Lachnoclostridium",0.414720278036253
+"nonIBD","main","fish","Lachnoclostridium",1.02115288512404
+"nonIBD","main","sweets","Lachnoclostridium",-1.41771341694848
+"nonIBD","main","tea or coffee","Lachnoclostridium",-0.606738679743707
+"nonIBD","main","weeks","Lachnoclostridium",-0.41656027755723
+"nonIBD","main","sugared drinks","Lachnospiraceae_unclassified",-0.389958918399966
+"nonIBD","main","diet drinks","Lachnospiraceae_unclassified",0.328579855414979
+"nonIBD","main","fruit juice","Lachnospiraceae_unclassified",-0.465920951324273
+"nonIBD","main","alcohol","Lachnospiraceae_unclassified",-0.223265553792708
+"nonIBD","main","yogurt","Lachnospiraceae_unclassified",0.0511820523111673
+"nonIBD","main","dairy","Lachnospiraceae_unclassified",0.265636584177415
+"nonIBD","main","fruits","Lachnospiraceae_unclassified",0.0585520464841569
+"nonIBD","main","vegetables","Lachnospiraceae_unclassified",-0.439679887820976
+"nonIBD","main","beans","Lachnospiraceae_unclassified",-0.156765288982646
+"nonIBD","main","whole grain","Lachnospiraceae_unclassified",0.781741789961457
+"nonIBD","main","starch","Lachnospiraceae_unclassified",-0.00818506786088408
+"nonIBD","main","eggs","Lachnospiraceae_unclassified",-0.296847481618293
+"nonIBD","main","processed meat","Lachnospiraceae_unclassified",0.464297325872758
+"nonIBD","main","red meat","Lachnospiraceae_unclassified",0.243956762547454
+"nonIBD","main","white meat","Lachnospiraceae_unclassified",0.278125553511558
+"nonIBD","main","shellfish","Lachnospiraceae_unclassified",-0.396501677365188
+"nonIBD","main","fish","Lachnospiraceae_unclassified",-1.00122514965723
+"nonIBD","main","sweets","Lachnospiraceae_unclassified",-1.09424356127598
+"nonIBD","main","tea or coffee","Lachnospiraceae_unclassified",0.00379847187320573
+"nonIBD","main","weeks","Lachnospiraceae_unclassified",-0.879878119792901
+"nonIBD","main","sugared drinks","Odoribacter",0.0354643867178256
+"nonIBD","main","diet drinks","Odoribacter",-0.388743580893501
+"nonIBD","main","fruit juice","Odoribacter",0.223174733834761
+"nonIBD","main","alcohol","Odoribacter",-0.36059072833273
+"nonIBD","main","yogurt","Odoribacter",1.0595342273908
+"nonIBD","main","dairy","Odoribacter",0.737297881698235
+"nonIBD","main","fruits","Odoribacter",-0.60114657167363
+"nonIBD","main","vegetables","Odoribacter",0.0785472138107428
+"nonIBD","main","beans","Odoribacter",-0.0743811457219053
+"nonIBD","main","whole grain","Odoribacter",0.179221712226583
+"nonIBD","main","starch","Odoribacter",0.418766943950184
+"nonIBD","main","eggs","Odoribacter",-0.431776240160484
+"nonIBD","main","processed meat","Odoribacter",-0.338295288710331
+"nonIBD","main","red meat","Odoribacter",1.14272358335253
+"nonIBD","main","white meat","Odoribacter",0.361310569973872
+"nonIBD","main","shellfish","Odoribacter",0.125272028156364
+"nonIBD","main","fish","Odoribacter",0.0826689573019595
+"nonIBD","main","sweets","Odoribacter",-1.1146205111951
+"nonIBD","main","tea or coffee","Odoribacter",-0.0278292418396962
+"nonIBD","main","weeks","Odoribacter",-0.553706542856575
+"nonIBD","main","sugared drinks","Parabacteroides",0.777515944254181
+"nonIBD","main","diet drinks","Parabacteroides",0.500801988007216
+"nonIBD","main","fruit juice","Parabacteroides",0.0716677318761497
+"nonIBD","main","alcohol","Parabacteroides",-0.913002949779882
+"nonIBD","main","yogurt","Parabacteroides",0.38494206956923
+"nonIBD","main","dairy","Parabacteroides",-0.265823823650448
+"nonIBD","main","fruits","Parabacteroides",-0.239778604387395
+"nonIBD","main","vegetables","Parabacteroides",-0.103129077310993
+"nonIBD","main","beans","Parabacteroides",-0.0595918170895086
+"nonIBD","main","whole grain","Parabacteroides",-0.554725991705261
+"nonIBD","main","starch","Parabacteroides",0.319282318004387
+"nonIBD","main","eggs","Parabacteroides",0.166587916371224
+"nonIBD","main","processed meat","Parabacteroides",0.480623960393316
+"nonIBD","main","red meat","Parabacteroides",0.335286795680516
+"nonIBD","main","white meat","Parabacteroides",-0.420021723855534
+"nonIBD","main","shellfish","Parabacteroides",0.72244146142788
+"nonIBD","main","fish","Parabacteroides",0.544832928414677
+"nonIBD","main","sweets","Parabacteroides",0.16978976633156
+"nonIBD","main","tea or coffee","Parabacteroides",-1.82954028096616
+"nonIBD","main","weeks","Parabacteroides",-0.382551671471998
+"nonIBD","main","sugared drinks","Roseburia",0.670933114236703
+"nonIBD","main","diet drinks","Roseburia",0.762522090892588
+"nonIBD","main","fruit juice","Roseburia",-0.941904760534197
+"nonIBD","main","alcohol","Roseburia",0.1645562622909
+"nonIBD","main","yogurt","Roseburia",0.812900188474407
+"nonIBD","main","dairy","Roseburia",0.75415762109457
+"nonIBD","main","fruits","Roseburia",0.524304492133221
+"nonIBD","main","vegetables","Roseburia",-1.30122742069074
+"nonIBD","main","beans","Roseburia",1.06235961887538
+"nonIBD","main","whole grain","Roseburia",0.262597094552837
+"nonIBD","main","starch","Roseburia",0.360439901490003
+"nonIBD","main","eggs","Roseburia",-0.0299778850647161
+"nonIBD","main","processed meat","Roseburia",0.0129422954293735
+"nonIBD","main","red meat","Roseburia",-0.0442632999097923
+"nonIBD","main","white meat","Roseburia",0.489055632766865
+"nonIBD","main","shellfish","Roseburia",0.603005711688954
+"nonIBD","main","fish","Roseburia",-1.81330015494169
+"nonIBD","main","sweets","Roseburia",0.315282097050767
+"nonIBD","main","tea or coffee","Roseburia",1.43555302697236
+"nonIBD","main","weeks","Roseburia",-0.0226961955345797
+"nonIBD","main","sugared drinks","Ruminococcaceae_unclassified",-0.0292966210111468
+"nonIBD","main","diet drinks","Ruminococcaceae_unclassified",0.544016442492573
+"nonIBD","main","fruit juice","Ruminococcaceae_unclassified",0.0932644077838855
+"nonIBD","main","alcohol","Ruminococcaceae_unclassified",0.306732539579024
+"nonIBD","main","yogurt","Ruminococcaceae_unclassified",0.467914711448352
+"nonIBD","main","dairy","Ruminococcaceae_unclassified",0.126262897341413
+"nonIBD","main","fruits","Ruminococcaceae_unclassified",0.360782317488562
+"nonIBD","main","vegetables","Ruminococcaceae_unclassified",0.425263840276885
+"nonIBD","main","beans","Ruminococcaceae_unclassified",-0.430807966570403
+"nonIBD","main","whole grain","Ruminococcaceae_unclassified",0.613333531081267
+"nonIBD","main","starch","Ruminococcaceae_unclassified",0.896220131832786
+"nonIBD","main","eggs","Ruminococcaceae_unclassified",-0.556994394185981
+"nonIBD","main","processed meat","Ruminococcaceae_unclassified",1.09235465850397
+"nonIBD","main","red meat","Ruminococcaceae_unclassified",-0.884021743229081
+"nonIBD","main","white meat","Ruminococcaceae_unclassified",-0.162368776052949
+"nonIBD","main","shellfish","Ruminococcaceae_unclassified",-2.14823250425033
+"nonIBD","main","fish","Ruminococcaceae_unclassified",0.885744633962569
+"nonIBD","main","sweets","Ruminococcaceae_unclassified",1.04016649566365
+"nonIBD","main","tea or coffee","Ruminococcaceae_unclassified",1.26010199623566
+"nonIBD","main","weeks","Ruminococcaceae_unclassified",0.458739539490039
+"nonIBD","main","sugared drinks","Ruminococcus",-0.0520491523199492
+"nonIBD","main","diet drinks","Ruminococcus",-0.117493771960946
+"nonIBD","main","fruit juice","Ruminococcus",0.65312398971212
+"nonIBD","main","alcohol","Ruminococcus",0.14890664162054
+"nonIBD","main","yogurt","Ruminococcus",1.25933129357645
+"nonIBD","main","dairy","Ruminococcus",0.16068982139986
+"nonIBD","main","fruits","Ruminococcus",-0.712572637408695
+"nonIBD","main","vegetables","Ruminococcus",-0.314092024879981
+"nonIBD","main","beans","Ruminococcus",0.788718286100404
+"nonIBD","main","whole grain","Ruminococcus",-0.292587469155347
+"nonIBD","main","starch","Ruminococcus",0.909514245706252
+"nonIBD","main","eggs","Ruminococcus",0.826978268112541
+"nonIBD","main","processed meat","Ruminococcus",0.327225834978625
+"nonIBD","main","red meat","Ruminococcus",-0.0955982153087882
+"nonIBD","main","white meat","Ruminococcus",0.484951828226896
+"nonIBD","main","shellfish","Ruminococcus",-0.322542343635122
+"nonIBD","main","fish","Ruminococcus",-0.569492371666845
+"nonIBD","main","sweets","Ruminococcus",0.921610759631104
+"nonIBD","main","tea or coffee","Ruminococcus",1.38940404122895
+"nonIBD","main","weeks","Ruminococcus",0.303161568702177
+"nonIBD","main","sugared drinks","Ruthenibacterium",-0.806981163159562
+"nonIBD","main","diet drinks","Ruthenibacterium",0.310177102604383
+"nonIBD","main","fruit juice","Ruthenibacterium",0.634261067099186
+"nonIBD","main","alcohol","Ruthenibacterium",-0.983314689184488
+"nonIBD","main","yogurt","Ruthenibacterium",-0.401438587396299
+"nonIBD","main","dairy","Ruthenibacterium",-0.577237795114432
+"nonIBD","main","fruits","Ruthenibacterium",0.710090418523781
+"nonIBD","main","vegetables","Ruthenibacterium",0.878773587243118
+"nonIBD","main","beans","Ruthenibacterium",-0.41974191500576
+"nonIBD","main","whole grain","Ruthenibacterium",0.556703418065649
+"nonIBD","main","starch","Ruthenibacterium",0.0566469584360445
+"nonIBD","main","eggs","Ruthenibacterium",-0.451019713718427
+"nonIBD","main","processed meat","Ruthenibacterium",-0.669889380571841
+"nonIBD","main","red meat","Ruthenibacterium",-0.388584685643722
+"nonIBD","main","white meat","Ruthenibacterium",-0.179666979983172
+"nonIBD","main","shellfish","Ruthenibacterium",0.33827006892991
+"nonIBD","main","fish","Ruthenibacterium",0.675445425774214
+"nonIBD","main","sweets","Ruthenibacterium",0.456481614642242
+"nonIBD","main","tea or coffee","Ruthenibacterium",-0.867617845314422
+"nonIBD","main","weeks","Ruthenibacterium",1.15753403927438
+"All","main","sugared drinks","Alistipes",-0.164008738379196
+"All","main","diet drinks","Alistipes",-0.469250001192339
+"All","main","fruit juice","Alistipes",0.120802453236101
+"All","main","water","Alistipes",0.830337539868533
+"All","main","alcohol","Alistipes",0.177094220699809
+"All","main","yogurt","Alistipes",0.337456456775502
+"All","main","dairy","Alistipes",-0.0312367905682065
+"All","main","probiotic","Alistipes",0.870452693914978
+"All","main","fruits","Alistipes",-0.172144112171161
+"All","main","vegetables","Alistipes",0.174234992971849
+"All","main","beans","Alistipes",-0.450390034182693
+"All","main","whole grain","Alistipes",0.302249903488938
+"All","main","starch","Alistipes",0.0596610492761244
+"All","main","eggs","Alistipes",0.203733312329012
+"All","main","processed meat","Alistipes",0.117762376167004
+"All","main","red meat","Alistipes",-0.061682174227128
+"All","main","white meat","Alistipes",-0.204630159325039
+"All","main","shellfish","Alistipes",-0.0641725977400221
+"All","main","fish","Alistipes",-0.0994134802969627
+"All","main","sweets","Alistipes",-0.194750952373164
+"All","main","tea or coffee","Alistipes",-0.0069474945614479
+"All","main","weeks","Alistipes",-0.0749266319012925
+"All","main","sugared drinks","Anaerostipes",-0.0170829854313782
+"All","main","diet drinks","Anaerostipes",-0.949475958606828
+"All","main","fruit juice","Anaerostipes",0.541612416923773
+"All","main","water","Anaerostipes",-0.191353257447481
+"All","main","alcohol","Anaerostipes",-0.152138093848564
+"All","main","yogurt","Anaerostipes",-0.46913162239311
+"All","main","dairy","Anaerostipes",-0.154266067824388
+"All","main","probiotic","Anaerostipes",-0.259457594516223
+"All","main","fruits","Anaerostipes",-0.148376319150222
+"All","main","vegetables","Anaerostipes",0.248485201873772
+"All","main","beans","Anaerostipes",0.723090300877904
+"All","main","whole grain","Anaerostipes",0.290771364441841
+"All","main","starch","Anaerostipes",0.229900790820204
+"All","main","eggs","Anaerostipes",-0.466682930035733
+"All","main","processed meat","Anaerostipes",0.124160375935031
+"All","main","red meat","Anaerostipes",-0.345046823473834
+"All","main","white meat","Anaerostipes",0.204172269013092
+"All","main","shellfish","Anaerostipes",-0.377588029486096
+"All","main","fish","Anaerostipes",-0.192651075889391
+"All","main","sweets","Anaerostipes",-0.233310089745633
+"All","main","tea or coffee","Anaerostipes",-0.235929116678972
+"All","main","weeks","Anaerostipes",-0.132766605718909
+"All","main","sugared drinks","Bacteroides",-0.0233345682458006
+"All","main","diet drinks","Bacteroides",0.0213424347433974
+"All","main","fruit juice","Bacteroides",-0.336471005640268
+"All","main","water","Bacteroides",-0.524382469653623
+"All","main","alcohol","Bacteroides",0.0451850579274953
+"All","main","yogurt","Bacteroides",-0.0270744601929749
+"All","main","dairy","Bacteroides",0.248383458246852
+"All","main","probiotic","Bacteroides",0.033408679533845
+"All","main","fruits","Bacteroides",0.063717749185057
+"All","main","vegetables","Bacteroides",-0.235446367686775
+"All","main","beans","Bacteroides",-0.134150423763608
+"All","main","whole grain","Bacteroides",-0.234885309857477
+"All","main","starch","Bacteroides",0.0523341447786785
+"All","main","eggs","Bacteroides",0.0964510369316292
+"All","main","processed meat","Bacteroides",0.0433425755367019
+"All","main","red meat","Bacteroides",0.0351051863676014
+"All","main","white meat","Bacteroides",-0.321199724138788
+"All","main","shellfish","Bacteroides",0.297904762275466
+"All","main","fish","Bacteroides",-0.125977278173299
+"All","main","sweets","Bacteroides",0.138381962663938
+"All","main","tea or coffee","Bacteroides",-0.130450865453505
+"All","main","weeks","Bacteroides",-0.0416253759720245
+"All","main","sugared drinks","Bifidobacterium",0.473329423838952
+"All","main","diet drinks","Bifidobacterium",-0.30569453694235
+"All","main","fruit juice","Bifidobacterium",-0.0512010369398344
+"All","main","water","Bifidobacterium",-0.462878848001635
+"All","main","alcohol","Bifidobacterium",-0.358769952524923
+"All","main","yogurt","Bifidobacterium",-0.16939742433821
+"All","main","dairy","Bifidobacterium",-0.505497963736367
+"All","main","probiotic","Bifidobacterium",1.3990063173565
+"All","main","fruits","Bifidobacterium",0.00194038584294163
+"All","main","vegetables","Bifidobacterium",0.0979243888568276
+"All","main","beans","Bifidobacterium",-0.0393696248673959
+"All","main","whole grain","Bifidobacterium",0.118906848819833
+"All","main","starch","Bifidobacterium",0.145221266620804
+"All","main","eggs","Bifidobacterium",0.0892597084576291
+"All","main","processed meat","Bifidobacterium",-0.150552220390918
+"All","main","red meat","Bifidobacterium",-0.257803518106918
+"All","main","white meat","Bifidobacterium",0.078576100922687
+"All","main","shellfish","Bifidobacterium",-0.12332155830481
+"All","main","fish","Bifidobacterium",0.781840081466207
+"All","main","sweets","Bifidobacterium",0.000529733084798777
+"All","main","tea or coffee","Bifidobacterium",0.243405898961826
+"All","main","weeks","Bifidobacterium",0.180256731575883
+"All","main","sugared drinks","Blautia",0.129149140858921
+"All","main","diet drinks","Blautia",-0.305676111488815
+"All","main","fruit juice","Blautia",0.529971873841238
+"All","main","water","Blautia",0.663514015398814
+"All","main","alcohol","Blautia",-1.05169563724362
+"All","main","yogurt","Blautia",0.211539372010963
+"All","main","dairy","Blautia",-0.366892574292908
+"All","main","probiotic","Blautia",-0.221818448586409
+"All","main","fruits","Blautia",-0.0991748519811919
+"All","main","vegetables","Blautia",0.0431090368591582
+"All","main","beans","Blautia",0.320142194393095
+"All","main","whole grain","Blautia",0.298770067828557
+"All","main","starch","Blautia",-0.254546708589599
+"All","main","eggs","Blautia",-0.361106793990151
+"All","main","processed meat","Blautia",0.626573315369148
+"All","main","red meat","Blautia",-0.00454528875422686
+"All","main","white meat","Blautia",-0.167427777785805
+"All","main","shellfish","Blautia",-0.328494679491158
+"All","main","fish","Blautia",-0.0130172529898586
+"All","main","sweets","Blautia",0.317580733422676
+"All","main","tea or coffee","Blautia",-0.10919425650919
+"All","main","weeks","Blautia",-0.0244594726264583
+"All","main","sugared drinks","Clostridium",0.162209631233856
+"All","main","diet drinks","Clostridium",-0.94028818254425
+"All","main","fruit juice","Clostridium",0.0268788519502815
+"All","main","water","Clostridium",-0.159587601058976
+"All","main","alcohol","Clostridium",0.0481430378070103
+"All","main","yogurt","Clostridium",-0.133364288036307
+"All","main","dairy","Clostridium",0.0708965357092265
+"All","main","probiotic","Clostridium",-1.38962521431188
+"All","main","fruits","Clostridium",-0.0508920430549158
+"All","main","vegetables","Clostridium",0.27208664388226
+"All","main","beans","Clostridium",-0.4232178311304
+"All","main","whole grain","Clostridium",0.539762801303404
+"All","main","starch","Clostridium",-0.153572977558984
+"All","main","eggs","Clostridium",0.267424152495359
+"All","main","processed meat","Clostridium",-0.507459024800218
+"All","main","red meat","Clostridium",-0.216040243152872
+"All","main","white meat","Clostridium",0.341241779798982
+"All","main","shellfish","Clostridium",-0.695303155539691
+"All","main","fish","Clostridium",0.048818845931867
+"All","main","sweets","Clostridium",0.307391480147977
+"All","main","tea or coffee","Clostridium",0.356619865938958
+"All","main","weeks","Clostridium",-0.162828463551169
+"All","main","sugared drinks","Collinsella",-0.263652653314094
+"All","main","diet drinks","Collinsella",0.782238393400272
+"All","main","fruit juice","Collinsella",0.250696967038795
+"All","main","water","Collinsella",-1.24473436697382
+"All","main","alcohol","Collinsella",0.0356123221776085
+"All","main","yogurt","Collinsella",-0.00900895281005945
+"All","main","dairy","Collinsella",0.0817503024976503
+"All","main","probiotic","Collinsella",-0.131149008277269
+"All","main","fruits","Collinsella",0.159486295342337
+"All","main","vegetables","Collinsella",0.00345358544550815
+"All","main","beans","Collinsella",0.0355804135789305
+"All","main","whole grain","Collinsella",0.0712061295455171
+"All","main","starch","Collinsella",-0.240562130594661
+"All","main","eggs","Collinsella",-0.536815191171114
+"All","main","processed meat","Collinsella",-0.388883667207447
+"All","main","red meat","Collinsella",0.202350920693647
+"All","main","white meat","Collinsella",0.215093570287949
+"All","main","shellfish","Collinsella",0.607048171180893
+"All","main","fish","Collinsella",0.213741028124604
+"All","main","sweets","Collinsella",0.412626996292202
+"All","main","tea or coffee","Collinsella",0.351262799960905
+"All","main","weeks","Collinsella",-0.0117982258881463
+"All","main","sugared drinks","Dialister",0.0323743034918255
+"All","main","diet drinks","Dialister",0.069435124888302
+"All","main","fruit juice","Dialister",0.181561596258025
+"All","main","water","Dialister",0.764881781121271
+"All","main","alcohol","Dialister",-0.0601685410543097
+"All","main","yogurt","Dialister",-0.266687660477079
+"All","main","dairy","Dialister",-0.0578975640990165
+"All","main","probiotic","Dialister",-0.874349582888887
+"All","main","fruits","Dialister",-0.239589585515246
+"All","main","vegetables","Dialister",-0.293150005679836
+"All","main","beans","Dialister",0.211937409673691
+"All","main","whole grain","Dialister",-0.257174131393498
+"All","main","starch","Dialister",0.33497316468357
+"All","main","eggs","Dialister",0.0985547774044195
+"All","main","processed meat","Dialister",0.170200984093283
+"All","main","red meat","Dialister",0.507680295763811
+"All","main","white meat","Dialister",-0.222430884723962
+"All","main","shellfish","Dialister",1.03035970151664
+"All","main","fish","Dialister",-0.479774885733497
+"All","main","sweets","Dialister",0.306386647781273
+"All","main","tea or coffee","Dialister",0.13755212926756
+"All","main","weeks","Dialister",-0.00340347126790291
+"All","main","sugared drinks","Dorea",0.420199742110062
+"All","main","diet drinks","Dorea",-0.497629747351553
+"All","main","fruit juice","Dorea",-0.0585188087405188
+"All","main","water","Dorea",0.716427351669984
+"All","main","alcohol","Dorea",-0.119600187507383
+"All","main","yogurt","Dorea",-0.0625591356181571
+"All","main","dairy","Dorea",-0.105365604996791
+"All","main","probiotic","Dorea",-0.0398059644061195
+"All","main","fruits","Dorea",0.0942965624899906
+"All","main","vegetables","Dorea",-0.0132849633225568
+"All","main","beans","Dorea",0.133514254158397
+"All","main","whole grain","Dorea",-0.116450897878834
+"All","main","starch","Dorea",-0.409802289868942
+"All","main","eggs","Dorea",0.386358386343024
+"All","main","processed meat","Dorea",-0.358447350793588
+"All","main","red meat","Dorea",-0.0729278477407094
+"All","main","white meat","Dorea",-0.0909578000493994
+"All","main","shellfish","Dorea",0.409875687401375
+"All","main","fish","Dorea",-0.033240309682561
+"All","main","sweets","Dorea",-0.400282152345832
+"All","main","tea or coffee","Dorea",0.0806017981418967
+"All","main","weeks","Dorea",0.0372313568518311
+"All","main","sugared drinks","Escherichia",-0.612655246424261
+"All","main","diet drinks","Escherichia",0.169702187579973
+"All","main","fruit juice","Escherichia",0.0988479078810343
+"All","main","water","Escherichia",-1.21882722000574
+"All","main","alcohol","Escherichia",-0.311868317992812
+"All","main","yogurt","Escherichia",0.0225085723029082
+"All","main","dairy","Escherichia",-0.431736511655579
+"All","main","probiotic","Escherichia",-0.234828127905947
+"All","main","fruits","Escherichia",-0.0955338022873591
+"All","main","vegetables","Escherichia",-0.052443923039471
+"All","main","beans","Escherichia",-0.362976351967971
+"All","main","whole grain","Escherichia",-0.805734316904151
+"All","main","starch","Escherichia",0.0655996448479305
+"All","main","eggs","Escherichia",-0.19184489402488
+"All","main","processed meat","Escherichia",0.117376896188506
+"All","main","red meat","Escherichia",0.418125733547534
+"All","main","white meat","Escherichia",0.563855300566407
+"All","main","shellfish","Escherichia",-0.682571232617475
+"All","main","fish","Escherichia",0.820120884518519
+"All","main","sweets","Escherichia",-0.266132814443385
+"All","main","tea or coffee","Escherichia",0.328864804860051
+"All","main","weeks","Escherichia",0.704511081571271
+"All","main","sugared drinks","Eubacterium",0.159434389728236
+"All","main","diet drinks","Eubacterium",-0.151616326237908
+"All","main","fruit juice","Eubacterium",-0.266443228502831
+"All","main","water","Eubacterium",0.184140183456119
+"All","main","alcohol","Eubacterium",0.456833084377515
+"All","main","yogurt","Eubacterium",0.0734742378415481
+"All","main","dairy","Eubacterium",0.0382927703662444
+"All","main","probiotic","Eubacterium",-0.0638817797772106
+"All","main","fruits","Eubacterium",0.253433705218925
+"All","main","vegetables","Eubacterium",0.0762318248503918
+"All","main","beans","Eubacterium",0.188592100073237
+"All","main","whole grain","Eubacterium",-0.138956515155415
+"All","main","starch","Eubacterium",-0.0647369438834193
+"All","main","eggs","Eubacterium",0.0652451753248063
+"All","main","processed meat","Eubacterium",-0.231832759913632
+"All","main","red meat","Eubacterium",0.825993972562384
+"All","main","white meat","Eubacterium",-0.0543468926737204
+"All","main","shellfish","Eubacterium",0.144954220646583
+"All","main","fish","Eubacterium",-0.432577602871232
+"All","main","sweets","Eubacterium",-0.144316989332369
+"All","main","tea or coffee","Eubacterium",-0.0994599787528127
+"All","main","weeks","Eubacterium",-0.06329708269779
+"All","main","sugared drinks","Faecalibacterium",0.0634901535738888
+"All","main","diet drinks","Faecalibacterium",-0.0765880193729454
+"All","main","fruit juice","Faecalibacterium",-0.612695061513016
+"All","main","water","Faecalibacterium",1.30465527087549
+"All","main","alcohol","Faecalibacterium",0.0957308699823689
+"All","main","yogurt","Faecalibacterium",-0.124142919291972
+"All","main","dairy","Faecalibacterium",0.328804772757644
+"All","main","probiotic","Faecalibacterium",0.147295084813212
+"All","main","fruits","Faecalibacterium",-0.289769435983485
+"All","main","vegetables","Faecalibacterium",-0.354769451273656
+"All","main","beans","Faecalibacterium",-0.403497604464538
+"All","main","whole grain","Faecalibacterium",-0.293271695508102
+"All","main","starch","Faecalibacterium",-0.341445337198853
+"All","main","eggs","Faecalibacterium",0.392839375767403
+"All","main","processed meat","Faecalibacterium",-0.00692431645701985
+"All","main","red meat","Faecalibacterium",0.0683164551135173
+"All","main","white meat","Faecalibacterium",-0.322118282852331
+"All","main","shellfish","Faecalibacterium",0.0297352412526543
+"All","main","fish","Faecalibacterium",-0.72690643792288
+"All","main","sweets","Faecalibacterium",0.200233186559944
+"All","main","tea or coffee","Faecalibacterium",-0.210209445293564
+"All","main","weeks","Faecalibacterium",-0.0478178201875085
+"All","main","sugared drinks","Flavonifractor",-0.156345038473966
+"All","main","diet drinks","Flavonifractor",-0.250615955440699
+"All","main","fruit juice","Flavonifractor",-0.0436225937839778
+"All","main","water","Flavonifractor",-0.312949482544448
+"All","main","alcohol","Flavonifractor",0.361308880708784
+"All","main","yogurt","Flavonifractor",-0.00634973759039621
+"All","main","dairy","Flavonifractor",-0.0598226475091964
+"All","main","probiotic","Flavonifractor",-0.14764459035427
+"All","main","fruits","Flavonifractor",-0.198632148468736
+"All","main","vegetables","Flavonifractor",0.136955470847268
+"All","main","beans","Flavonifractor",-0.505730324835333
+"All","main","whole grain","Flavonifractor",-0.0615201038919777
+"All","main","starch","Flavonifractor",-0.0163888613355531
+"All","main","eggs","Flavonifractor",0.231349649665747
+"All","main","processed meat","Flavonifractor",0.482849589379426
+"All","main","red meat","Flavonifractor",-0.0783456138046795
+"All","main","white meat","Flavonifractor",-0.101476668925998
+"All","main","shellfish","Flavonifractor",-1.35682098804079
+"All","main","fish","Flavonifractor",0.478728351590921
+"All","main","sweets","Flavonifractor",-0.409687864570782
+"All","main","tea or coffee","Flavonifractor",0.289975611910116
+"All","main","weeks","Flavonifractor",0.0346148045253609
+"All","main","sugared drinks","Fusicatenibacter",-0.0635597983399732
+"All","main","diet drinks","Fusicatenibacter",0.319239032782972
+"All","main","fruit juice","Fusicatenibacter",0.368036144036053
+"All","main","water","Fusicatenibacter",-0.445964305816809
+"All","main","alcohol","Fusicatenibacter",-0.494179890570666
+"All","main","yogurt","Fusicatenibacter",-0.346364588766335
+"All","main","dairy","Fusicatenibacter",-0.201248631407399
+"All","main","probiotic","Fusicatenibacter",0.818176480635028
+"All","main","fruits","Fusicatenibacter",0.206331616399722
+"All","main","vegetables","Fusicatenibacter",-0.1699612125963
+"All","main","beans","Fusicatenibacter",-0.562914784386062
+"All","main","whole grain","Fusicatenibacter",0.416933540831354
+"All","main","starch","Fusicatenibacter",0.173887830731341
+"All","main","eggs","Fusicatenibacter",0.308118631345216
+"All","main","processed meat","Fusicatenibacter",-0.56425693630845
+"All","main","red meat","Fusicatenibacter",0.0159480930748373
+"All","main","white meat","Fusicatenibacter",0.000889162155000461
+"All","main","shellfish","Fusicatenibacter",-0.248481817424492
+"All","main","fish","Fusicatenibacter",-0.244028659393402
+"All","main","sweets","Fusicatenibacter",0.10899449907114
+"All","main","tea or coffee","Fusicatenibacter",-0.233060512124867
+"All","main","weeks","Fusicatenibacter",-0.262200895500999
+"All","main","sugared drinks","Lachnoclostridium",-0.164892313443943
+"All","main","diet drinks","Lachnoclostridium",-0.177107151123288
+"All","main","fruit juice","Lachnoclostridium",0.300568995591737
+"All","main","water","Lachnoclostridium",-0.697519029706546
+"All","main","alcohol","Lachnoclostridium",0.596392680265088
+"All","main","yogurt","Lachnoclostridium",-0.361627795227274
+"All","main","dairy","Lachnoclostridium",0.0954593795419032
+"All","main","probiotic","Lachnoclostridium",-1.15083935153116
+"All","main","fruits","Lachnoclostridium",0.0650027728782566
+"All","main","vegetables","Lachnoclostridium",0.516726059251743
+"All","main","beans","Lachnoclostridium",0.511658761061164
+"All","main","whole grain","Lachnoclostridium",-0.390372199716735
+"All","main","starch","Lachnoclostridium",-0.376645906681754
+"All","main","eggs","Lachnoclostridium",-0.120655644475761
+"All","main","processed meat","Lachnoclostridium",-0.127592966913537
+"All","main","red meat","Lachnoclostridium",-0.729118687296712
+"All","main","white meat","Lachnoclostridium",-0.329297903829929
+"All","main","shellfish","Lachnoclostridium",-1.05877931536867
+"All","main","fish","Lachnoclostridium",0.191013005228338
+"All","main","sweets","Lachnoclostridium",-0.32634828447564
+"All","main","tea or coffee","Lachnoclostridium",0.015505829694616
+"All","main","weeks","Lachnoclostridium",0.089554704192322
+"All","main","sugared drinks","Lachnospiraceae_unclassified",0.219261531803982
+"All","main","diet drinks","Lachnospiraceae_unclassified",1.26216978246142
+"All","main","fruit juice","Lachnospiraceae_unclassified",-0.38796916669763
+"All","main","water","Lachnospiraceae_unclassified",-0.00252683269553003
+"All","main","alcohol","Lachnospiraceae_unclassified",-0.0455842237456729
+"All","main","yogurt","Lachnospiraceae_unclassified",0.0889588876721852
+"All","main","dairy","Lachnospiraceae_unclassified",0.432667270824519
+"All","main","probiotic","Lachnospiraceae_unclassified",0.855290626694
+"All","main","fruits","Lachnospiraceae_unclassified",-0.0461858023461639
+"All","main","vegetables","Lachnospiraceae_unclassified",-0.444156361105037
+"All","main","beans","Lachnospiraceae_unclassified",0.282334694281461
+"All","main","whole grain","Lachnospiraceae_unclassified",0.342161360118358
+"All","main","starch","Lachnospiraceae_unclassified",-0.200877282095587
+"All","main","eggs","Lachnospiraceae_unclassified",-0.346721643538539
+"All","main","processed meat","Lachnospiraceae_unclassified",-0.304531652818002
+"All","main","red meat","Lachnospiraceae_unclassified",0.356472321216382
+"All","main","white meat","Lachnospiraceae_unclassified",0.328821633329796
+"All","main","shellfish","Lachnospiraceae_unclassified",0.736506519939522
+"All","main","fish","Lachnospiraceae_unclassified",-0.878363467884169
+"All","main","sweets","Lachnospiraceae_unclassified",-0.0519503232131348
+"All","main","tea or coffee","Lachnospiraceae_unclassified",-0.464517166773143
+"All","main","weeks","Lachnospiraceae_unclassified",-0.736987772223541
+"All","main","sugared drinks","Odoribacter",-0.278789512796078
+"All","main","diet drinks","Odoribacter",0.575038780472447
+"All","main","fruit juice","Odoribacter",-0.166411610292908
+"All","main","water","Odoribacter",0.28176920861126
+"All","main","alcohol","Odoribacter",0.192410895623867
+"All","main","yogurt","Odoribacter",-0.0194734893335217
+"All","main","dairy","Odoribacter",0.534119019471418
+"All","main","probiotic","Odoribacter",0.264648642906741
+"All","main","fruits","Odoribacter",0.000346180035437302
+"All","main","vegetables","Odoribacter",0.122871357740972
+"All","main","beans","Odoribacter",-0.168522401935004
+"All","main","whole grain","Odoribacter",-0.311019582390433
+"All","main","starch","Odoribacter",0.262236835640478
+"All","main","eggs","Odoribacter",0.0754538609613862
+"All","main","processed meat","Odoribacter",0.103576786040481
+"All","main","red meat","Odoribacter",-0.0436473302926697
+"All","main","white meat","Odoribacter",-0.310709351622741
+"All","main","shellfish","Odoribacter",0.583997793915434
+"All","main","fish","Odoribacter",0.0151696286944696
+"All","main","sweets","Odoribacter",-0.212066987254446
+"All","main","tea or coffee","Odoribacter",0.341301890673628
+"All","main","weeks","Odoribacter",0.135377893254278
+"All","main","sugared drinks","Parabacteroides",0.17333472337971
+"All","main","diet drinks","Parabacteroides",-0.0583277312104643
+"All","main","fruit juice","Parabacteroides",-0.415192126558344
+"All","main","water","Parabacteroides",0.931258860312855
+"All","main","alcohol","Parabacteroides",0.0579060757022504
+"All","main","yogurt","Parabacteroides",0.175069523811737
+"All","main","dairy","Parabacteroides",0.428620207159174
+"All","main","probiotic","Parabacteroides",-0.291318644815113
+"All","main","fruits","Parabacteroides",0.144346672048519
+"All","main","vegetables","Parabacteroides",0.0219586281859957
+"All","main","beans","Parabacteroides",-0.280015938361335
+"All","main","whole grain","Parabacteroides",-0.438465973507828
+"All","main","starch","Parabacteroides",-0.0506075718702821
+"All","main","eggs","Parabacteroides",0.241531282114121
+"All","main","processed meat","Parabacteroides",-0.0756443765047104
+"All","main","red meat","Parabacteroides",-0.0923080283754622
+"All","main","white meat","Parabacteroides",0.0213378397889117
+"All","main","shellfish","Parabacteroides",0.297954220790466
+"All","main","fish","Parabacteroides",-0.0665248061535732
+"All","main","sweets","Parabacteroides",0.0852421972179104
+"All","main","tea or coffee","Parabacteroides",-0.264950731340834
+"All","main","weeks","Parabacteroides",-0.106801193016948
+"All","main","sugared drinks","Roseburia",-0.484910620177325
+"All","main","diet drinks","Roseburia",0.257687008168511
+"All","main","fruit juice","Roseburia",-1.18272683984927
+"All","main","water","Roseburia",0.806320445562232
+"All","main","alcohol","Roseburia",0.468740804299712
+"All","main","yogurt","Roseburia",-0.0810030260037332
+"All","main","dairy","Roseburia",0.78246313938973
+"All","main","probiotic","Roseburia",0.616274623217964
+"All","main","fruits","Roseburia",0.84664328433678
+"All","main","vegetables","Roseburia",-0.381750789365261
+"All","main","beans","Roseburia",-0.0532909738282666
+"All","main","whole grain","Roseburia",0.093477322929015
+"All","main","starch","Roseburia",0.0213137931807166
+"All","main","eggs","Roseburia",0.348024231486065
+"All","main","processed meat","Roseburia",-0.204965398990355
+"All","main","red meat","Roseburia",-0.286068359085041
+"All","main","white meat","Roseburia",0.234773175746335
+"All","main","shellfish","Roseburia",0.212935855257122
+"All","main","fish","Roseburia",-1.03135729648878
+"All","main","sweets","Roseburia",0.35811313120237
+"All","main","tea or coffee","Roseburia",-0.537060810440907
+"All","main","weeks","Roseburia",-0.301370474392573
+"All","main","sugared drinks","Ruminococcaceae_unclassified",0.300934775108399
+"All","main","diet drinks","Ruminococcaceae_unclassified",-0.189236207634681
+"All","main","fruit juice","Ruminococcaceae_unclassified",0.437696271355097
+"All","main","water","Ruminococcaceae_unclassified",-0.197291196379206
+"All","main","alcohol","Ruminococcaceae_unclassified",0.236445491151824
+"All","main","yogurt","Ruminococcaceae_unclassified",0.552367701831658
+"All","main","dairy","Ruminococcaceae_unclassified",-0.191900945378003
+"All","main","probiotic","Ruminococcaceae_unclassified",-0.120505356296927
+"All","main","fruits","Ruminococcaceae_unclassified",-0.0110622302429826
+"All","main","vegetables","Ruminococcaceae_unclassified",0.0681897181086314
+"All","main","beans","Ruminococcaceae_unclassified",0.166917454921296
+"All","main","whole grain","Ruminococcaceae_unclassified",0.571230614909499
+"All","main","starch","Ruminococcaceae_unclassified",0.0376673571951119
+"All","main","eggs","Ruminococcaceae_unclassified",-0.461655652692815
+"All","main","processed meat","Ruminococcaceae_unclassified",0.412091145268286
+"All","main","red meat","Ruminococcaceae_unclassified",-0.129568997189208
+"All","main","white meat","Ruminococcaceae_unclassified",-0.307604132965463
+"All","main","shellfish","Ruminococcaceae_unclassified",0.214448914011966
+"All","main","fish","Ruminococcaceae_unclassified",0.642575094269727
+"All","main","sweets","Ruminococcaceae_unclassified",0.0944866139853267
+"All","main","tea or coffee","Ruminococcaceae_unclassified",0.410729300031208
+"All","main","weeks","Ruminococcaceae_unclassified",0.0484358651588902
+"All","main","sugared drinks","Ruminococcus",0.0539934747644424
+"All","main","diet drinks","Ruminococcus",0.246875411477112
+"All","main","fruit juice","Ruminococcus",0.229862297539991
+"All","main","water","Ruminococcus",-0.16085529859695
+"All","main","alcohol","Ruminococcus",0.289035937304677
+"All","main","yogurt","Ruminococcus",0.296157561407631
+"All","main","dairy","Ruminococcus",-0.308761121657954
+"All","main","probiotic","Ruminococcus",0.251684338366755
+"All","main","fruits","Ruminococcus",-0.124048019246746
+"All","main","vegetables","Ruminococcus",-0.183536725692581
+"All","main","beans","Ruminococcus",0.229726613959291
+"All","main","whole grain","Ruminococcus",0.211416388468447
+"All","main","starch","Ruminococcus",0.601940773000241
+"All","main","eggs","Ruminococcus",0.340746337340388
+"All","main","processed meat","Ruminococcus",0.366969541139893
+"All","main","red meat","Ruminococcus",-0.0379151336822143
+"All","main","white meat","Ruminococcus",0.0181940453848213
+"All","main","shellfish","Ruminococcus",0.86195049296144
+"All","main","fish","Ruminococcus",0.148312894358048
+"All","main","sweets","Ruminococcus",0.096133804058472
+"All","main","tea or coffee","Ruminococcus",0.538665107300206
+"All","main","weeks","Ruminococcus",0.45085634896097
+"All","main","sugared drinks","Ruthenibacterium",0.041520185133743
+"All","main","diet drinks","Ruthenibacterium",0.667777773171714
+"All","main","fruit juice","Ruthenibacterium",0.434715702866479
+"All","main","water","Ruthenibacterium",-0.8644347479958
+"All","main","alcohol","Ruthenibacterium",-0.466834513540063
+"All","main","yogurt","Ruthenibacterium",0.318652786425001
+"All","main","dairy","Ruthenibacterium",-0.626830432838553
+"All","main","probiotic","Ruthenibacterium",-0.331013823771601
+"All","main","fruits","Ruthenibacterium",-0.360136873329756
+"All","main","vegetables","Ruthenibacterium",0.346272890887098
+"All","main","beans","Ruthenibacterium",0.580582096744139
+"All","main","whole grain","Ruthenibacterium",-0.209035616480312
+"All","main","starch","Ruthenibacterium",0.124449358902437
+"All","main","eggs","Ruthenibacterium",-0.659607168037213
+"All","main","processed meat","Ruthenibacterium",0.356187085980114
+"All","main","red meat","Ruthenibacterium",-0.0749749331580388
+"All","main","white meat","Ruthenibacterium",0.425244701899192
+"All","main","shellfish","Ruthenibacterium",-0.492138207136357
+"All","main","fish","Ruthenibacterium",0.9835127392969
+"All","main","sweets","Ruthenibacterium",-0.187254527733641
+"All","main","tea or coffee","Ruthenibacterium",-0.802704658811732
+"All","main","weeks","Ruthenibacterium",0.289444698854455
