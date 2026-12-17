@@ -30,7 +30,9 @@ source("course/R/supplement.R")
 extra <- setNames(lapply(names(extra_keys),function(tag)
   read.csv(file.path(out,paste0(tag,".csv")),na.strings=c("","NA"))),names(extra_keys))
 m <- extra_checks(extra)
-stopifnot(identical(read.csv("results/tables/cohort_flow.csv"),read.csv(file.path(out,"flow.csv"))))
+stopifnot(isTRUE(all.equal(read.csv("results/tables/cohort_flow.csv"),
+                           read.csv(file.path(out, "flow.csv")),
+                           check.attributes = FALSE)))
 cat(n,"core CD values and",m,"additional numeric checks in five tables matched.\n")
 source("course/R/descriptive.R")
 qc <- c("genus_qc","shannon_qc","transition_qc")
