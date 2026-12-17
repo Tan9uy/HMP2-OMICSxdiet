@@ -20,7 +20,7 @@ The study uses consecutive receipt dates and increasing week numbers. The main a
 With rmarkdown, knitr and Pandoc available, render from the project root. Default rendering uses the checked aggregate results. For a raw-data render set the two parameters to absolute paths for an existing input directory and a fresh output directory.
 
 ```r
-rmarkdown::render("course/HMP2_Course.Rmd")
+Rscript -e 'rmarkdown::render("course/HMP2_Course.Rmd")'
 ```
 
 ### What is checked?
