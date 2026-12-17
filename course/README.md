@@ -7,6 +7,7 @@ Run from the root of the course repository, one level above this folder. The fir
 ```bash
 Rscript --vanilla tests/test_reference.R
 Rscript --vanilla tests/test_study_cohorts.R
+Rscript --vanilla tests/test_ridge_pipeline.R
 Rscript --vanilla course/checks.R
 Rscript --vanilla course/check.R
 Rscript --vanilla course/run.R data/raw course/local/replay-01
